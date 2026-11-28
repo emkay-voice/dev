@@ -84,9 +84,11 @@ for (const r of found.slice(0, MAX)) {
     }
     if (!langs.size) continue;   // not a skill (no sentences in any language)
     // made in Emkay Blocks: its own blocks are in its blocks.json
+    let madeInBlocks = false;
     if (files.includes("blocks.json")) {
       try {
         const p = JSON.parse(await raw(repo, ref, "blocks.json"));
+        madeInBlocks = p.emkayBlocks === 1;
         for (const b of p.myBlocks || []) blockCard(r, b, `${repo}#${b.id}`);
       } catch { /* not one of Blocks' */ }
     }
@@ -104,6 +106,7 @@ for (const r of found.slice(0, MAX)) {
       title: r.name, about: (r.description || "").slice(0, 300),
       name, description, examples, langs: [...langs].sort(),
       stars: r.stargazers_count, updated: r.pushed_at, created: r.created_at, license: r.license?.spdx_id || null,
+      blocks: madeInBlocks,   // made in Emkay Blocks: it opens as blocks again
     });
     console.log(`${repo}: ${langs.size} languages`);
   } catch (e) {

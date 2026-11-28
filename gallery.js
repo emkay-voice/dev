@@ -4,6 +4,8 @@
 //
 //   const g = await Gallery.load(base)       {built, skills: [...]}
 //   Gallery.card(skill, t, lang)              a <div class="card gal">
+//   const b = await Gallery.loadBlocks(base)  [...] – the blocks gallery, gallery/blocks.json
+//   Gallery.blockCard(block, t, lang)         a <div class="card gal"> for a shared block
 window.Gallery = (() => {
   /** skill.json is per locale (en-us, da-dk ...): the page's language, else English, else any. */
   function pick(o, lang) {
@@ -20,6 +22,13 @@ window.Gallery = (() => {
       const r = await fetch(base + "gallery/skills.json");
       return r.ok ? await r.json() : { skills: [] };
     } catch { return { skills: [] }; }
+  }
+
+  async function loadBlocks(base = "") {
+    try {
+      const r = await fetch(base + "gallery/blocks.json");
+      return r.ok ? (await r.json()).blocks || [] : [];
+    } catch { return []; }
   }
 
   /** What a search matches: names, descriptions, examples, owner and repository, in every language. */
@@ -50,8 +59,41 @@ window.Gallery = (() => {
     code.href = `https://vscode.dev/github/${s.repo}`;
     code.textContent = t("gal_code");
     code.title = t("gal_code_hint").replace(/<[^>]+>/g, "");
+    // made in Emkay Blocks: open it as blocks again
+    if (s.blocks) {
+      const asBlocks = document.createElement("a");
+      asBlocks.className = "open small ghost"; asBlocks.target = "_blank"; asBlocks.rel = "noopener";
+      asBlocks.href = `https://blocks.emkay.ai/?open=${encodeURIComponent(s.repo)}&lang=${encodeURIComponent(lang)}`;
+      asBlocks.textContent = t("gal_blocks_open");
+      el.querySelector(".btns").append(asBlocks);
+    }
     return el;
   }
 
-  return { load, card, pick, haystack };
+  /** A shared block: its name, what it does, where it is from, and all of its Python one click away. */
+  function blockCard(b, t, lang) {
+    const el = document.createElement("div");
+    el.className = "card gal";
+    el.innerHTML = `<div class="icon">🧩</div><h3></h3><p class="who"><img alt="" loading="lazy"><span></span></p>
+      <p class="sig"></p><p class="about"></p><p class="small from"></p><pre class="py"></pre><div class="btns"></div>`;
+    el.querySelector("h3").textContent = b.name;
+    el.querySelector(".who img").src = b.avatar + (b.avatar.includes("?") ? "&" : "?") + "s=44";
+    el.querySelector(".who span").textContent = b.owner;
+    el.querySelector(".sig").textContent = `${b.name}(${b.inputs.map((i) => i.name).join(", ")})${b.kind === "value" ? " →" : ""}`;
+    el.querySelector(".about").textContent = b.description;
+    el.querySelector(".from").textContent = t(b.from.includes("#") ? "gal_bl_skill" : "gal_bl_file").replace("{repo}", b.repo);
+    el.querySelector(".py").textContent = b.code + (b.packages.length ? `\n\n# ${b.packages.join(", ")}` : "");
+    const btns = el.querySelector(".btns");
+    const use = document.createElement("a");
+    use.className = "open small"; use.target = "_blank"; use.rel = "noopener";
+    use.href = `https://blocks.emkay.ai/?block=${encodeURIComponent(b.from)}&lang=${encodeURIComponent(lang)}`;
+    use.textContent = t("gal_bl_use");
+    const code = document.createElement("button");
+    code.type = "button"; code.className = "open small ghost"; code.textContent = t("gal_bl_code");
+    code.onclick = () => el.classList.toggle("showpy");
+    btns.append(use, code);
+    return el;
+  }
+
+  return { load, loadBlocks, card, blockCard, pick, haystack };
 })();
