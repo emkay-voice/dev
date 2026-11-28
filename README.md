@@ -1,4 +1,4 @@
-# dev.emkay.ai – Emkay Dev
+# <img src='icon.svg' width='50' height='50' style='vertical-align:bottom'/> dev.emkay.ai – Emkay Dev
 
 Making skills for [Emkay](https://emkay.ai) – OpenVoiceOS in the browser –
 in two ways, to the same skill: with blocks ([Emkay Blocks](https://blocks.emkay.ai))
@@ -13,6 +13,7 @@ as [emkay.ai](https://github.com/emkay-voice/emkay-voice.github.io):
 | Emkay Blocks: the blocks way, with examples | `blocks/index.html` (the examples come from blocks.emkay.ai) |
 | Emkay Code: the VS Code way, step by step | `code/index.html` (the old front page's links, `/#help` …, go on there) |
 | Every text, by language | `texts.js` (`hub_*` for the way in) |
+| See my skill: skills people made, and the blocks gallery | `gallery/index.html`, `gallery.js`; the data is built every six hours by `tools/build_gallery.mjs` (topics `emkay-skill` and `emkay-block`) into `gallery/skills.json` and `gallery/blocks.json` |
 | Templates for *Emkay: New skill* | `templates.json` → `templates/<id>.json` + `templates/index.json`, built by `tools/build_templates.mjs` from each template's own repository |
 | The Emkay Code extension | built from [emkay-voice/code](https://github.com/emkay-voice/code) into `vscode/`, for VS Code for the Web's *Developer: Install Extension from Location…* |
 
@@ -35,4 +36,5 @@ Add an entry to [`templates.json`](templates.json):
   (`you/ovos-skill-coffee-facts`), `{{author}}`
 - `skip`: files to leave out
 
-Emkay Dev = Emkay Blocks + Emkay Code: [#4](https://github.com/emkay-voice/dev/issues/4).
+No installing, no account, no cloud, no subscription – both ways run in your
+own browser, with a real OpenVoiceOS next to what you're making.
