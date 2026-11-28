@@ -35,6 +35,8 @@ Add an entry to [`templates.json`](templates.json):
   (`CoffeeFactsSkill`), `{{Title}}` (`Coffee Facts`), `{{repo}}`
   (`you/ovos-skill-coffee-facts`), `{{author}}`
 - `skip`: files to leave out
+- `from`: `blocks` for an Emkay Blocks example – its repository is made and kept in step by
+  [Blocks' CI](https://github.com/emkay-voice/blocks) from `examples/<id>.json`; *New skill* lists them under their own heading
 
 No installing, no account, no cloud, no subscription – both ways run in your
 own browser, with a real OpenVoiceOS next to what you're making.

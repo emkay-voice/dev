@@ -604,5 +604,1055 @@
     "skip": [
       ".github/workflows/make-it-yours.yml"
     ]
+  },
+  {
+    "id": "blocks-christmas",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "🎄",
+    "repo": "emkay-voice/ovos-skill-christmas-countdown-example",
+    "ref": "main",
+    "name": {
+      "en": "Days until Christmas Eve",
+      "da": "Dage til juleaften",
+      "de": "Tage bis Heiligabend",
+      "nl": "Dagen tot kerstavond",
+      "fr": "Jours avant le réveillon",
+      "es": "Días hasta Nochebuena",
+      "it": "Giorni alla vigilia",
+      "pt-BR": "Dias até o Natal",
+      "pt-PT": "Dias até ao Natal",
+      "ca": "Dies per a Nadal",
+      "gl": "Días ata o Nadal",
+      "eu": "Gabonetarako egunak"
+    },
+    "description": {
+      "en": "Counts the days until Christmas Eve. And on the day itself, at eight in the morning, it says Merry Christmas by itself.",
+      "da": "Tæller dagene til juleaften. Og på selve dagen klokken otte siger den glædelig jul af sig selv.",
+      "de": "Zählt die Tage bis Heiligabend. Und am Tag selbst sagt es um acht Uhr morgens von selbst Frohe Weihnachten.",
+      "nl": "Telt de dagen tot kerstavond. En op de dag zelf zegt hij om acht uur 's ochtends uit zichzelf vrolijk kerstfeest.",
+      "fr": "Compte les jours jusqu'au réveillon de Noël. Et le jour même, à huit heures, il dit Joyeux Noël tout seul.",
+      "es": "Cuenta los días que faltan para Nochebuena. Y el mismo día, a las ocho de la mañana, dice Feliz Navidad por sí solo.",
+      "it": "Conta i giorni che mancano alla vigilia di Natale. E il giorno stesso, alle otto del mattino, dice Buon Natale da solo.",
+      "pt-BR": "Conta os dias até a véspera de Natal. E no próprio dia, às oito da manhã, ele diz Feliz Natal sozinho.",
+      "pt-PT": "Conta os dias até à véspera de Natal. E no próprio dia, às oito da manhã, diz Feliz Natal sozinho.",
+      "ca": "Compta els dies que falten per a la nit de Nadal. I el mateix dia, a les vuit del matí, diu Bon Nadal tot sol.",
+      "gl": "Conta os días que faltan para a noite de Nadal. E o mesmo día, ás oito da mañá, di Bo Nadal el só.",
+      "eu": "Gabonetarako falta diren egunak zenbatzen ditu. Eta egun berean, goizeko zortzietan, Eguberri on esaten du berak bakarrik."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=christmas), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/christmas.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-christmas-countdown-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-christmas-countdown-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_christmas_countdown_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-christmas-countdown-example",
+        "{{name}}"
+      ],
+      [
+        "DaysUntilChristmasEveSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-hello-name",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "👋",
+    "repo": "emkay-voice/ovos-skill-nice-to-meet-you-example",
+    "ref": "main",
+    "name": {
+      "en": "Nice to meet you",
+      "da": "Dejligt at møde dig",
+      "de": "Schön, dich kennenzulernen",
+      "nl": "Leuk je te ontmoeten",
+      "fr": "Ravi de te rencontrer",
+      "es": "Encantado de conocerte",
+      "it": "Piacere di conoscerti",
+      "pt-BR": "Prazer em te conhecer",
+      "pt-PT": "Muito prazer",
+      "ca": "Encantat de conèixer-te",
+      "gl": "Encantado de coñecerte",
+      "eu": "Pozten naiz zu ezagutzeaz"
+    },
+    "description": {
+      "en": "Asks your name and remembers it.",
+      "da": "Spørger om dit navn og husker det.",
+      "de": "Fragt nach deinem Namen und merkt ihn sich.",
+      "nl": "Vraagt je naam en onthoudt die.",
+      "fr": "Demande ton prénom et s'en souvient.",
+      "es": "Pregunta tu nombre y lo recuerda.",
+      "it": "Chiede il tuo nome e lo ricorda.",
+      "pt-BR": "Pergunta seu nome e se lembra dele.",
+      "pt-PT": "Pergunta o teu nome e lembra-se dele.",
+      "ca": "Et pregunta el nom i se'n recorda.",
+      "gl": "Pregunta o teu nome e lémbrao.",
+      "eu": "Zure izena galdetzen du eta gogoratzen du."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=hello-name), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/hello-name.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-nice-to-meet-you-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-nice-to-meet-you-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_nice_to_meet_you_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-nice-to-meet-you-example",
+        "{{name}}"
+      ],
+      [
+        "NiceToMeetYouSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-counter",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "🔢",
+    "repo": "emkay-voice/ovos-skill-counter-example",
+    "ref": "main",
+    "name": {
+      "en": "Counter",
+      "da": "Tælleren",
+      "de": "Der Zähler",
+      "nl": "De teller",
+      "fr": "Le compteur",
+      "es": "El contador",
+      "it": "Il contatore",
+      "pt-BR": "O contador",
+      "pt-PT": "O contador",
+      "ca": "El comptador",
+      "gl": "O contador",
+      "eu": "Kontagailua"
+    },
+    "description": {
+      "en": "Counts up each time you say it – a variable belongs to the skill, so it is there between sentences.",
+      "da": "Tæller op, hver gang du siger det – en variabel hører til skillen, så den er der mellem sætningerne.",
+      "de": "Zählt jedes Mal hoch, wenn du es sagst – eine Variable gehört zum Skill und ist zwischen den Sätzen noch da.",
+      "nl": "Telt op elke keer dat je het zegt – een variabele hoort bij de skill, dus hij blijft tussen de zinnen.",
+      "fr": "Compte à chaque fois que tu le dis – une variable appartient à la skill, elle reste donc entre les phrases.",
+      "es": "Cuenta cada vez que lo dices: una variable pertenece a la skill, así que sigue ahí entre frases.",
+      "it": "Conta ogni volta che lo dici – una variabile appartiene alla skill, quindi resta tra una frase e l'altra.",
+      "pt-BR": "Conta toda vez que você fala – uma variável pertence à skill, então continua lá entre as frases.",
+      "pt-PT": "Conta sempre que o dizes – uma variável pertence à skill, por isso continua lá entre as frases.",
+      "ca": "Compta cada vegada que ho dius: una variable és de l'skill, així que hi és entre frases.",
+      "gl": "Conta cada vez que o dis: unha variable é da skill, así que segue aí entre frases.",
+      "eu": "Esaten duzun bakoitzean zenbatzen du: aldagaia skill-arena da, beraz esaldien artean ere hor dago."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=counter), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/counter.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-counter-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-counter-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_counter_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-counter-example",
+        "{{name}}"
+      ],
+      [
+        "CounterSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-dice",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "🎲",
+    "repo": "emkay-voice/ovos-skill-dice-example",
+    "ref": "main",
+    "name": {
+      "en": "Roll a dice",
+      "da": "Slå med en terning",
+      "de": "Würfeln",
+      "nl": "Dobbelen",
+      "fr": "Lancer un dé",
+      "es": "Tirar un dado",
+      "it": "Tirare un dado",
+      "pt-BR": "Jogar um dado",
+      "pt-PT": "Lançar um dado",
+      "ca": "Tirar un dau",
+      "gl": "Tirar un dado",
+      "eu": "Dadoa bota"
+    },
+    "description": {
+      "en": "Rolls a dice – with a block of its own, made in Python.",
+      "da": "Slår med en terning – med sin egen blok, lavet i Python.",
+      "de": "Würfelt – mit einem eigenen Block, in Python gemacht.",
+      "nl": "Gooit een dobbelsteen – met een eigen blok, gemaakt in Python.",
+      "fr": "Lance un dé – avec un bloc à lui, fait en Python.",
+      "es": "Tira un dado, con un bloque propio hecho en Python.",
+      "it": "Tira un dado – con un blocco suo, fatto in Python.",
+      "pt-BR": "Joga um dado – com um bloco próprio, feito em Python.",
+      "pt-PT": "Lança um dado – com um bloco próprio, feito em Python.",
+      "ca": "Tira un dau, amb un bloc propi fet en Python.",
+      "gl": "Tira un dado, cun bloque propio feito en Python.",
+      "eu": "Dadoa botatzen du, Python-en egindako bloke propio batekin."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=dice), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/dice.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-dice-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-dice-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_dice_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-dice-example",
+        "{{name}}"
+      ],
+      [
+        "RollADiceSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-egg-timer",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "⏰",
+    "repo": "emkay-voice/ovos-skill-egg-timer-example",
+    "ref": "main",
+    "name": {
+      "en": "Egg timer",
+      "da": "Æggeuret",
+      "de": "Eieruhr",
+      "nl": "Eierwekker",
+      "fr": "Minuteur à œufs",
+      "es": "Temporizador de huevos",
+      "it": "Timer per le uova",
+      "pt-BR": "Timer dos ovos",
+      "pt-PT": "Temporizador dos ovos",
+      "ca": "Temporitzador dels ous",
+      "gl": "Temporizador dos ovos",
+      "eu": "Arrautza-tenporizadorea"
+    },
+    "description": {
+      "en": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+      "da": "En timer: Emkay laver andet imens og siger til, når æggene er færdige.",
+      "de": "Ein Timer: Emkay macht mit anderem weiter und sagt, wann die Eier fertig sind.",
+      "nl": "Een timer: Emkay gaat door met andere dingen en zegt wanneer de eieren klaar zijn.",
+      "fr": "Un minuteur : Emkay continue autre chose et dit quand les œufs sont prêts.",
+      "es": "Un temporizador: Emkay sigue con otras cosas y avisa cuando los huevos están listos.",
+      "it": "Un timer: Emkay continua con altro e dice quando le uova sono pronte.",
+      "pt-BR": "Um timer: o Emkay continua com outras coisas e avisa quando os ovos estão prontos.",
+      "pt-PT": "Um temporizador: o Emkay continua com outras coisas e avisa quando os ovos estão prontos.",
+      "ca": "Un temporitzador: l'Emkay continua amb altres coses i avisa quan els ous estan fets.",
+      "gl": "Un temporizador: o Emkay segue con outras cousas e avisa cando os ovos están feitos.",
+      "eu": "Tenporizadore bat: Emkayk beste gauza batzuekin jarraitzen du eta arrautzak prest daudenean abisatzen du."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=egg_timer), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/egg_timer.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-egg-timer-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-egg-timer-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_egg_timer_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-egg-timer-example",
+        "{{name}}"
+      ],
+      [
+        "EggTimerSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-morning",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "🌅",
+    "repo": "emkay-voice/ovos-skill-good-morning-example",
+    "ref": "main",
+    "name": {
+      "en": "Good morning",
+      "da": "Godmorgen",
+      "de": "Guten Morgen",
+      "nl": "Goedemorgen",
+      "fr": "Bonjour",
+      "es": "Buenos días",
+      "it": "Buongiorno",
+      "pt-BR": "Bom dia",
+      "pt-PT": "Bom dia",
+      "ca": "Bon dia",
+      "gl": "Bos días",
+      "eu": "Egun on"
+    },
+    "description": {
+      "en": "Says good morning and today's date at seven on weekdays – a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+      "da": "Siger godmorgen og dagens dato kl. syv på hverdage – en skill, der starter af sig selv. Om den siger datoen, er en indstilling i kontrolpanelet.",
+      "de": "Sagt an Wochentagen um sieben Guten Morgen und das heutige Datum – ein Skill, der von selbst startet. Ob es das Datum sagt, ist eine Einstellung im Bedienfeld.",
+      "nl": "Zegt op werkdagen om zeven uur goedemorgen en de datum van vandaag – een skill die vanzelf begint. Of hij de datum zegt, is een instelling in het bedieningspaneel.",
+      "fr": "Dit bonjour et la date du jour à sept heures en semaine – une skill qui démarre toute seule. Dire la date ou non est un réglage, dans le panneau de contrôle.",
+      "es": "Dice buenos días y la fecha de hoy a las siete los días laborables: una skill que empieza sola. Si dice la fecha es un ajuste, en el panel de control.",
+      "it": "Dice buongiorno e la data di oggi alle sette nei giorni feriali – una skill che parte da sola. Se dire la data è un'impostazione, nel pannello di controllo.",
+      "pt-BR": "Diz bom dia e a data de hoje às sete nos dias úteis – uma skill que começa sozinha. Se ela diz a data é uma configuração, no painel de controle.",
+      "pt-PT": "Diz bom dia e a data de hoje às sete nos dias úteis – uma skill que começa sozinha. Se diz a data é uma definição, no painel de controlo.",
+      "ca": "Diu bon dia i la data d'avui a les set els dies feiners: una skill que comença sola. Si diu la data és un paràmetre, al tauler de control.",
+      "gl": "Di bos días e a data de hoxe ás sete os días laborables: unha skill que comeza soa. Se di a data é un axuste, no panel de control.",
+      "eu": "Lanegunetan zazpietan egun on eta gaurko data esaten ditu: berez hasten den skill bat. Data esaten duen ala ez ezarpen bat da, kontrol-panelean."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=morning), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/morning.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-good-morning-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-good-morning-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_good_morning_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-good-morning-example",
+        "{{name}}"
+      ],
+      [
+        "GoodMorningSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-answers",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "💡",
+    "repo": "emkay-voice/ovos-skill-own-answers-example",
+    "ref": "main",
+    "name": {
+      "en": "Your own answers",
+      "da": "Dine egne svar",
+      "de": "Eigene Antworten",
+      "nl": "Je eigen antwoorden",
+      "fr": "Tes propres réponses",
+      "es": "Tus propias respuestas",
+      "it": "Le tue risposte",
+      "pt-BR": "Suas próprias respostas",
+      "pt-PT": "As tuas respostas",
+      "ca": "Les teves respostes",
+      "gl": "As túas respostas",
+      "eu": "Zure erantzunak"
+    },
+    "description": {
+      "en": "Answers the house's questions. Ask your own way – a question almost like one finds the answer too. If it isn't one of yours, Wikipedia or another skill answers.",
+      "da": "Svarer på husets spørgsmål. Spørg på din egen måde – et spørgsmål, der næsten ligner, finder også svaret. Er det ikke et af dine, svarer Wikipedia eller en anden skill.",
+      "de": "Beantwortet die Fragen im Haus. Frag auf deine Art – eine fast gleiche Frage findet die Antwort auch. Ist es keine deiner Fragen, antwortet Wikipedia oder ein anderer Skill.",
+      "nl": "Beantwoordt de vragen van het huis. Vraag het op je eigen manier – een vraag die er bijna op lijkt, vindt het antwoord ook. Is het er niet een van jou, dan antwoordt Wikipedia of een andere skill.",
+      "fr": "Répond aux questions de la maison. Demande à ta façon – une question presque pareille trouve aussi la réponse. Sinon, Wikipédia ou une autre skill répond.",
+      "es": "Responde a las preguntas de la casa. Pregunta a tu manera: una pregunta casi igual también encuentra la respuesta. Si no es tuya, responde Wikipedia u otra skill.",
+      "it": "Risponde alle domande di casa. Chiedi a modo tuo – anche una domanda quasi uguale trova la risposta. Se non è tua, risponde Wikipedia o un'altra skill.",
+      "pt-BR": "Responde às perguntas da casa. Pergunte do seu jeito – uma pergunta quase igual também encontra a resposta. Se não for sua, responde a Wikipédia ou outra skill.",
+      "pt-PT": "Responde às perguntas da casa. Pergunta à tua maneira – uma pergunta quase igual também encontra a resposta. Se não for tua, responde a Wikipédia ou outra skill.",
+      "ca": "Respon les preguntes de casa. Pregunta a la teva manera: una pregunta gairebé igual també troba la resposta. Si no és teva, respon la Viquipèdia o una altra skill.",
+      "gl": "Responde ás preguntas da casa. Pregunta á túa maneira: unha pregunta case igual tamén atopa a resposta. Se non é túa, responde a Wikipedia ou outra skill.",
+      "eu": "Etxeko galderei erantzuten die. Galdetu zure erara: ia berdina den galdera batek ere aurkitzen du erantzuna. Zurea ez bada, Wikipediak edo beste skill batek erantzuten du."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=answers), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/answers.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-own-answers-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-own-answers-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_own_answers_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-own-answers-example",
+        "{{name}}"
+      ],
+      [
+        "YourOwnAnswersSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-quiz",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "❓",
+    "repo": "emkay-voice/ovos-skill-number-quiz-example",
+    "ref": "main",
+    "name": {
+      "en": "A quiz",
+      "da": "En quiz",
+      "de": "Ein Quiz",
+      "nl": "Een quiz",
+      "fr": "Un quiz",
+      "es": "Un concurso",
+      "it": "Un quiz",
+      "pt-BR": "Um quiz",
+      "pt-PT": "Um quiz",
+      "ca": "Un concurs",
+      "gl": "Un concurso",
+      "eu": "Galdetegi bat"
+    },
+    "description": {
+      "en": "Say “let's have a quiz”: three questions, and Emkay counts the points. “Seven” and “7” are both right – the answer only has to be close enough.",
+      "da": "Sig “lad os tage en quiz”: tre spørgsmål, og Emkay tæller point. “Syv” og “7” er begge rigtige – svaret skal bare være tæt nok på.",
+      "de": "Sag „lass uns ein Quiz machen“: drei Fragen, und Emkay zählt die Punkte. „Sieben“ und „7“ sind beide richtig – die Antwort muss nur nah genug sein.",
+      "nl": "Zeg “laten we een quiz doen”: drie vragen, en Emkay telt de punten. “Zeven” en “7” zijn allebei goed – het antwoord moet er alleen dicht genoeg bij zitten.",
+      "fr": "Dis « faisons un quiz » : trois questions, et Emkay compte les points. « Sept » et « 7 » sont justes tous les deux – la réponse doit juste être assez proche.",
+      "es": "Di «hagamos un concurso»: tres preguntas, y Emkay cuenta los puntos. «Siete» y «7» valen los dos – basta con que la respuesta se acerque.",
+      "it": "Di “facciamo un quiz”: tre domande, ed Emkay conta i punti. “Sette” e “7” sono giusti tutti e due – la risposta deve solo essere abbastanza vicina.",
+      "pt-BR": "Diga “vamos fazer um quiz”: três perguntas, e o Emkay conta os pontos. “Sete” e “7” valem – a resposta só precisa chegar perto.",
+      "pt-PT": "Diz “vamos fazer um quiz”: três perguntas, e o Emkay conta os pontos. “Sete” e “7” estão certos – a resposta só tem de estar perto o suficiente.",
+      "ca": "Digues «fem un concurs»: tres preguntes, i l'Emkay compta els punts. «Set» i «7» són correctes – n'hi ha prou que la resposta s'hi acosti.",
+      "gl": "Di «fagamos un concurso»: tres preguntas, e o Emkay conta os puntos. «Sete» e «7» valen – abonda con que a resposta se achegue.",
+      "eu": "Esan «egin dezagun galdetegi bat»: hiru galdera, eta Emkayk puntuak zenbatzen ditu. «Zazpi» eta «7» biak zuzenak dira – erantzunak nahikoa gertu egon behar du soilik."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=quiz), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/quiz.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-number-quiz-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-number-quiz-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_number_quiz_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-number-quiz-example",
+        "{{name}}"
+      ],
+      [
+        "AQuizSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-guess",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "🔢",
+    "repo": "emkay-voice/ovos-skill-guess-the-number-example",
+    "ref": "main",
+    "name": {
+      "en": "Guess the number",
+      "da": "Gæt et tal",
+      "de": "Zahlen raten",
+      "nl": "Raad het getal",
+      "fr": "Devine le nombre",
+      "es": "Adivina el número",
+      "it": "Indovina il numero",
+      "pt-BR": "Adivinhe o número",
+      "pt-PT": "Adivinha o número",
+      "ca": "Endevina el nombre",
+      "gl": "Adiviña o número",
+      "eu": "Asmatu zenbakia"
+    },
+    "description": {
+      "en": "Say “guess the number”: Emkay thinks of a number from one to ten and says higher or lower. Five guesses – a loop that waits for an answer each time.",
+      "da": "Sig “gæt et tal”: Emkay tænker på et tal fra et til ti og siger højere eller lavere. Fem gæt – en løkke, der venter på et svar hver gang.",
+      "de": "Sag „Zahlen raten“: Emkay denkt an eine Zahl von eins bis zehn und sagt höher oder niedriger. Fünf Versuche – eine Schleife, die jedes Mal auf eine Antwort wartet.",
+      "nl": "Zeg “raad het getal”: Emkay denkt aan een getal van een tot tien en zegt hoger of lager. Vijf keer raden – een lus die elke keer op een antwoord wacht.",
+      "fr": "Dis « devine le nombre » : Emkay pense à un nombre entre un et dix et dit plus haut ou plus bas. Cinq essais – une boucle qui attend une réponse à chaque fois.",
+      "es": "Di «adivina el número»: Emkay piensa en un número del uno al diez y dice más alto o más bajo. Cinco intentos – un bucle que espera una respuesta cada vez.",
+      "it": "Di “indovina il numero”: Emkay pensa a un numero da uno a dieci e dice più alto o più basso. Cinque tentativi – un ciclo che aspetta ogni volta una risposta.",
+      "pt-BR": "Diga “adivinhe o número”: o Emkay pensa num número de um a dez e diz mais alto ou mais baixo. Cinco palpites – um laço que espera uma resposta a cada vez.",
+      "pt-PT": "Diz “adivinha o número”: o Emkay pensa num número de um a dez e diz mais alto ou mais baixo. Cinco tentativas – um ciclo que espera uma resposta de cada vez.",
+      "ca": "Digues «endevina el nombre»: l'Emkay pensa un nombre de l'u al deu i diu més alt o més baix. Cinc intents – un bucle que espera una resposta cada vegada.",
+      "gl": "Di «adiviña o número»: o Emkay pensa nun número do un ao dez e di máis alto ou máis baixo. Cinco intentos – un bucle que agarda unha resposta cada vez.",
+      "eu": "Esan «asmatu zenbakia»: Emkayk batetik hamarrera bitarteko zenbaki bat pentsatzen du eta handiagoa edo txikiagoa esaten du. Bost aukera – erantzun baten zain geratzen den begizta."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=guess), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/guess.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-guess-the-number-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-guess-the-number-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_guess_the_number_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-guess-the-number-example",
+        "{{name}}"
+      ],
+      [
+        "GuessTheNumberSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-did-you-mean",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "🤔",
+    "repo": "emkay-voice/ovos-skill-did-you-mean-example",
+    "ref": "main",
+    "name": {
+      "en": "Did you mean …?",
+      "da": "Mente du …?",
+      "de": "Meintest du …?",
+      "nl": "Bedoelde je …?",
+      "fr": "Vouliez-vous dire … ?",
+      "es": "¿Querías decir …?",
+      "it": "Intendevi …?",
+      "pt-BR": "Você quis dizer …?",
+      "pt-PT": "Queria dizer …?",
+      "ca": "Volies dir …?",
+      "gl": "Querías dicir …?",
+      "eu": "Hau esan nahi zenuen …?"
+    },
+    "description": {
+      "en": "When nobody understood you, but you said a word it knows, it suggests what you could say. Otherwise the next skill gets to try.",
+      "da": "Når ingen forstod dig, men du sagde et ord, den kender, foreslår den, hvad du kunne sige. Ellers får næste skill lov at prøve.",
+      "de": "Wenn dich niemand verstand, du aber ein bekanntes Wort sagtest, schlägt er vor, was du sagen könntest. Sonst darf der nächste Skill es versuchen.",
+      "nl": "Als niemand je begreep, maar je een woord zei dat hij kent, stelt hij voor wat je kunt zeggen. Anders mag de volgende skill het proberen.",
+      "fr": "Quand personne ne t'a compris mais que tu as dit un mot qu'elle connaît, elle propose ce que tu pourrais dire. Sinon, la skill suivante essaie.",
+      "es": "Cuando nadie te entendió pero dijiste una palabra que conoce, sugiere lo que podrías decir. Si no, lo intenta la siguiente skill.",
+      "it": "Quando nessuno ti ha capito ma hai detto una parola che conosce, suggerisce cosa potresti dire. Altrimenti prova la skill successiva.",
+      "pt-BR": "Quando ninguém te entendeu, mas você disse uma palavra que ela conhece, sugere o que você poderia dizer. Senão, a próxima skill tenta.",
+      "pt-PT": "Quando ninguém te percebeu, mas disseste uma palavra que conhece, sugere o que podias dizer. Senão, a skill seguinte tenta.",
+      "ca": "Quan ningú no t'ha entès però has dit una paraula que coneix, suggereix què podries dir. Si no, ho prova la skill següent.",
+      "gl": "Cando ninguén te entendeu pero dixeches unha palabra que coñece, suxire o que poderías dicir. Se non, próbao a seguinte skill.",
+      "eu": "Inork ulertu ez zaitunean baina ezagutzen duen hitz bat esan duzunean, zer esan zenezakeen iradokitzen du. Bestela, hurrengo skill-ak saiatzen du."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=did_you_mean), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/did_you_mean.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-did-you-mean-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-did-you-mean-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_did_you_mean_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-did-you-mean-example",
+        "{{name}}"
+      ],
+      [
+        "DidYouMeanSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-music",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "🎵",
+    "repo": "emkay-voice/ovos-skill-music-example",
+    "ref": "main",
+    "name": {
+      "en": "Music",
+      "da": "Musik",
+      "de": "Musik",
+      "nl": "Muziek",
+      "fr": "Musique",
+      "es": "Música",
+      "it": "Musica",
+      "pt-BR": "Música",
+      "pt-PT": "Música",
+      "ca": "Música",
+      "gl": "Música",
+      "eu": "Musika"
+    },
+    "description": {
+      "en": "A tune on a music box, a drum beat and a fanfare – notes, drums and sounds on Emkay's synth. Say “hum a tune”, “drum beat” or “cheer for me”. “Let's have a party” starts the jam band, and “the party is over” stops it.",
+      "da": "En melodi på spilledåse, en trommerytme og en fanfare – toner, trommer og lyde på Emkays synth. Sig “nyn en melodi”, “trommerytme” eller “hep på mig”. “Lad os holde fest” starter jambandet, og “festen er slut” stopper det.",
+      "de": "Eine Melodie auf der Spieluhr, ein Trommelrhythmus und eine Fanfare – Töne, Trommeln und Klänge auf Emkays Synth. Sag „summ eine Melodie“, „Trommelrhythmus“ oder „feuer mich an“. „Lass uns feiern“ startet die Jamband, „die Party ist vorbei“ stoppt sie.",
+      "nl": "Een liedje op een speeldoos, een drumritme en een fanfare – noten, drums en geluiden op Emkays synth. Zeg “neurie een liedje”, “drumritme” of “moedig me aan”. “Laten we feest vieren” start de jamband, en “het feest is voorbij” stopt hem.",
+      "fr": "Un air de boîte à musique, un rythme de batterie et une fanfare – notes, tambours et sons sur le synthé d'Emkay. Dis « fredonne un air », « rythme de batterie » ou « encourage-moi ». « Faisons la fête » lance le groupe, et « la fête est finie » l'arrête.",
+      "es": "Una melodía de caja de música, un ritmo de batería y una fanfarria – notas, tambores y sonidos en el sintetizador de Emkay. Di «tararea una melodía», «ritmo de batería» o «anímame». «Hagamos una fiesta» pone en marcha la banda, y «se acabó la fiesta» la para.",
+      "it": "Una melodia sul carillon, un ritmo di batteria e una fanfara – note, tamburi e suoni sul sintetizzatore di Emkay. Di “canticchia una melodia”, “ritmo di batteria” o “fai il tifo per me”. “Facciamo festa” fa partire la jam band, e “la festa è finita” la ferma.",
+      "pt-BR": "Uma melodia de caixinha de música, uma batida de bateria e uma fanfarra – notas, tambores e sons no sintetizador do Emkay. Diga “cantarole uma melodia”, “batida de bateria” ou “torça por mim”. “Vamos fazer uma festa” liga a banda, e “a festa acabou” para.",
+      "pt-PT": "Uma melodia de caixa de música, um ritmo de bateria e uma fanfarra – notas, tambores e sons no sintetizador do Emkay. Diz “trauteia uma melodia”, “ritmo de bateria” ou “torce por mim”. “Vamos fazer uma festa” põe a banda a tocar, e “a festa acabou” para-a.",
+      "ca": "Una melodia de capsa de música, un ritme de bateria i una fanfàrria – notes, tambors i sons al sintetitzador de l'Emkay. Digues «taral·leja una melodia», «ritme de bateria» o «anima'm». «Fem festa» posa en marxa la banda, i «la festa s'ha acabat» l'atura.",
+      "gl": "Unha melodía de caixa de música, un ritmo de batería e unha fanfarra – notas, tambores e sons no sintetizador do Emkay. Di «cantaruxa unha melodía», «ritmo de batería» ou «anímame». «Fagamos festa» pon a banda a tocar, e «a festa acabou» párana.",
+      "eu": "Musika-kaxako melodia bat, bateria-erritmo bat eta fanfarre bat – notak, danborrak eta soinuak Emkayren sintetizadorean. Esan «txistukatu melodia bat», «bateria-erritmoa» edo «animatu nazazu». «Egin dezagun jai» esanda jam taldea hasten da, eta «jaia amaitu da» esanda gelditzen da."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=music), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/music.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-music-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-music-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_music_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-music-example",
+        "{{name}}"
+      ],
+      [
+        "MusicSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-faces",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "🤖",
+    "repo": "emkay-voice/ovos-skill-faces-example",
+    "ref": "main",
+    "name": {
+      "en": "Faces and pictures",
+      "da": "Ansigter og billeder",
+      "de": "Gesichter und Bilder",
+      "nl": "Gezichten en plaatjes",
+      "fr": "Visages et images",
+      "es": "Caras e imágenes",
+      "it": "Facce e immagini",
+      "pt-BR": "Rostos e imagens",
+      "pt-PT": "Caras e imagens",
+      "ca": "Cares i imatges",
+      "gl": "Caras e imaxes",
+      "eu": "Aurpegiak eta irudiak"
+    },
+    "description": {
+      "en": "Say “be a robot” and Emkay gets a robot face; “be yourself” brings its own face back. “Show me a star” puts a star on the screen.",
+      "da": "Sig “vær en robot”, så får Emkay et robotansigt; “vær dig selv” giver det eget ansigt tilbage. “Vis mig en stjerne” sætter en stjerne på skærmen.",
+      "de": "Sag „sei ein Roboter“ und Emkay bekommt ein Robotergesicht; „sei du selbst“ bringt sein eigenes zurück. „Zeig mir einen Stern“ zeigt einen Stern.",
+      "nl": "Zeg “wees een robot” en Emkay krijgt een robotgezicht; “wees jezelf” geeft het eigen gezicht terug. “Laat een ster zien” zet een ster op het scherm.",
+      "fr": "Dis « sois un robot » et Emkay prend un visage de robot ; « sois toi-même » lui rend le sien. « Montre-moi une étoile » affiche une étoile.",
+      "es": "Di «sé un robot» y Emkay pone cara de robot; «sé tú mismo» le devuelve la suya. «Enséñame una estrella» pone una estrella en la pantalla.",
+      "it": "Di “sii un robot” ed Emkay prende una faccia da robot; “sii te stesso” gli ridà la sua. “Mostrami una stella” mette una stella sullo schermo.",
+      "pt-BR": "Diga “seja um robô” e o Emkay ganha um rosto de robô; “seja você mesmo” devolve o dele. “Me mostre uma estrela” põe uma estrela na tela.",
+      "pt-PT": "Diz “sê um robô” e o Emkay fica com cara de robô; “sê tu próprio” devolve-lhe a dele. “Mostra-me uma estrela” põe uma estrela no ecrã.",
+      "ca": "Digues «sigues un robot» i l'Emkay posa cara de robot; «sigues tu mateix» li torna la seva. «Mostra'm una estrella» posa una estrella a la pantalla.",
+      "gl": "Di «sé un robot» e o Emkay pon cara de robot; «sé ti mesmo» devólvelle a súa. «Amósame unha estrela» pon unha estrela na pantalla.",
+      "eu": "Esan «izan robot bat» eta Emkayk robot-aurpegia jarriko du; «izan zu zeu» esanda bere aurpegia itzuliko zaio. «Erakutsi izar bat» pantailan izar bat jartzen du."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=faces), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/faces.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-faces-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-faces-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_faces_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-faces-example",
+        "{{name}}"
+      ],
+      [
+        "FacesAndPicturesSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-radio",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "📻",
+    "repo": "emkay-voice/ovos-skill-own-radio-example",
+    "ref": "main",
+    "name": {
+      "en": "Your own radio",
+      "da": "Din egen radio",
+      "de": "Dein eigenes Radio",
+      "nl": "Je eigen radio",
+      "fr": "Ta propre radio",
+      "es": "Tu propia radio",
+      "it": "La tua radio",
+      "pt-BR": "Sua própria rádio",
+      "pt-PT": "A tua rádio",
+      "ca": "La teva ràdio",
+      "gl": "A túa radio",
+      "eu": "Zure irratia"
+    },
+    "description": {
+      "en": "Say “play Emkay Chill” and it plays. The stations are from SomaFM (listener-supported radio, somafm.com), under names of their own here.",
+      "da": "Sig “spil Emkay Chill”, og den spiller. Stationerne er fra SomaFM (lytterstøttet radio, somafm.com) under deres egne navne her.",
+      "de": "Sag „spiel Emkay Chill“ und es läuft. Die Sender kommen von SomaFM (hörerfinanziertes Radio, somafm.com), hier unter eigenen Namen.",
+      "nl": "Zeg “speel Emkay Chill” en het speelt. De zenders komen van SomaFM (luisteraarsradio, somafm.com), hier onder eigen namen.",
+      "fr": "Dis « joue Emkay Chill » et ça joue. Les stations viennent de SomaFM (radio financée par ses auditeurs, somafm.com), ici sous leurs propres noms.",
+      "es": "Di «pon Emkay Chill» y suena. Las emisoras son de SomaFM (radio financiada por sus oyentes, somafm.com), aquí con nombres propios.",
+      "it": "Di “metti Emkay Chill” e suona. Le stazioni sono di SomaFM (radio sostenuta dagli ascoltatori, somafm.com), qui con nomi propri.",
+      "pt-BR": "Diga “toque Emkay Chill” e toca. As estações são da SomaFM (rádio mantida pelos ouvintes, somafm.com), aqui com nomes próprios.",
+      "pt-PT": "Diz “toca Emkay Chill” e toca. As estações são da SomaFM (rádio apoiada pelos ouvintes, somafm.com), aqui com nomes próprios.",
+      "ca": "Digues «posa Emkay Chill» i sona. Les emissores són de SomaFM (ràdio pagada pels oients, somafm.com), aquí amb noms propis.",
+      "gl": "Di «pon Emkay Chill» e soa. As emisoras son de SomaFM (radio financiada polos oíntes, somafm.com), aquí con nomes propios.",
+      "eu": "Esan «jarri Emkay Chill» eta jotzen du. Kateak SomaFM-koak dira (entzuleek ordaindutako irratia, somafm.com), hemen izen propioekin."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=radio), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/radio.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-own-radio-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-own-radio-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_own_radio_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-own-radio-example",
+        "{{name}}"
+      ],
+      [
+        "YourOwnRadioSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-stories",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "🌙",
+    "repo": "emkay-voice/ovos-skill-bedtime-stories-example",
+    "ref": "main",
+    "name": {
+      "en": "Bedtime stories",
+      "da": "Godnathistorier",
+      "de": "Gutenachtgeschichten",
+      "nl": "Verhaaltjes voor het slapengaan",
+      "fr": "Histoires du soir",
+      "es": "Cuentos para dormir",
+      "it": "Storie della buonanotte",
+      "pt-BR": "Histórias para dormir",
+      "pt-PT": "Histórias para adormecer",
+      "ca": "Contes per anar a dormir",
+      "gl": "Contos para durmir",
+      "eu": "Lo egiteko ipuinak"
+    },
+    "description": {
+      "en": "Say “tell me a story from Luna” – or “read the snail who wanted to fly” – and Emkay reads it, a sentence at a time. “Pause” and “continue” work too.",
+      "da": "Sig “fortæl mig en historie fra Luna” – eller “læs sneglen der ville flyve” – så læser Emkay den op, en sætning ad gangen. “Pause” og “fortsæt” virker også.",
+      "de": "Sag „erzähl mir eine Geschichte aus Luna“ – oder „lies die Schnecke, die fliegen wollte“ – und Emkay liest sie vor, Satz für Satz. „Pause“ und „weiter“ gehen auch.",
+      "nl": "Zeg “vertel me een verhaal uit Luna” – of “lees de slak die wilde vliegen” – en Emkay leest het voor, zin voor zin. “Pauze” en “verder” werken ook.",
+      "fr": "Dis « raconte-moi une histoire de Luna » – ou « lis l'escargot qui voulait voler » – et Emkay la lit, phrase par phrase. « Pause » et « continue » marchent aussi.",
+      "es": "Di «cuéntame una historia de Luna» – o «lee el caracol que quería volar» – y Emkay la lee, frase a frase. «Pausa» y «sigue» también funcionan.",
+      "it": "Di “raccontami una storia di Luna” – o “leggi la lumaca che voleva volare” – ed Emkay la legge, una frase alla volta. Anche “pausa” e “continua” funzionano.",
+      "pt-BR": "Diga “conta uma história de Luna” – ou “leia o caracol que queria voar” – e o Emkay lê, uma frase por vez. “Pausa” e “continuar” também funcionam.",
+      "pt-PT": "Diz “conta-me uma história de Luna” – ou “lê o caracol que queria voar” – e o Emkay lê-a, uma frase de cada vez. “Pausa” e “continua” também funcionam.",
+      "ca": "Digues «explica'm una història de Luna» – o «llegeix el cargol que volia volar» – i l'Emkay la llegeix, frase a frase. «Pausa» i «continua» també funcionen.",
+      "gl": "Di «cóntame unha historia de Luna» – ou «le o caracol que quería voar» – e o Emkay léa, frase a frase. «Pausa» e «continúa» tamén funcionan.",
+      "eu": "Esan «kontatu Luna-ren istorio bat» – edo «irakurri hegan egin nahi zuen barraskiloa» – eta Emkayk irakurriko du, esaldiz esaldi. «Pausa» eta «jarraitu» ere badabiltza."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=stories), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/stories.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-bedtime-stories-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-bedtime-stories-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_bedtime_stories_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-bedtime-stories-example",
+        "{{name}}"
+      ],
+      [
+        "BedtimeStoriesSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
+  },
+  {
+    "id": "blocks-house",
+    "kind": "skill",
+    "from": "blocks",
+    "icon": "🏠",
+    "repo": "emkay-voice/ovos-skill-house-example",
+    "ref": "main",
+    "name": {
+      "en": "The house",
+      "da": "Huset",
+      "de": "Das Haus",
+      "nl": "Het huis",
+      "fr": "La maison",
+      "es": "La casa",
+      "it": "La casa",
+      "pt-BR": "A casa",
+      "pt-PT": "A casa",
+      "ca": "La casa",
+      "gl": "A casa",
+      "eu": "Etxea"
+    },
+    "description": {
+      "en": "Good night turns off the light through Home Assistant, and the temperature outside comes from the web (Open-Meteo, here for Copenhagen – change the address to your own place). And when an automation in Home Assistant sends emkay.ha.doorbell (action ovos.send_message), Emkay says someone is at the door. Ask “how is your battery”, and when the charger goes in, it says thanks (the device's sensors).",
+      "da": "Godnat slukker lyset gennem Home Assistant, og temperaturen ude kommer fra nettet (Open-Meteo, her for København – ret adressen til dit eget sted). Og når en automatisering i Home Assistant sender emkay.ha.doorbell (handlingen ovos.send_message), siger Emkay, at der er nogen ved døren. Spørg “hvordan har dit batteri det”, og når laderen sættes i, siger den tak (enhedens sensorer).",
+      "de": "Gute Nacht schaltet das Licht über Home Assistant aus, und die Temperatur draußen kommt aus dem Web (Open-Meteo, hier für Kopenhagen – trag deinen eigenen Ort ein). Und wenn eine Automation in Home Assistant emkay.ha.doorbell schickt (Aktion ovos.send_message), sagt Emkay, dass jemand an der Tür ist. Frag „wie voll ist dein Akku“, und wenn das Ladegerät drankommt, bedankt es sich (die Sensoren des Geräts).",
+      "nl": "Welterusten doet het licht uit via Home Assistant, en de temperatuur buiten komt van het web (Open-Meteo, hier voor Kopenhagen – zet je eigen plek in het adres). En als een automatisering in Home Assistant emkay.ha.doorbell stuurt (actie ovos.send_message), zegt Emkay dat er iemand voor de deur staat. Vraag “hoe vol is je batterij”, en als de lader erin gaat, zegt hij bedankt (de sensoren van het apparaat).",
+      "fr": "Bonne nuit éteint la lumière via Home Assistant, et la température extérieure vient du web (Open-Meteo, ici pour Copenhague – mettez votre propre lieu dans l'adresse). Et quand une automatisation de Home Assistant envoie emkay.ha.doorbell (action ovos.send_message), Emkay dit que quelqu'un est à la porte. Demande « comment va ta batterie », et quand on branche le chargeur, il dit merci (les capteurs de l'appareil).",
+      "es": "Buenas noches apaga la luz mediante Home Assistant, y la temperatura exterior viene de la web (Open-Meteo, aquí para Copenhague: cambia la dirección a tu lugar). Y cuando una automatización de Home Assistant envía emkay.ha.doorbell (acción ovos.send_message), Emkay dice que hay alguien en la puerta. Pregunta «cómo va tu batería», y cuando se enchufa el cargador, da las gracias (los sensores del dispositivo).",
+      "it": "Buonanotte spegne la luce tramite Home Assistant, e la temperatura esterna arriva dal web (Open-Meteo, qui per Copenaghen – cambia l'indirizzo con il tuo luogo). E quando un'automazione in Home Assistant manda emkay.ha.doorbell (azione ovos.send_message), Emkay dice che c'è qualcuno alla porta. Chiedi “come sta la tua batteria”, e quando si attacca il caricatore ringrazia (i sensori del dispositivo).",
+      "pt-BR": "Boa noite apaga a luz pelo Home Assistant, e a temperatura lá fora vem da web (Open-Meteo, aqui para Copenhague – troque o endereço pelo seu lugar). E quando uma automação no Home Assistant manda emkay.ha.doorbell (ação ovos.send_message), o Emkay diz que tem alguém na porta. Pergunte “como está sua bateria”, e quando o carregador é ligado ele agradece (os sensores do aparelho).",
+      "pt-PT": "Boa noite apaga a luz através do Home Assistant, e a temperatura lá fora vem da web (Open-Meteo, aqui para Copenhaga – muda o endereço para o teu sítio). E quando uma automação no Home Assistant envia emkay.ha.doorbell (ação ovos.send_message), o Emkay diz que está alguém à porta. Pergunta “como está a tua bateria”, e quando se liga o carregador agradece (os sensores do aparelho).",
+      "ca": "Bona nit apaga el llum amb el Home Assistant, i la temperatura de fora ve del web (Open-Meteo, aquí per a Copenhaguen: canvia l'adreça al teu lloc). I quan una automatització de Home Assistant envia emkay.ha.doorbell (acció ovos.send_message), l'Emkay diu que hi ha algú a la porta. Pregunta «com va la teva bateria», i quan s'endolla el carregador dona les gràcies (els sensors del dispositiu).",
+      "gl": "Boas noites apaga a luz a través de Home Assistant, e a temperatura de fóra vén da web (Open-Meteo, aquí para Copenhague: cambia o enderezo ao teu lugar). E cando unha automatización de Home Assistant envía emkay.ha.doorbell (acción ovos.send_message), o Emkay di que hai alguén na porta. Pregunta «como vai a túa batería», e cando se enchufa o cargador dá as grazas (os sensores do dispositivo).",
+      "eu": "Gabonek argia itzaltzen dute Home Assistant bidez, eta kanpoko tenperatura webetik dator (Open-Meteo, hemen Kopenhagerako: aldatu helbidea zure tokira). Eta Home Assistant-eko automatizazio batek emkay.ha.doorbell bidaltzen duenean (ovos.send_message ekintza), Emkayk norbait atean dagoela esaten du. Galdetu «nola dago zure bateria», eta kargagailua konektatzean eskerrak ematen ditu (gailuaren sentsoreak)."
+    },
+    "replace": [
+      [
+        "\nOne of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=house), or start your own from it in\nEmkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI\n([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/house.json)): change it there.\n",
+        "\n"
+      ],
+      [
+        "emkay-voice/ovos-skill-house-example",
+        "{{repo}}"
+      ],
+      [
+        "ovos-skill-house-example.emkay-voice",
+        "{{id}}"
+      ],
+      [
+        "ovos_skill_house_example",
+        "{{module}}"
+      ],
+      [
+        "ovos-skill-house-example",
+        "{{name}}"
+      ],
+      [
+        "TheHouseSkill",
+        "{{Class}}"
+      ],
+      [
+        "\"author\": \"emkay-voice\"",
+        "\"author\": \"{{author}}\""
+      ],
+      [
+        "{name = \"emkay-voice\"}",
+        "{name = \"{{author}}\"}"
+      ]
+    ]
   }
 ]
