@@ -62,8 +62,9 @@ window.Gallery = (() => {
     // made in Emkay Blocks: open it as blocks again
     if (s.blocks) {
       const asBlocks = document.createElement("a");
-      asBlocks.className = "open small ghost"; asBlocks.target = "_blank"; asBlocks.rel = "noopener";
-      asBlocks.href = `https://blocks.emkay.ai/?open=${encodeURIComponent(s.repo)}&lang=${encodeURIComponent(lang)}`;
+      // the Blocks tab you have (emkay-voice/blocks#21): not loaded again, its Emkay kept
+      asBlocks.className = "open small ghost"; asBlocks.target = "emkay-blocks";
+      asBlocks.href = `https://blocks.emkay.ai/#open=${encodeURIComponent(s.repo)}&lang=${encodeURIComponent(lang)}`;
       asBlocks.textContent = t("gal_blocks_open");
       el.querySelector(".btns").append(asBlocks);
     }
@@ -85,8 +86,8 @@ window.Gallery = (() => {
     el.querySelector(".py").textContent = b.code + (b.packages.length ? `\n\n# ${b.packages.join(", ")}` : "");
     const btns = el.querySelector(".btns");
     const use = document.createElement("a");
-    use.className = "open small"; use.target = "_blank"; use.rel = "noopener";
-    use.href = `https://blocks.emkay.ai/?block=${encodeURIComponent(b.from)}&lang=${encodeURIComponent(lang)}`;
+    use.className = "open small"; use.target = "emkay-blocks";
+    use.href = `https://blocks.emkay.ai/#block=${encodeURIComponent(b.from)}&lang=${encodeURIComponent(lang)}`;
     use.textContent = t("gal_bl_use");
     const code = document.createElement("button");
     code.type = "button"; code.className = "open small ghost"; code.textContent = t("gal_bl_code");
