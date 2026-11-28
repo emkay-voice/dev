@@ -184,7 +184,10 @@ function showExamples() {
     const link = (href, text, ghost, title) => {
       const a = document.createElement("a");
       a.className = "open small" + (ghost ? " ghost" : "");
-      a.target = "_blank"; a.rel = "noopener"; a.href = href; a.textContent = text;
+      // to Emkay Blocks: the Blocks tab you have (emkay-voice/blocks#21) – not loaded again, its Emkay kept
+      if (href.startsWith("https://blocks.emkay.ai/#")) a.target = "emkay-blocks";
+      else { a.target = "_blank"; a.rel = "noopener"; }
+      a.href = href; a.textContent = text;
       if (title) a.title = title;
       btns.append(a);
       return a;
@@ -196,7 +199,7 @@ function showExamples() {
     // a plugin has no sentences to try: its code is the thing to see
     if (x.kind !== "plugin") link(`https://app.emkay.ai/?install=github:${x.repo}`, t("gal_try"));
     // made in Emkay Blocks: it opens as blocks again
-    if (x.from === "blocks") link(`https://blocks.emkay.ai/?open=${encodeURIComponent(x.repo)}&lang=${encodeURIComponent(lang)}`, t("gal_blocks_open"), true);
+    if (x.from === "blocks") link(`https://blocks.emkay.ai/#open=${encodeURIComponent(x.repo)}&lang=${encodeURIComponent(lang)}`, t("gal_blocks_open"), true);
     link(`https://vscode.dev/github/${x.repo}`, t("gal_ex_open_code"), true, t("gal_ex_open_code_hint"));
     box.append(el);
   }
