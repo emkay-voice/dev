@@ -18,8 +18,8 @@
 // Nothing here is tested: the cards say so. Tested skills are in the store.
 //
 // The blocks gallery (<out>/blocks.json): blocks people made in Emkay Blocks
-// and shared – the blocks of a skill above that was made in Blocks (its
-// blocks.json), and *.emkay-block.json files in repositories with the topic
+// and shared – the blocks of a skill above that its maker ticked Share it on
+// (its blocks.json, "shared": true), and *.emkay-block.json files in repositories with the topic
 // `emkay-block`. Each is a small Python function; Blocks shows all of it
 // before it is used (blocks.emkay.ai/?block=…).
 import fs from "fs";
@@ -89,7 +89,9 @@ for (const r of found.slice(0, MAX)) {
       try {
         const p = JSON.parse(await raw(repo, ref, "blocks.json"));
         madeInBlocks = p.emkayBlocks === 1;
-        for (const b of p.myBlocks || []) blockCard(r, b, `${repo}#${b.id}`);
+        // only the blocks their maker shared (Share it in the block editor): a skill opened as
+        // blocks has many that only work in it
+        for (const b of (p.myBlocks || []).filter((x) => x && x.shared === true)) blockCard(r, b, `${repo}#${b.id}`);
       } catch { /* not one of Blocks' */ }
     }
     const name = {}, description = {}, examples = {};
