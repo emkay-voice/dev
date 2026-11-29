@@ -10,9 +10,12 @@
 // code.emkay.ai lands here. Back again in this browser: straight to
 // vscode.dev, which opens with the Emkay profile (set as the default for new
 // windows the first time). The first time – or with ?setup – the three
-// clicks in VS Code, then the Emkay profile.
+// clicks in VS Code, then the Emkay profile. With ?skill=github:owner/repo
+// (the store, See my skill) the button first puts the skill on the clipboard,
+// where Emkay Code's "Open the skill you came with" finds it (emkay-voice/code#5).
 try {
-  if (localStorage.getItem("emkay-code-ready") && !new URLSearchParams(location.search).has("setup")) {
+  const q = new URLSearchParams(location.search);
+  if (localStorage.getItem("emkay-code-ready") && !q.has("setup") && !q.has("skill")) {
     location.replace("https://vscode.dev/");
   }
 } catch {}
@@ -45,6 +48,8 @@ try {
                         color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
   ol.guide p { margin: 0; color: var(--soft); font-size: 16px; }
   ol.guide a.shot { display: block; }
+  #skill h1 { letter-spacing: .05em; }
+  #setup.after h1 { font-size: 22px; letter-spacing: .05em; margin-top: 40px; }
   ol.guide img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); display: block; }
   @media (max-width: 760px) { ol.guide > li { grid-template-columns: 1fr; } }
 </style>
@@ -56,13 +61,19 @@ try {
   <select id="lang" aria-label="Language"></select>
 </div>
 
-<h1 data-t="start_title"></h1>
-<p class="lead" data-t="start_lead"></p>
-<p><a class="open go" id="go" data-t="start_btn"></a></p>
+<section id="skill" hidden>
+  <h1 id="skill-title"></h1>
+  <p class="lead" data-t="start_skill_lead"></p>
+  <p><a class="open go" id="go-skill" data-t="start_skill_btn"></a></p>
+</section>
 
-<ol class="guide" id="guide"></ol>
-
-<p><a class="open go" id="go2" data-t="start_btn"></a></p>
+<section id="setup">
+  <h1 id="setup-title" data-t="start_title"></h1>
+  <p class="lead" data-t="start_lead"></p>
+  <p id="go-row"><a class="open go" id="go" data-t="start_btn"></a></p>
+  <ol class="guide" id="guide"></ol>
+  <p id="go2-row"><a class="open go" id="go2" data-t="start_btn"></a></p>
+</section>
 <p class="more">
   <a class="go" id="done" href="https://vscode.dev/" data-t="start_done"></a>
   <a href="../#browser" data-t="start_guide"></a>
@@ -90,18 +101,45 @@ function pickLang() {
 let lang = pickLang();
 const t = (key) => TEXTS[lang][key] ?? TEXTS.en[key];
 
+// ?skill=github:owner/repo[@ref][&name=…]: a skill to open in Emkay Code
+const params = new URLSearchParams(location.search);
+const want = (params.get("skill") || "").match(/^github:([\w.-]+\/[\w.-]+)(?:@([\w./-]+))?$/);
+const skill = want ? { emkaySkill: 1, repo: want[1], ref: want[2] || "", name: params.get("name") || "" } : null;
+let ready = false;
+try { ready = !!localStorage.getItem("emkay-code-ready"); } catch {}
+
 function render() {
   document.documentElement.lang = lang;
-  document.title = t("start_title");
+  document.title = skill ? t("start_skill_title").replace("{skill}", skill.name || skill.repo) : t("start_title");
   document.querySelectorAll("[data-t]").forEach((el) => { el.innerHTML = t(el.dataset.t); });
+  if (skill) {
+    document.getElementById("skill-title").textContent = t("start_skill_title").replace("{skill}", skill.name || skill.repo);
+    // set up before: only the skill; the first time: the three clicks under it, one button for both
+    document.getElementById("setup").hidden = ready;
+    document.getElementById("setup").classList.add("after");
+    document.getElementById("setup-title").innerHTML = t("start_first");
+    document.getElementById("go-row").hidden = document.getElementById("go2-row").hidden = true;
+  }
   Guide.render(document.getElementById("guide"), t, "../../", 1, 3);
 }
 
 // going on to VS Code: next time this browser goes straight there
+const next = () => (ready ? "https://vscode.dev/" : PROFILE);
 for (const id of ["go", "go2"]) document.getElementById(id).href = PROFILE;
+document.getElementById("go-skill").href = next();
 document.querySelectorAll("a.go").forEach((a) => a.addEventListener("click", () => {
   try { localStorage.setItem("emkay-code-ready", "1"); } catch {}
 }));
+if (skill) {
+  document.getElementById("skill").hidden = false;
+  // the skill on the clipboard first (a click may write it), then VS Code
+  document.getElementById("go-skill").addEventListener("click", async (e) => {
+    e.preventDefault();
+    const to = next();
+    try { await navigator.clipboard.writeText(JSON.stringify(skill)); } catch {}
+    location.href = to;
+  });
+}
 
 const picker = document.getElementById("lang");
 for (const l of LANGS) picker.append(new Option(TEXTS[l]._name, l));

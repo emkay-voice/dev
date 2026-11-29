@@ -56,7 +56,8 @@ window.Gallery = (() => {
     const [tryIt, code] = el.querySelectorAll(".btns a");
     tryIt.href = `https://app.emkay.ai/?install=github:${s.repo}`;
     tryIt.textContent = t("gal_try");
-    code.href = `https://vscode.dev/github/${s.repo}`;
+    // your own copy in Emkay Code, no account (code.emkay.ai, emkay-voice/code#5)
+    code.href = `https://code.emkay.ai/?skill=github:${s.repo}&name=${encodeURIComponent(pick(s.name, lang) || s.title || "")}&lang=${encodeURIComponent(lang)}`;
     code.textContent = t("gal_code");
     code.title = t("gal_code_hint").replace(/<[^>]+>/g, "");
     // made in Emkay Blocks: open it as blocks again
