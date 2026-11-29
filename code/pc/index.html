@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emkay Code – on your own PC</title>
+<meta name="description" content="Emkay Code on your own PC: just the extension, or the full workshop in a container.">
+<meta name="theme-color" content="#05070a">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body>
+<main>
+<div class="top">
+  <div class="crumbs"><a href="../../">EMKAY DEV</a><span class="sep">›</span><a href="../">Emkay Code</a><span class="sep">›</span><a href="./" data-t="way_pc_h"></a></div>
+  <select id="lang" aria-label="Language"></select>
+</div>
+<section class="pagehead">
+  <h1 data-t="way_pc_h"></h1>
+  <p class="tag" data-t="pc_lead"></p>
+</section>
+
+<!-- two ways on a PC: Emkay Code alone (easy), or the full workshop in Docker -->
+<div class="tracks">
+  <a class="card" href="#easy"><h3 data-t="pc_easy_h"></h3><p class="time" data-t="pc_easy_time"></p><p data-t="pc_easy_p"></p></a>
+  <a class="card" href="#full"><h3 data-t="pc_full_h"></h3><p class="time" data-t="pc_full_time"></p><p data-t="pc_full_p"></p></a>
+</div>
+
+<h2 id="easy" data-t="pc_easy_h"></h2>
+<div class="card">
+  <ol class="steps">
+    <li data-t="pc_e1"></li>
+    <li data-t="pc_e2"></li>
+    <li data-t="pc_e3"></li>
+    <li data-t="pc_e4"></li>
+  </ol>
+</div>
+<details class="more"><summary data-t="pc_e_more_h"></summary><div data-t="pc_e_more"></div></details>
+
+<h2 id="full" data-t="pc_full_h"></h2>
+<div class="card">
+  <ol class="steps">
+    <li data-t="pc_f1"></li>
+    <li data-t="pc_f2"></li>
+    <li data-t="pc_f3"></li>
+    <li data-t="pc_f4"></li>
+    <li data-t="pc_f5"></li>
+  </ol>
+</div>
+<details class="more"><summary data-t="pc_os_h"></summary>
+  <div class="os"><div data-t="pc_os_win"></div><div data-t="pc_os_mac"></div><div data-t="pc_os_linux"></div></div>
+</details>
+<details class="more"><summary data-t="pc_trouble_h"></summary><div data-t="pc_trouble"></div></details>
+
+<h2 data-t="deeper_h"></h2>
+<div class="cards deeper">
+  <a class="card" href="../skill/"><div class="icon">📄</div><h3 data-t="deep_skill_h"></h3><p data-t="deep_skill_p"></p></a>
+  <a class="card" href="../share/"><div class="icon">🌍</div><h3 data-t="deep_share_h"></h3><p data-t="deep_share_p"></p></a>
+</div>
+<nav class="next"><a class="open small ghost" href="../" data-t="nav_code"></a></nav>
+
+<footer>
+  <p><a href="https://github.com/emkay-voice/code">Emkay Code</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> ·
+     <a href="https://github.com/emkay-voice/ovos-skill-hello-example" data-t="f_template"></a> ·
+     <a href="https://github.com/andlo/ovos-tui-client">ovos-tui-client</a> ·
+     <a href="https://emkay.ai/">emkay.ai</a> ·
+     <a href="https://store.emkay.ai/" data-t="f_store"></a> ·
+     <a href="https://openvoiceos.github.io/ovos-technical-manual/">OVOS technical manual</a></p>
+  <p data-t="f_note"></p>
+</footer>
+</main>
+<script src="../../texts.js"></script>
+<script src="../../page.js"></script>
+<script>
+Page.start({ title: "title_pc", description: "pc_lead" });
+</script>
+</body>
+</html>

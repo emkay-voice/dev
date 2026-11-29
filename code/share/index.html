@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emkay Code – share your skill</title>
+<meta name="description" content="On GitHub, on your phone, in See my skill, as a pull request, and into the store.">
+<meta name="theme-color" content="#05070a">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body>
+<main>
+<div class="top">
+  <div class="crumbs"><a href="../../">EMKAY DEV</a><span class="sep">›</span><a href="../">Emkay Code</a><span class="sep">›</span><a href="./" data-t="p_share_h"></a></div>
+  <select id="lang" aria-label="Language"></select>
+</div>
+<section class="pagehead">
+  <h1 data-t="p_share_h"></h1>
+  <p class="tag" data-t="p_share_lead"></p>
+</section>
+<!-- the skill on your own phone: from GitHub, with Emkay: Send to my Emkay
+     (vscode-emkay) and Emkay's ?install=github:owner/repo (emkay#49) -->
+<h2 id="github" data-t="phone_h"></h2>
+<p class="lead" data-t="phone_lead"></p>
+<div class="card">
+  <ol class="steps">
+    <li data-t="phone_1"></li>
+    <li data-t="phone_2"></li>
+    <li data-t="phone_3"></li>
+    <li data-t="phone_4"></li>
+  </ol>
+  <p class="small" data-t="phone_note"></p>
+</div>
+
+<!-- See my skill (dev#2): skills people show, found by the topic emkay-skill
+     (tools/build_gallery.mjs, rebuilt every few hours) – not tested, not a store -->
+<h2 id="gallery" data-t="gal_h"></h2>
+<p class="lead" data-t="gal_lead"></p>
+<div class="cards" id="gallery-cards"></div>
+<p class="gal-all"><a id="gallery-all" class="open ghost" href="../../gallery/" hidden></a></p>
+<div class="card"><p data-t="gal_how"></p><p data-t="gal_how_dev"></p><p class="small" data-t="gal_away"></p></div>
+
+<!-- a fork, and back as a pull request: how a skill gets better -->
+<h2 id="fork" data-t="gal_fork_h"></h2>
+<div class="card" data-t="gal_fork"></div>
+
+<!-- into the store by itself: Klondike finds it (topics), PyPI + a release
+     (Looks Complete), the store's nightly test in a real Emkay -->
+<h2 id="store" data-t="next_h"></h2>
+<p class="lead" data-t="next_p"></p>
+<div class="card">
+  <ol class="steps">
+    <li data-t="next_1"></li>
+    <li data-t="next_2"></li>
+    <li data-t="next_3"></li>
+  </ol>
+  <p class="small" data-t="next_more"></p>
+</div>
+<nav class="next"><a class="open small ghost" href="../" data-t="nav_code"></a></nav>
+
+<footer>
+  <p><a href="https://github.com/emkay-voice/code">Emkay Code</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> ·
+     <a href="https://github.com/emkay-voice/ovos-skill-hello-example" data-t="f_template"></a> ·
+     <a href="https://github.com/andlo/ovos-tui-client">ovos-tui-client</a> ·
+     <a href="https://emkay.ai/">emkay.ai</a> ·
+     <a href="https://store.emkay.ai/" data-t="f_store"></a> ·
+     <a href="https://openvoiceos.github.io/ovos-technical-manual/">OVOS technical manual</a></p>
+  <p data-t="f_note"></p>
+</footer>
+</main>
+<script src="../../texts.js"></script>
+<script src="../../page.js"></script>
+<script src="../../gallery.js"></script>
+<script>
+const t = Page.t;
+let lang = Page.lang;
+// See my skill (gallery/skills.json, gallery.js): the three last updated here,
+// all of them – to search and sort – on gallery/
+let gallery = null;
+Gallery.load("../../").then((g) => { gallery = g; renderGallery(); });
+function renderGallery() {
+  const box = document.getElementById("gallery-cards");
+  box.innerHTML = "";
+  const skills = [...(gallery?.skills || [])].sort((a, b) => (b.updated || "").localeCompare(a.updated || ""));
+  if (!skills.length) {
+    const p = document.createElement("p");
+    p.className = "gal-empty";
+    p.innerHTML = t("gal_empty");
+    box.append(p);
+  }
+  for (const s of skills.slice(0, 3)) box.append(Gallery.card(s, t, lang));
+  const all = document.getElementById("gallery-all");
+  all.textContent = t("gal_see_all").replace("{n}", skills.length);
+  all.hidden = !skills.length;
+}
+
+Page.start({ title: "title_share", description: "p_share_lead", render: (_, l) => { lang = l; renderGallery(); } });
+</script>
+</body>
+</html>

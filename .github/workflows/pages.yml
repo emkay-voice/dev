@@ -47,8 +47,11 @@ jobs:
       - name: The page
         run: |
           mkdir -p _site
-          cp index.html texts.js gallery.js guide.js icon.svg CNAME _site/
-          mkdir -p _site/code/start _site/blocks && cp code/index.html _site/code/ && cp code/start/index.html _site/code/start/ && cp blocks/index.html _site/blocks/
+          cp index.html texts.js gallery.js guide.js page.js site.css icon.svg CNAME _site/
+          # code/ and blocks/: an overview each, and pages under them (code#14)
+          for f in code/index.html code/*/index.html blocks/index.html blocks/*/index.html; do
+            mkdir -p "_site/$(dirname "$f")" && cp "$f" "_site/$f"
+          done
           mkdir -p _site/gallery && cp gallery/index.html _site/gallery/
           cp -r img _site/
       - name: The template catalog
