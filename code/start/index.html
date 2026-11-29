@@ -8,9 +8,9 @@
 <link rel="icon" href="../../icon.svg" type="image/svg+xml">
 <script>
 // code.emkay.ai lands here. Back again in this browser: straight to
-// vscode.dev, which opens with the Emkay profile (set as the default for new
-// windows the first time). The first time – or with ?setup – the three
-// clicks in VS Code, then the Emkay profile. With ?skill=github:owner/repo
+// vscode.dev, where Emkay Code is installed (in the Default profile, so every
+// vscode.dev window has it). The first time – or with ?setup – the three
+// clicks that install it, then vscode.dev. With ?skill=github:owner/repo
 // (the store, See my skill) the button first puts the skill on the clipboard,
 // where Emkay Code's "Open the skill you came with" finds it (emkay-voice/code#5).
 try {
@@ -83,8 +83,10 @@ try {
 <script src="../../texts.js"></script>
 <script src="../../guide.js"></script>
 <script>
-// The Emkay profile (a gist): Emkay Code and a few calm settings.
-const PROFILE = "https://vscode.dev/editor/profile/github/9dd92b8cace8bfbf1f9fbd5654077e89";
+// Emkay Code is installed from vscode.dev's Extensions view, into the Default
+// profile: a profile of its own (vscode.dev/editor/profile/…) doesn't stick
+// in vscode.dev – the next visit opens the Default one again.
+const VSCODE = "https://vscode.dev/";
 const LANGS = Object.keys(TEXTS);
 function pickLang() {
   const q = new URLSearchParams(location.search).get("lang");
@@ -124,8 +126,8 @@ function render() {
 }
 
 // going on to VS Code: next time this browser goes straight there
-const next = () => (ready ? "https://vscode.dev/" : PROFILE);
-for (const id of ["go", "go2"]) document.getElementById(id).href = PROFILE;
+const next = () => VSCODE;
+for (const id of ["go", "go2"]) document.getElementById(id).href = VSCODE;
 document.getElementById("go-skill").href = next();
 document.querySelectorAll("a.go").forEach((a) => a.addEventListener("click", () => {
   try { localStorage.setItem("emkay-code-ready", "1"); } catch {}

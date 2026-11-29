@@ -3,7 +3,7 @@
 // shows all of it, code/start/ (behind code.emkay.ai) the first three steps.
 // Texts are guide_<n>_h and guide_<n> in texts.js.
 const Guide = {
-  SHOTS: ["1-profile", "2-trust", "3-new-windows", "4-welcome", "5-templates", "6-name", "7-start", "8-answer", "9-save"],
+  SHOTS: ["1-install", "2-trust", "3-welcome", "4-templates", "5-name", "6-start", "7-answer", "8-save"],
 
   /** Fill <ol> with steps first…last (1-based), images from base (e.g. "../"). */
   render(list, t, base, first = 1, last = Guide.SHOTS.length) {
