@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emkay Code – your skill, file by file</title>
+<meta name="description" content="What is in a skill, the templates, the tests, the debugger.">
+<meta name="theme-color" content="#05070a">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body>
+<main>
+<div class="top">
+  <div class="crumbs"><a href="../../">EMKAY DEV</a><span class="sep">›</span><a href="../">Emkay Code</a><span class="sep">›</span><a href="./" data-t="p_skill_h"></a></div>
+  <select id="lang" aria-label="Language"></select>
+</div>
+<section class="pagehead">
+  <h1 data-t="p_skill_h"></h1>
+  <p class="tag" data-t="p_skill_lead"></p>
+</section>
+<h2 data-t="skill_h"></h2>
+<p class="lead" data-t="skill_lead"></p>
+<div class="files">
+  <div class="file"><div class="name">locale/<span data-t="ex_lang"></span>/hello.intent</div>
+    <pre><span data-t="ex_intent1"></span>
+<span data-t="ex_intent2"></span></pre><p data-t="file_intent"></p></div>
+  <div class="file"><div class="name">locale/<span data-t="ex_lang"></span>/hello.dialog</div>
+    <pre data-t="ex_dialog"></pre><p data-t="file_dialog"></p></div>
+  <div class="file"><div class="name">__init__.py</div>
+    <pre>@intent_handler("hello.intent")
+def handle_hello(self, message):
+    self.speak_dialog("hello")</pre><p data-t="file_code"></p></div>
+  <div class="file"><div class="name">test/end2end/golden_utterances_<span data-t="ex_lang"></span>.jsonl</div>
+    <pre>{"utterance": "<span data-t="ex_intent2"></span>",
+ "intent_label": "hello.intent", …}</pre><p data-t="file_golden"></p></div>
+</div>
+
+<h2 data-t="tpl_h"></h2>
+<p class="lead" data-t="tpl_lead"></p>
+<div class="cards" id="templates"></div>
+
+<h2 data-t="tests_h"></h2>
+<div class="card"><p data-t="tests_p"></p></div>
+
+<h2 id="debug" data-t="debug_h"></h2>
+<div class="card"><p data-t="debug_p"></p></div>
+
+<!-- What's happening? in Emkay (emkay#50): the first place to look when a
+     skill does not answer; the screenshot follows the page's language -->
+<h2 id="watch" data-t="watch_h"></h2>
+<div class="card watch">
+  <img id="watch-shot" src="../../img/activity-en.png" data-t-alt="watch_alt" width="500" height="789" loading="lazy">
+  <div>
+    <p data-t="watch_p"></p>
+    <p class="small" data-t="watch_note"></p>
+  </div>
+</div>
+<h2 data-t="deeper_h"></h2>
+<div class="cards deeper">
+  <a class="card" href="../share/"><div class="icon">🌍</div><h3 data-t="deep_share_h"></h3><p data-t="deep_share_p"></p></a>
+</div>
+<nav class="next"><a class="open small ghost" href="../" data-t="nav_code"></a></nav>
+
+<footer>
+  <p><a href="https://github.com/emkay-voice/code">Emkay Code</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> ·
+     <a href="https://github.com/emkay-voice/ovos-skill-hello-example" data-t="f_template"></a> ·
+     <a href="https://github.com/andlo/ovos-tui-client">ovos-tui-client</a> ·
+     <a href="https://emkay.ai/">emkay.ai</a> ·
+     <a href="https://store.emkay.ai/" data-t="f_store"></a> ·
+     <a href="https://openvoiceos.github.io/ovos-technical-manual/">OVOS technical manual</a></p>
+  <p data-t="f_note"></p>
+</footer>
+</main>
+<script src="../../texts.js"></script>
+<script src="../../page.js"></script>
+<script>
+const t = Page.t;
+let lang = Page.lang;
+// The templates (templates/index.json, made by tools/build_templates.mjs from
+// templates.json); names and descriptions per language, English as fallback.
+let templates = [];
+fetch("../../templates/index.json").then((r) => r.ok ? r.json() : []).then((list) => { templates = list; renderTemplates(); })
+  .catch(() => {});
+const pick = (o) => (o && (o[lang] ?? o[lang.split("-")[0]] ?? o.en)) || "";
+
+function renderTemplates() {
+  const box = document.getElementById("templates");
+  box.innerHTML = "";
+  for (const tpl of templates) {
+    const card = document.createElement("div");
+    card.className = "card tpl";
+    card.innerHTML = `<div class="icon">${tpl.icon || "🧩"}</div><h3></h3><p class="meta"></p><p></p>
+      <a class="open small ghost" href="https://github.com/${tpl.repo}"></a>`;
+    card.querySelector("h3").textContent = pick(tpl.name);
+    card.querySelector(".meta").textContent = `${t("tpl_kind_" + tpl.kind) || tpl.kind} · ${tpl.repo}`;
+    card.querySelectorAll("p")[1].textContent = pick(tpl.description);
+    card.querySelector("a").textContent = t("tpl_open");
+    box.append(card);
+  }
+  const soon = document.createElement("div");
+  soon.className = "card tpl soon";
+  soon.innerHTML = `<div class="icon">➕</div><h3></h3><p></p>`;
+  soon.querySelector("h3").textContent = t("tpl_more_h");
+  soon.querySelector("p").innerHTML = t("tpl_more_p");
+  box.append(soon);
+}
+
+Page.start({ title: "title_skill", description: "p_skill_lead", render: (_, l) => {
+  lang = l;
+  // the What's happening? screenshot: Danish for Danish, else English
+  document.getElementById("watch-shot").src = l === "da" ? "../../img/activity-da.png" : "../../img/activity-en.png";
+  renderTemplates();
+} });
+</script>
+</body>
+</html>

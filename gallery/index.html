@@ -39,12 +39,17 @@
   .open { display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
           padding: 8px 16px; border-radius: 99px; font-size: 14px; }
   .card .open { color: #fff; }
+  button.open { border: 0; cursor: pointer; font: inherit; }
   .open:hover { background: var(--accent-strong); }
   .open.ghost { background: #1b2430; }
   .gal .who { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; margin: 0 0 10px; }
   .gal .who img { width: 22px; height: 22px; border-radius: 50%; }
   .gal .tag { display: inline-block; font-size: 12px; color: #e8c27a; border: 1px solid #6b5a33; border-radius: 99px; padding: 1px 8px; margin-left: auto; }
   .gal .ex { color: #fff; font-style: italic; }
+  .gal pre.py { display: none; margin: 0 0 10px; padding: 10px; background: #0a0d11; border: 1px solid var(--line); border-radius: 10px;
+    font: 12px/1.5 ui-monospace, Menlo, monospace; color: #d4d4d4; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .gal.showpy pre.py { display: block; }
+  .gal .sig { font: 13px ui-monospace, Menlo, monospace; color: #dcdcaa; }
   .gal .btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; }
   .empty { color: var(--muted); grid-column: 1 / -1; }
   h2 { font-weight: 400; font-size: 24px; margin: 40px 0 6px; }
@@ -76,6 +81,12 @@
   <span class="count" id="count"></span>
 </div>
 <div class="cards" id="cards"></div>
+
+<!-- the blocks gallery: blocks made in Emkay Blocks and shared (tools/build_gallery.mjs,
+     gallery/blocks.json) – each a small Python function; Blocks shows all of it before use -->
+<h2 id="blocks" data-t="gal_bl_h"></h2>
+<p class="lead" data-t="gal_bl_lead"></p>
+<div class="cards" id="blocks-cards"></div>
 
 <!-- the examples to start from: the templates (templates/index.json, the same
      list as Emkay: New skill) – theirs is the topic-free side of the page, so a
@@ -167,21 +178,48 @@ function showExamples() {
       <p class="about"></p><div class="btns"></div>`;
     el.querySelector(".icon").textContent = x.icon || "🧩";
     el.querySelector("h3").textContent = pick(x.name);
-    el.querySelector(".who span").textContent = x.repo;
-    el.querySelector(".tag").textContent = t("gal_ex_tag");
+        el.querySelector(".tag").textContent = t("gal_ex_tag");
     el.querySelector(".about").textContent = pick(x.description);
     const btns = el.querySelector(".btns");
-    const link = (href, text, ghost) => {
+    const link = (href, text, ghost, title) => {
       const a = document.createElement("a");
       a.className = "open small" + (ghost ? " ghost" : "");
-      a.target = "_blank"; a.rel = "noopener"; a.href = href; a.textContent = text;
+      // to Emkay Blocks: the Blocks tab you have (emkay-voice/blocks#21) – not loaded again, its Emkay kept
+      if (href.startsWith("https://blocks.emkay.ai/#")) a.target = "emkay-blocks";
+      else { a.target = "_blank"; a.rel = "noopener"; }
+      a.href = href; a.textContent = text;
+      if (title) a.title = title;
       btns.append(a);
+      return a;
     };
+    // the repository's name leads to it on GitHub
+    const repo = el.querySelector(".who span");
+    repo.replaceChildren(Object.assign(document.createElement("a"),
+      { href: `https://github.com/${x.repo}`, target: "_blank", rel: "noopener", textContent: x.repo }));
     // a plugin has no sentences to try: its code is the thing to see
     if (x.kind !== "plugin") link(`https://app.emkay.ai/?install=github:${x.repo}`, t("gal_try"));
-    link(`https://github.com/${x.repo}`, t("gal_ex_code"), true);
+    // made in Emkay Blocks: it opens as blocks again
+    if (x.from === "blocks") link(`https://blocks.emkay.ai/#open=${encodeURIComponent(x.repo)}&lang=${encodeURIComponent(lang)}`, t("gal_blocks_open"), true);
+    link(`https://vscode.dev/github/${x.repo}`, t("gal_ex_open_code"), true, t("gal_ex_open_code_hint"));
     box.append(el);
   }
+}
+
+// the blocks gallery: gallery/blocks.json
+let shared = [];
+function showBlocks() {
+  const box = $("blocks-cards");
+  box.replaceChildren();
+  const q = $("q").value.trim().toLowerCase();
+  const list = shared.filter((b) => !q || q.split(/\s+/).every((w) =>
+    [b.name, b.description, b.owner, b.repo, b.code].join(" ").toLowerCase().includes(w)));
+  if (!list.length) {
+    const p = document.createElement("p");
+    p.className = "empty";
+    p.innerHTML = t("gal_bl_empty");
+    box.append(p);
+  }
+  for (const b of list) box.append(Gallery.blockCard(b, t, lang));
 }
 
 function render() {
@@ -191,6 +229,7 @@ function render() {
   document.querySelectorAll("[data-t-ph]").forEach((el) => { el.placeholder = t(el.dataset.tPh); });
   langNames();
   show();
+  showBlocks();
   showExamples();
 }
 
@@ -202,11 +241,13 @@ picker.onchange = () => {
   try { localStorage.setItem("emkay-site-lang", lang); } catch {}
   render();
 };
-$("q").oninput = show;
+$("q").oninput = () => { show(); showBlocks(); };
 $("langs").onchange = show;
 $("sort").onchange = show;
 render();
 Gallery.load("../").then((g) => { gallery = g; show(); });
+fetch("blocks.json").then((r) => r.ok ? r.json() : { blocks: [] }).catch(() => ({ blocks: [] }))
+  .then((g) => { shared = g.blocks || []; showBlocks(); });
 fetch("../templates/index.json").then((r) => r.ok ? r.json() : []).catch(() => [])
   .then((list) => { examples = list; showExamples(); });
 </script>

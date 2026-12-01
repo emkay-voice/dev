@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emkay Code – in the browser</title>
+<meta name="description" content="Step by step: VS Code in your browser with Emkay next to it.">
+<meta name="theme-color" content="#05070a">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body>
+<main>
+<div class="top">
+  <div class="crumbs"><a href="../../">EMKAY DEV</a><span class="sep">›</span><a href="../">Emkay Code</a><span class="sep">›</span><a href="./" data-t="way_browser_h"></a></div>
+  <select id="lang" aria-label="Language"></select>
+</div>
+<section class="pagehead">
+  <h1 data-t="way_browser_h"></h1>
+  <p class="tag" data-t="browser_lead"></p>
+</section>
+<p><a class="open" href="https://code.emkay.ai/" data-t="guide_go"></a></p>
+<!-- the guide: screenshots from vscode.dev (img/code/, English VS Code),
+     the same steps code/start/ shows the first three of -->
+<ol class="guide" id="guide"></ol>
+<h2 data-t="deeper_h"></h2>
+<div class="cards deeper">
+  <a class="card" href="../skill/"><div class="icon">📄</div><h3 data-t="deep_skill_h"></h3><p data-t="deep_skill_p"></p></a>
+  <a class="card" href="../pc/"><div class="icon">💻</div><h3 data-t="way_pc_h"></h3><p data-t="deep_pc_p"></p></a>
+</div>
+<nav class="next"><a class="open small ghost" href="../" data-t="nav_code"></a></nav>
+
+<footer>
+  <p><a href="https://github.com/emkay-voice/code">Emkay Code</a> · <a href="https://blocks.emkay.ai/">Emkay Blocks</a> ·
+     <a href="https://github.com/emkay-voice/ovos-skill-hello-example" data-t="f_template"></a> ·
+     <a href="https://github.com/andlo/ovos-tui-client">ovos-tui-client</a> ·
+     <a href="https://emkay.ai/">emkay.ai</a> ·
+     <a href="https://store.emkay.ai/" data-t="f_store"></a> ·
+     <a href="https://openvoiceos.github.io/ovos-technical-manual/">OVOS technical manual</a></p>
+  <p data-t="f_note"></p>
+</footer>
+</main>
+<script src="../../texts.js"></script>
+<script src="../../page.js"></script>
+<script src="../../guide.js"></script>
+<script>
+Page.start({ title: "title_browser", description: "browser_lead",
+  render: (t) => Guide.render(document.getElementById("guide"), t, "../../") });
+</script>
+</body>
+</html>

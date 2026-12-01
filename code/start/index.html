@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emkay Code</title>
+<meta name="theme-color" content="#05070a">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<script>
+// code.emkay.ai lands here. Back again in this browser: straight to
+// vscode.dev, where Emkay Code is installed (in the Default profile, so every
+// vscode.dev window has it). The first time – or with ?setup – the three
+// clicks that install it, then vscode.dev. With ?skill=github:owner/repo
+// (the store, See my skill) the button first puts the skill on the clipboard,
+// where Emkay Code's "Open the skill you came with" finds it (emkay-voice/code#5).
+try {
+  const q = new URLSearchParams(location.search);
+  if (localStorage.getItem("emkay-code-ready") && !q.has("setup") && !q.has("skill")) {
+    location.replace("https://vscode.dev/");
+  }
+} catch {}
+</script>
+<style>
+  :root { --bg: #05070a; --card: #141b24; --ink: #fff; --muted: #8a96a8; --line: #232c38;
+          --accent: #22a7f0; --accent-strong: #1478c8; --soft: #c7d0dc; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  main { max-width: 1040px; margin: 0 auto; padding: 0 22px 60px; }
+  .top { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; }
+  .top a.home { color: var(--muted); text-decoration: none; font-size: 14px; letter-spacing: .25em; }
+  .top select { background: var(--card); color: var(--soft); border: 1px solid var(--line);
+                border-radius: 20px; padding: 6px 12px; font: inherit; font-size: 14px; }
+  h1 { font-weight: 300; letter-spacing: .2em; font-size: 34px; margin: 34px 0 8px; }
+  .lead { color: var(--soft); margin: 0 0 22px; font-size: 19px; }
+  .open { display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+          padding: 14px 30px; border-radius: 40px; font-size: 17px; }
+  .open:hover { background: var(--accent-strong); }
+  .more { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 16px 0 0; font-size: 15px; }
+  kbd { font: 14px ui-monospace, Menlo, Consolas, monospace; background: #1b2430; border: 1px solid var(--line);
+        border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; }
+  ol.guide { list-style: none; padding: 0; margin: 26px 0; counter-reset: g; display: grid; gap: 18px; }
+  ol.guide > li { counter-increment: g; background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+                  display: grid; grid-template-columns: 1fr 1.6fr; gap: 22px; padding: 18px 22px; align-items: center; }
+  ol.guide h3 { margin: 0 0 8px; font-size: 18px; display: flex; gap: 10px; align-items: center; }
+  ol.guide h3::before { content: counter(g); flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--accent);
+                        color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; }
+  ol.guide p { margin: 0; color: var(--soft); font-size: 16px; }
+  ol.guide a.shot { display: block; }
+  #skill h1 { letter-spacing: .05em; }
+  #setup.after h1 { font-size: 22px; letter-spacing: .05em; margin-top: 40px; }
+  ol.guide img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); display: block; }
+  @media (max-width: 760px) { ol.guide > li { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <a class="home" href="../">← EMKAY CODE</a>
+  <select id="lang" aria-label="Language"></select>
+</div>
+
+<section id="skill" hidden>
+  <h1 id="skill-title"></h1>
+  <p class="lead" data-t="start_skill_lead"></p>
+  <p><a class="open go" id="go-skill" data-t="start_skill_btn"></a></p>
+</section>
+
+<section id="setup">
+  <h1 id="setup-title" data-t="start_title"></h1>
+  <p class="lead" data-t="start_lead"></p>
+  <p id="go-row"><a class="open go" id="go" data-t="start_btn"></a></p>
+  <ol class="guide" id="guide"></ol>
+  <p id="go2-row"><a class="open go" id="go2" data-t="start_btn"></a></p>
+</section>
+<p class="more">
+  <a class="go" id="done" href="https://vscode.dev/" data-t="start_done"></a>
+  <a href="../#browser" data-t="start_guide"></a>
+</p>
+</main>
+
+<script src="../../texts.js"></script>
+<script src="../../guide.js"></script>
+<script>
+// Emkay Code is installed from vscode.dev's Extensions view, into the Default
+// profile: a profile of its own (vscode.dev/editor/profile/…) doesn't stick
+// in vscode.dev – the next visit opens the Default one again.
+const VSCODE = "https://vscode.dev/";
+const LANGS = Object.keys(TEXTS);
+function pickLang() {
+  const q = new URLSearchParams(location.search).get("lang");
+  let saved = null;
+  try { saved = localStorage.getItem("emkay-site-lang"); } catch {}
+  for (const want of [q, saved, ...(navigator.languages || [navigator.language])]) {
+    if (!want) continue;
+    const w = want.toLowerCase();
+    const hit = LANGS.find((l) => l.toLowerCase() === w) || LANGS.find((l) => l.split("-")[0] === w.split("-")[0]);
+    if (hit) return hit;
+  }
+  return "en";
+}
+let lang = pickLang();
+const t = (key) => TEXTS[lang][key] ?? TEXTS.en[key];
+
+// ?skill=github:owner/repo[@ref][&name=…]: a skill to open in Emkay Code
+const params = new URLSearchParams(location.search);
+const want = (params.get("skill") || "").match(/^github:([\w.-]+\/[\w.-]+)(?:@([\w./-]+))?$/);
+const skill = want ? { emkaySkill: 1, repo: want[1], ref: want[2] || "", name: params.get("name") || "" } : null;
+let ready = false;
+try { ready = !!localStorage.getItem("emkay-code-ready"); } catch {}
+
+function render() {
+  document.documentElement.lang = lang;
+  document.title = skill ? t("start_skill_title").replace("{skill}", skill.name || skill.repo) : t("start_title");
+  document.querySelectorAll("[data-t]").forEach((el) => { el.innerHTML = t(el.dataset.t); });
+  if (skill) {
+    document.getElementById("skill-title").textContent = t("start_skill_title").replace("{skill}", skill.name || skill.repo);
+    // set up before: only the skill; the first time: the three clicks under it, one button for both
+    document.getElementById("setup").hidden = ready;
+    document.getElementById("setup").classList.add("after");
+    document.getElementById("setup-title").innerHTML = t("start_first");
+    document.getElementById("go-row").hidden = document.getElementById("go2-row").hidden = true;
+  }
+  Guide.render(document.getElementById("guide"), t, "../../", 1, 3);
+}
+
+// going on to VS Code: next time this browser goes straight there
+const next = () => VSCODE;
+for (const id of ["go", "go2"]) document.getElementById(id).href = VSCODE;
+document.getElementById("go-skill").href = next();
+document.querySelectorAll("a.go").forEach((a) => a.addEventListener("click", () => {
+  try { localStorage.setItem("emkay-code-ready", "1"); } catch {}
+}));
+if (skill) {
+  document.getElementById("skill").hidden = false;
+  // the skill on the clipboard first (a click may write it), then VS Code
+  document.getElementById("go-skill").addEventListener("click", async (e) => {
+    e.preventDefault();
+    const to = next();
+    try { await navigator.clipboard.writeText(JSON.stringify(skill)); } catch {}
+    location.href = to;
+  });
+}
+
+const picker = document.getElementById("lang");
+for (const l of LANGS) picker.append(new Option(TEXTS[l]._name, l));
+picker.value = lang;
+picker.onchange = () => {
+  lang = picker.value;
+  try { localStorage.setItem("emkay-site-lang", lang); } catch {}
+  render();
+};
+render();
+</script>
+</body>
+</html>
