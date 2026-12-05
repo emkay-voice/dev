@@ -210,7 +210,8 @@ function pickLang() {
   try { saved = localStorage.getItem("emkay-site-lang"); } catch {}
   for (const want of [q, saved, ...(navigator.languages || [navigator.language])]) {
     if (!want) continue;
-    const w = want.toLowerCase();
+    // Norwegian as "no" or "nn" reads the Bokmål texts
+    const w = want.toLowerCase().replace(/^(no|nn)(?=-|$)/, "nb");
     const hit = LANGS.find((l) => l.toLowerCase() === w) || LANGS.find((l) => l.split("-")[0] === w.split("-")[0]);
     if (hit) return hit;
   }
