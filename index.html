@@ -132,6 +132,15 @@
   .way .open { margin-top: auto; align-self: flex-start; }
   .between { text-align: center; color: var(--soft); max-width: 760px; margin: 34px auto 0; }
   .between h3 { color: #fff; font-weight: 500; font-size: 20px; margin: 0 0 8px; }
+  /* learning to code, and the teachers */
+  .way.learn { flex-direction: row; gap: 24px; margin-top: 34px; }
+  .way.learn h2 { margin-top: 0; }
+  .way.learn .buttons .open { margin-top: 0; }
+  @media (max-width: 560px) { .way.learn { flex-direction: column; } }
+  .card.teach { padding: 16px 22px 20px; }
+  .card.teach p { color: var(--soft); margin: 0 0 14px; }
+  .cards .card .buttons { margin-top: auto; gap: 8px; }
+  .cards .card .buttons .open { margin-top: 0; }
   .arrows { font-size: 28px; color: var(--accent); letter-spacing: .3em; }
   .more p { margin: 0 0 12px; color: var(--soft); }
   .hero.solo { grid-template-columns: 1fr; text-align: center; padding-bottom: 26px; }
@@ -179,6 +188,43 @@
   <p data-t="hub_between_p"></p>
 </div>
 
+<!-- Learn to code: the Code Teacher's lessons in Emkay Blocks (blocks/learn) -->
+<div class="way learn">
+  <div class="big">🎓</div>
+  <div>
+    <h2 data-t="hub_learn_h"></h2>
+    <div class="name" data-t="hub_learn_name"></div>
+    <p data-t="hub_learn_p"></p>
+    <div class="buttons">
+      <a class="open" id="to-learn" href="https://blocks.emkay.ai/?learn=say" data-t="hub_learn_btn"></a>
+      <a class="open ghost" id="to-lessons" href="blocks/#learn" data-t="hub_learn_all"></a>
+    </div>
+  </div>
+</div>
+
+<!-- Make a teacher: ovos-teacher-core, for developers -->
+<h2 data-t="tc_h"></h2>
+<div class="card teach">
+  <p data-t="tc_p"></p>
+  <div class="buttons">
+    <a class="open small" href="https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/new-teacher.md" data-t="tc_guide"></a>
+    <a class="open small ghost" href="https://github.com/emkay-voice/ovos-teacher-core/tree/main/examples/capitals" data-t="tc_example"></a>
+    <a class="open small ghost" href="https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/words.md" data-t="tc_words"></a>
+    <a class="open small ghost" href="https://emkay.ai/teachers/" data-t="tc_meet"></a>
+  </div>
+</div>
+
+<!-- Help the teachers: none is reviewed yet; reviews in Discussions or as issues, translations of teacher-core in OVOS Localize -->
+<h2 data-t="ht_h"></h2>
+<p class="lead" data-t="ht_p"></p>
+<div class="cards more">
+  <div class="card"><div class="icon">🔍</div><p data-t="ht_review_p"></p>
+    <div class="buttons"><a class="open small ghost" href="https://github.com/emkay-voice/emkay/discussions/categories/teachers" data-t="ht_disc"></a>
+      <a class="open small ghost" href="https://github.com/orgs/emkay-voice/repositories?q=teacher" data-t="ht_gh"></a></div></div>
+  <div class="card"><div class="icon">🌍</div><p data-t="ht_translate_p"></p>
+    <div class="buttons"><a class="open small ghost" href="https://openvoiceos.github.io/ovos-localize/" data-t="ht_loc"></a></div></div>
+</div>
+
 <h2 data-t="hub_more_h"></h2>
 <div class="cards more">
   <div class="card"><div class="icon">✨</div><p data-t="hub_gallery_p"></p>
@@ -194,7 +240,7 @@
      <a href="https://github.com/emkay-voice/code">Emkay Code</a> ·
      <a href="https://emkay.ai/">emkay.ai</a> ·
      <a href="https://store.emkay.ai/" data-t="f_store"></a> ·
-     <a href="https://github.com/emkay-voice/dev/discussions">Discussions</a></p>
+     <a href="https://github.com/emkay-voice/emkay/discussions/categories/emkay-dev">Discussions</a></p>
   <p data-t="note"></p>
   <p data-t="f_note"></p>
 </footer>
@@ -227,6 +273,9 @@ function render() {
   // Blocks and the code page in the same language
   document.getElementById("to-blocks").href = `blocks/?lang=${encodeURIComponent(lang)}`;
   document.getElementById("to-code").href = `code/?lang=${encodeURIComponent(lang)}`;
+  // the first lesson, and all of them, in the same language
+  document.getElementById("to-learn").href = `https://blocks.emkay.ai/?lang=${encodeURIComponent(lang)}&learn=say`;
+  document.getElementById("to-lessons").href = `blocks/?lang=${encodeURIComponent(lang)}#learn`;
 }
 const picker = document.getElementById("lang");
 for (const l of LANGS) picker.append(new Option(TEXTS[l]._name, l));

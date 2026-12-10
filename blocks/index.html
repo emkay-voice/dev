@@ -24,6 +24,7 @@
     <p class="tag" data-t="b_tag"></p>
     <div class="buttons">
       <a class="open" id="start" href="https://blocks.emkay.ai/" data-t="b_btn_start"></a>
+      <a class="open ghost" href="#learn" data-t="b_btn_learn"></a>
       <a class="open ghost" href="#examples" data-t="b_btn_examples"></a>
     </div>
     <p class="free" data-t="free_line"></p>
@@ -96,6 +97,12 @@
 </div>
 
 <!-- the examples: Blocks' own (blocks.emkay.ai/examples), each opened with ?example= -->
+<!-- Learn to code: the Code Teacher's lessons, from lessons.json (tools/build_lessons.mjs) -->
+<h2 id="learn" data-t="b_learn_h"></h2>
+<p class="lead" data-t="b_learn_lead"></p>
+<div class="lessons" id="lessons"></div>
+<p class="note" data-t="b_learn_note"></p>
+
 <h2 id="examples" data-t="b_ex_h"></h2>
 <p class="lead" data-t="b_ex_lead"></p>
 <div class="cards" id="examples-cards"></div>
@@ -156,10 +163,48 @@ function renderExamples() {
     box.append(card);
   }
 }
+// The Code Teacher's lessons: Blocks' own order and texts (lessons.json), in groups
+const GROUPS = [
+  ["b_learn_g1", ["say", "dice", "remember"]],
+  ["b_learn_g2", ["ifelse", "quiz", "repeat", "times", "lists"]],
+  ["b_learn_g3", ["everyday", "timer", "ondate", "myblock", "question"]],
+  ["b_learn_g4", ["project_morning", "project_quiz"]],
+  ["b_learn_g5", ["function", "golden", "pytest", "dict"]],
+];
+let lessons = null;
+fetch("../lessons.json").then((r) => r.json()).then((l) => { lessons = l; renderLessons(); }).catch(() => {});
+const blocksLang = (l) => ({ en: "en-us", da: "da-dk", de: "de-de", nl: "nl-nl", fr: "fr-fr", es: "es-es", it: "it-it",
+  ca: "ca-es", gl: "gl-es", eu: "eu-es", sv: "sv-se", nb: "nb-no" })[l] || l.toLowerCase();
+function renderLessons() {
+  const box = document.getElementById("lessons");
+  if (!lessons) return;
+  box.innerHTML = "";
+  const texts = lessons.texts[blocksLang(lang)] || lessons.texts["en-us"] || {};
+  const known = new Set(GROUPS.flatMap(([, ids]) => ids));
+  const groups = GROUPS.map(([k, ids]) => [k, ids.filter((id) => lessons.order.includes(id))]);
+  groups.at(-1)[1].push(...lessons.order.filter((id) => !known.has(id)));
+  // *a block's name* in a goal is shown in bold
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const bold = (s) => esc(s).replace(/\*([^*]+)\*/g, "<b>$1</b>");
+  for (const [k, ids] of groups) {
+    if (!ids.length) continue;
+    const card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = `<h3>${t(k)}</h3><ol></ol>`;
+    for (const id of ids) {
+      const x = texts[id] || lessons.texts["en-us"]?.[id] || { title: id, goal: "" };
+      const li = document.createElement("li");
+      li.innerHTML = `<a target="_blank" rel="noopener" href="${blocksUrl(`&learn=${encodeURIComponent(id)}`)}"><span class="n">${lessons.order.indexOf(id) + 1}</span><span class="title">${esc(x.title)}</span><span class="goal">${bold(x.goal)}</span></a>`;
+      card.querySelector("ol").append(li);
+    }
+    box.append(card);
+  }
+}
 Page.start({ title: "b_title", description: "b_description", render: (_, l) => {
   lang = l;
   document.getElementById("start").href = blocksUrl();
   renderExamples();
+  renderLessons();
 } });
 // The demo: "when someone says" with a sentence, a "say" snapped into it,
 // Try it, and Emkay answers. Plain SVG; nothing loads, nothing is sent.

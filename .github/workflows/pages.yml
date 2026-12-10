@@ -5,6 +5,8 @@
 #   gallery/     See my skill: public repos with the topic emkay-skill
 #                (tools/build_gallery.mjs) – rebuilt every six hours, so a
 #                skill its owner takes away is gone within hours
+#   lessons.json the Code Teacher's lessons, from Emkay Blocks
+#                (tools/build_lessons.mjs)
 #   vscode/      the extension (emkay-voice/code, built), for VS Code
 #                for the Web's "Install Extension from Location…" until it is
 #                on the Marketplace / Open VSX
@@ -54,6 +56,8 @@ jobs:
           done
           mkdir -p _site/gallery && cp gallery/index.html _site/gallery/
           cp -r img _site/
+      - name: The Code Teacher's lessons (from Emkay Blocks)
+        run: node tools/build_lessons.mjs _site
       - name: The template catalog
         run: node tools/build_templates.mjs _site/templates
       - name: See my skill (the gallery)
