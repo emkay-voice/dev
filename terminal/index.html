@@ -56,6 +56,7 @@
 <pre class="term"><span class="p">emkay@app:~$</span> man ls
 <span class="p">emkay@app:~$</span> cd /opt/emkay/skills
 <span class="p">emkay@app:~$</span> ovos-say-to "what time is it"
+<span class="p">emkay@app:~$</span> xray
 <span class="p">emkay@app:~$</span> ologs -l error | clip</pre>
 <img class="shot" src="../img/terminal-man.svg" data-t-alt="t_alt_man" style="margin-top: 16px">
 
@@ -63,7 +64,7 @@
 <p class="lead" data-t="t_cmds_lead"></p>
 <div class="cards groups">
   <div class="card"><div class="icon">📁</div><h3 data-t="t_g_files_h"></h3><p><code>ls cd cat less nano find grep cp mv rm tree mount</code></p></div>
-  <div class="card"><div class="icon">🗣️</div><h3 data-t="t_g_ovos_h"></h3><p><code>ovos-say-to ovos-speak ovos-config ologs ls-skills ovos-commands python</code></p></div>
+  <div class="card"><div class="icon">🗣️</div><h3 data-t="t_g_ovos_h"></h3><p><code>ovos-say-to ovos-speak ovos-config ologs ls-skills ovos-commands xray python</code></p></div>
   <div class="card"><div class="icon">🚌</div><h3 data-t="t_g_bus_h"></h3><p><code>bus watch · bus listen · bus emit</code></p></div>
   <div class="card"><div class="icon">📊</div><h3 data-t="t_g_system_h"></h3><p><code>df free top ps uptime systemctl reboot</code></p></div>
   <div class="card"><div class="icon">🧩</div><h3 data-t="t_g_emkay_h"></h3><p><code>emkay status · skills · diff · reset · export · debug · git · pip</code></p></div>
@@ -72,6 +73,15 @@
   <div class="card"><div class="icon">📜</div><h3 data-t="t_g_script_h"></h3><p><code>sh source alias ~/.emkayrc autostart watch</code></p></div>
 </div>
 <p class="lead" data-t="t_cmds_more"></p>
+
+<h2 data-t="t_xray_h"></h2>
+<p class="lead" data-t="t_xray_lead"></p>
+<pre class="term"><span class="p">emkay@app:~$</span> xray "what time is it"
+<span class="p">emkay@app:~$</span> xray why "hello" my-skill
+<span class="p">emkay@app:~$</span> xray test my-skill
+<span class="p">emkay@app:~$</span> xray | issue "my skill doesn't answer"</pre>
+<img class="shot" src="../img/terminal-xray.svg" data-t-alt="t_alt_xray" style="margin-top: 16px">
+<p class="lead" data-t="t_xray_more"></p>
 
 <h2 data-t="t_home_h"></h2>
 <p class="lead" data-t="t_home_lead"></p>
