@@ -123,7 +123,8 @@
   /* the two ways (emkay-voice/dev#4) */
   .ways { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; margin-top: 8px; }
   @media (max-width: 980px) { .ways { grid-template-columns: 1fr; } }
-  .way .peek { width: 100%; border-radius: 10px; border: 1px solid var(--line); margin: 0 0 18px; }
+  .way .peek { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: left top; background: #000;
+               border-radius: 10px; border: 1px solid var(--line); margin: 0 0 18px; }
   .way { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px 26px 24px;
          display: flex; flex-direction: column; }
   .way .big { font-size: 46px; line-height: 1; }
@@ -145,6 +146,17 @@
   .arrows { font-size: 28px; color: var(--accent); letter-spacing: .3em; }
   .more p { margin: 0 0 12px; color: var(--soft); }
   .hero.solo { grid-template-columns: 1fr; text-align: center; padding-bottom: 26px; }
+  /* share, find and get help: as big as the ways */
+  .bigmore { margin-top: 0; }
+  .bigmore .way { text-decoration: none; color: inherit; transition: border-color .15s; }
+  .bigmore .way:hover { border-color: var(--accent); }
+  .bigmore .way p { font-size: 18px; margin-top: 12px; }
+  .bigmore .way p b { display: block; color: #fff; font-size: 24px; font-weight: 500; margin-bottom: 6px; }
+  /* the teachers: small, at the bottom */
+  .small-teach { margin-top: 48px; }
+  .small-teach .card { padding: 14px 18px; }
+  .small-teach h3 { font-size: 16px; }
+  .small-teach p { font-size: 14px; color: var(--muted); }
   .hero.solo .tag { max-width: 760px; margin-left: auto; margin-right: auto; }
 
   .free { display: inline-block; margin: 6px auto 0; padding: 10px 18px; border: 1px solid #1f4f6e; background: #0b1a24; border-radius: 40px; color: #fff; font-size: 16px; }
@@ -172,6 +184,7 @@
     <h2 data-t="hub_blocks_h"></h2>
     <div class="name" data-t="hub_blocks_name"></div>
     <p data-t="hub_blocks_p"></p>
+    <img class="peek" src="img/blocks-peek.webp" data-t-alt="hub_alt_blocks">
     <a class="open" href="blocks/" id="to-blocks" data-t="hub_blocks_btn"></a>
   </div>
   <div class="way">
@@ -179,9 +192,10 @@
     <h2 data-t="hub_code_h"></h2>
     <div class="name" data-t="hub_code_name"></div>
     <p data-t="hub_code_p"></p>
+    <img class="peek" src="img/code/7-answer.webp" data-t-alt="hub_alt_code">
     <a class="open" href="code/" id="to-code" data-t="hub_code_btn"></a>
   </div>
-  <!-- the third way, for those who love a shell (dev#9) -->
+  <!-- the third way, all the way down (dev#9) -->
   <div class="way">
     <div class="big">🖥️</div>
     <h2 data-t="hub_term_h"></h2>
@@ -198,6 +212,14 @@
   <p data-t="hub_between_p"></p>
 </div>
 
+<!-- Share, find and get help: bigger, right after the ways -->
+<h2 data-t="hub_more_h"></h2>
+<div class="ways bigmore">
+  <a class="way" href="gallery/"><div class="big">✨</div><p data-t="hub_gallery_p"></p><span class="open" data-t="hub_open"></span></a>
+  <a class="way" href="https://store.emkay.ai/"><div class="big">🛍️</div><p data-t="hub_store_p"></p><span class="open" data-t="hub_open"></span></a>
+  <a class="way" href="code/#help"><div class="big">🛟</div><p data-t="hub_help_p"></p><span class="open" data-t="hub_open"></span></a>
+</div>
+
 <!-- Learn to code: the Code Teacher's lessons in Emkay Blocks (blocks/learn) -->
 <div class="way learn">
   <div class="big">🎓</div>
@@ -212,37 +234,21 @@
   </div>
 </div>
 
-<!-- Make a teacher: ovos-teacher-core, for developers -->
-<h2 data-t="tc_h"></h2>
-<div class="card teach">
-  <p data-t="tc_p"></p>
-  <div class="buttons">
-    <a class="open small" href="https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/new-teacher.md" data-t="tc_guide"></a>
-    <a class="open small ghost" href="https://github.com/emkay-voice/ovos-teacher-core/tree/main/examples/capitals" data-t="tc_example"></a>
-    <a class="open small ghost" href="https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/words.md" data-t="tc_words"></a>
-    <a class="open small ghost" href="https://emkay.ai/teachers/" data-t="tc_meet"></a>
-  </div>
-</div>
-
-<!-- Help the teachers: none is reviewed yet; reviews in Discussions or as issues, translations of teacher-core in OVOS Localize -->
-<h2 data-t="ht_h"></h2>
-<p class="lead" data-t="ht_p"></p>
-<div class="cards more">
-  <div class="card"><div class="icon">🔍</div><p data-t="ht_review_p"></p>
-    <div class="buttons"><a class="open small ghost" href="https://github.com/emkay-voice/emkay/discussions/categories/teachers" data-t="ht_disc"></a>
-      <a class="open small ghost" href="https://github.com/orgs/emkay-voice/repositories?q=teacher" data-t="ht_gh"></a></div></div>
-  <div class="card"><div class="icon">🌍</div><p data-t="ht_translate_p"></p>
-    <div class="buttons"><a class="open small ghost" href="https://openvoiceos.github.io/ovos-localize/" data-t="ht_loc"></a></div></div>
-</div>
-
-<h2 data-t="hub_more_h"></h2>
-<div class="cards more">
-  <div class="card"><div class="icon">✨</div><p data-t="hub_gallery_p"></p>
-    <a class="open small ghost" href="gallery/" data-t="hub_open"></a></div>
-  <div class="card"><div class="icon">🛍️</div><p data-t="hub_store_p"></p>
-    <a class="open small ghost" href="https://store.emkay.ai/" data-t="hub_open"></a></div>
-  <div class="card"><div class="icon">🛟</div><p data-t="hub_help_p"></p>
-    <a class="open small ghost" href="code/#help" data-t="hub_open"></a></div>
+<!-- For the teachers, small and last: make one (ovos-teacher-core), and help them (none is reviewed yet) -->
+<div class="cards small-teach">
+  <div class="card"><h3 data-t="tc_h"></h3><p data-t="tc_p"></p>
+    <div class="buttons">
+      <a class="open small" href="https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/new-teacher.md" data-t="tc_guide"></a>
+      <a class="open small ghost" href="https://github.com/emkay-voice/ovos-teacher-core/tree/main/examples/capitals" data-t="tc_example"></a>
+      <a class="open small ghost" href="https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/words.md" data-t="tc_words"></a>
+      <a class="open small ghost" href="https://emkay.ai/teachers/" data-t="tc_meet"></a>
+    </div></div>
+  <div class="card"><h3 data-t="ht_h"></h3><p data-t="ht_p"></p><p data-t="ht_review_p"></p><p data-t="ht_translate_p"></p>
+    <div class="buttons">
+      <a class="open small ghost" href="https://github.com/emkay-voice/emkay/discussions/categories/teachers" data-t="ht_disc"></a>
+      <a class="open small ghost" href="https://github.com/orgs/emkay-voice/repositories?q=teacher" data-t="ht_gh"></a>
+      <a class="open small ghost" href="https://openvoiceos.github.io/ovos-localize/" data-t="ht_loc"></a>
+    </div></div>
 </div>
 
 <footer>
@@ -280,6 +286,11 @@ function render() {
   document.title = t("hub_title");
   document.querySelector('meta[name="description"]').content = t("hub_description");
   document.querySelectorAll("[data-t]").forEach((el) => { el.innerHTML = t(el.dataset.t); });
+  document.querySelectorAll("[data-t-alt]").forEach((el) => { el.alt = t(el.dataset.tAlt); });
+  // the big cards: the name as a heading, the rest under it ("<b>Name</b> – what" → "<b>Name</b>What")
+  document.querySelectorAll(".bigmore p").forEach((el) => {
+    el.innerHTML = el.innerHTML.replace(/<\/b>\s*[–—-]\s*(.)/, (m, c) => "</b>" + c.toUpperCase());
+  });
   // Blocks and the code page in the same language
   document.getElementById("to-blocks").href = `blocks/?lang=${encodeURIComponent(lang)}`;
   document.getElementById("to-code").href = `code/?lang=${encodeURIComponent(lang)}`;
