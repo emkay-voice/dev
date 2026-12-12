@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="480" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15">
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<text x="30" y="45" fill="#00afff" xml:space="preserve">╭─────────╮</text>
+<text x="30" y="64" fill="#00afff" xml:space="preserve">│  ◉   ◉  │</text>
+<text x="165" y="64" fill="#e6e6e6" font-weight="bold" xml:space="preserve">E M K A Y   T E R M I N A L</text>
+<text x="30" y="83" fill="#00afff" xml:space="preserve">│   ╰─╯   │</text>
+<text x="165" y="83" fill="#8a8a8a" xml:space="preserve">OpenVoiceOS at your fingertips</text>
+<text x="30" y="102" fill="#00afff" xml:space="preserve">╰─────────╯</text>
+<text x="30" y="140" fill="#5fd787" xml:space="preserve">✓</text>
+<text x="39" y="140" fill="#e6e6e6" xml:space="preserve"> Emkay 2026.12 · build 5123 · profile full · language en</text>
+<text x="30" y="159" fill="#8a8a8a" xml:space="preserve">•</text>
+<text x="39" y="159" fill="#e6e6e6" xml:space="preserve"> Type help to see every command, or man ls to learn your first one. exit or</text>
+<text x="12" y="178" fill="#e6e6e6" xml:space="preserve">    Ctrl+D closes the terminal.</text>
+<text x="30" y="197" fill="#8a8a8a" xml:space="preserve">Try: ls /opt/emkay/skills · emkay status · help ls</text>
+<text x="12" y="235" fill="#5fd787" xml:space="preserve">emkay@app</text>
+<text x="93" y="235" fill="#e6e6e6" xml:space="preserve">:</text>
+<text x="102" y="235" fill="#00afff" xml:space="preserve">~</text>
+<text x="111" y="235" fill="#e6e6e6" xml:space="preserve">$</text>
+</svg>

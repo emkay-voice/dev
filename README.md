@@ -9,9 +9,10 @@ as [emkay.ai](https://github.com/emkay-voice/emkay-voice.github.io):
 
 | What | Where |
 |---|---|
-| Emkay Dev, the way in: blocks or code | `index.html` |
+| Emkay Dev, the way in: blocks, code or the terminal | `index.html` |
 | Emkay Blocks: the blocks way, with examples | `blocks/index.html` (the examples come from blocks.emkay.ai) |
 | Emkay Code: the VS Code way, step by step | `code/index.html` (the old front page's links, `/#help` …, go on there) |
+| Emkay Terminal: the third way, for those who love a shell | `terminal/index.html` (pictures in `img/terminal-*.svg`, made by the manual's `tools/terminal.py`) |
 | Every text, by language | `texts.js` (`hub_*` for the way in) |
 | See my skill: skills people made, and the blocks gallery | `gallery/index.html`, `gallery.js`; the data is built every six hours by `tools/build_gallery.mjs` (topics `emkay-skill` and `emkay-block`) into `gallery/skills.json` and `gallery/blocks.json` |
 | Templates for *Emkay: New skill* | `templates.json` → `templates/<id>.json` + `templates/index.json`, built by `tools/build_templates.mjs` from each template's own repository |

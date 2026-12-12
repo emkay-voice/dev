@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="480" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15">
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<text x="12" y="45" fill="#00afff" font-weight="bold" xml:space="preserve">NAME</text>
+<text x="48" y="64" fill="#e6e6e6" font-weight="bold" xml:space="preserve">ls</text>
+<text x="66" y="64" fill="#e6e6e6" xml:space="preserve"> – list a folder</text>
+<text x="12" y="102" fill="#00afff" font-weight="bold" xml:space="preserve">SYNOPSIS</text>
+<text x="12" y="121" fill="#e6e6e6" xml:space="preserve">    ls [-la1h] [path…]</text>
+<text x="12" y="159" fill="#00afff" font-weight="bold" xml:space="preserve">DESCRIPTION</text>
+<text x="12" y="178" fill="#e6e6e6" xml:space="preserve">    Shows what is in a folder: its files and the folders inside it. Without a</text>
+<text x="12" y="197" fill="#e6e6e6" xml:space="preserve">    name it shows the folder you are in. Folders are coloured, so you can tell</text>
+<text x="12" y="216" fill="#e6e6e6" xml:space="preserve">    them apart.</text>
+<text x="12" y="254" fill="#00afff" font-weight="bold" xml:space="preserve">OPTIONS</text>
+<text x="12" y="273" fill="#e6e6e6" xml:space="preserve">    -l long, -a hidden files too, -1 one per line, -h sizes for people.</text>
+<text x="12" y="292" fill="#e6e6e6" xml:space="preserve">    Every skill&#x27;s folder is in /opt/emkay/skills.</text>
+<text x="12" y="330" fill="#00afff" font-weight="bold" xml:space="preserve">EXAMPLES</text>
+<text x="48" y="349" fill="#e6e6e6" font-weight="bold" xml:space="preserve">ls</text>
+<text x="48" y="368" fill="#e6e6e6" font-weight="bold" xml:space="preserve">ls -l /opt/emkay/skills</text>
+<text x="48" y="387" fill="#e6e6e6" font-weight="bold" xml:space="preserve">ls -la</text>
+<text x="12" y="425" fill="#00afff" font-weight="bold" xml:space="preserve">SEE ALSO</text>
+<text x="12" y="444" fill="#e6e6e6" xml:space="preserve">    cd, tree, stat</text>
+<text x="12" y="463" fill="#5fd787" xml:space="preserve">emkay@app</text>
+<text x="93" y="463" fill="#e6e6e6" xml:space="preserve">:</text>
+<text x="102" y="463" fill="#00afff" xml:space="preserve">~</text>
+<text x="111" y="463" fill="#e6e6e6" xml:space="preserve">$</text>
+</svg>
