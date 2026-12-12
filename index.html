@@ -125,6 +125,9 @@
   @media (max-width: 980px) { .ways { grid-template-columns: 1fr; } }
   .way .peek { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: left top; background: #000;
                border-radius: 10px; border: 1px solid var(--line); margin: 0 0 18px; }
+  /* the picture sits at the bottom, right above the button, so the three line up whatever the text */
+  .way .peek { margin-top: auto; }
+  .way .peek + .open { margin-top: 0; }
   .way { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px 26px 24px;
          display: flex; flex-direction: column; }
   .way .big { font-size: 46px; line-height: 1; }
