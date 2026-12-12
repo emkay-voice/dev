@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emkay Terminal – a shell into OpenVoiceOS, in your browser</title>
+<meta name="description" content="Emkay Terminal: a real terminal into the OpenVoiceOS running in Emkay – for those who love a shell. Nothing to install.">
+<meta name="theme-color" content="#05070a">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<meta property="og:title" content="Emkay Terminal – a shell into OpenVoiceOS, in your browser">
+<meta property="og:description" content="For those who love a shell: help, man, nano, ovos-say-to, bus watch – into the Emkay that is running. Nothing to install.">
+<meta property="og:image" content="https://emkay.ai/emkay.png">
+<style>
+  .shot { width: 100%; max-width: 560px; height: auto; border-radius: 12px; border: 1px solid #2a313b; display: block; }
+  .groups .card code { font-size: 13px; }
+  .groups .card p { font-size: 14px; }
+  pre.term { background: #000; border: 1px solid #2a313b; border-radius: 12px; padding: 14px 16px; overflow-x: auto;
+             color: #e6e6e6; font: 14px/1.5 ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace; }
+  pre.term .p { color: #5fd787; } pre.term .c { color: #8a96a8; }
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <div class="crumbs"><a href="../">EMKAY DEV</a></div>
+  <select id="lang" aria-label="Language"></select>
+</div>
+<section class="hero">
+  <div>
+    <h1>EMKAY <span>TERMINAL</span></h1>
+    <p class="tag" data-t="t_tag"></p>
+    <div class="buttons">
+      <a class="open" href="https://app.emkay.ai/" data-t="t_btn_emkay"></a>
+      <a class="open ghost" href="../code/" data-t="t_btn_code"></a>
+    </div>
+    <p class="free" data-t="free_line"></p>
+    <p class="note" data-t="t_note"></p>
+  </div>
+  <img class="shot" src="../img/terminal-welcome.svg" data-t-alt="t_alt_welcome">
+</section>
+
+<h2 data-t="t_who_h"></h2>
+<p class="lead" data-t="t_who_lead"></p>
+
+<h2 data-t="t_on_h"></h2>
+<p class="lead" data-t="t_on_lead"></p>
+<div class="cards">
+  <div class="card"><div class="num">1</div><h3 data-t="t_on_1_h"></h3><p data-t="t_on_1_p"></p></div>
+  <div class="card"><div class="num">2</div><h3 data-t="t_on_2_h"></h3><p data-t="t_on_2_p"></p></div>
+  <div class="card"><div class="num">3</div><h3 data-t="t_on_3_h"></h3><p data-t="t_on_3_p"></p></div>
+</div>
+
+<h2 data-t="t_first_h"></h2>
+<p class="lead" data-t="t_first_lead"></p>
+<pre class="term"><span class="p">emkay@app:~$</span> man ls
+<span class="p">emkay@app:~$</span> cd /opt/emkay/skills
+<span class="p">emkay@app:~$</span> ovos-say-to "what time is it"
+<span class="p">emkay@app:~$</span> ologs -l error | clip</pre>
+<img class="shot" src="../img/terminal-man.svg" data-t-alt="t_alt_man" style="margin-top: 16px">
+
+<h2 data-t="t_cmds_h"></h2>
+<p class="lead" data-t="t_cmds_lead"></p>
+<div class="cards groups">
+  <div class="card"><div class="icon">📁</div><h3 data-t="t_g_files_h"></h3><p><code>ls cd cat less nano find grep cp mv rm tree mount</code></p></div>
+  <div class="card"><div class="icon">🗣️</div><h3 data-t="t_g_ovos_h"></h3><p><code>ovos-say-to ovos-speak ovos-config ologs ls-skills ovos-commands python</code></p></div>
+  <div class="card"><div class="icon">🚌</div><h3 data-t="t_g_bus_h"></h3><p><code>bus watch · bus listen · bus emit</code></p></div>
+  <div class="card"><div class="icon">📊</div><h3 data-t="t_g_system_h"></h3><p><code>df free top ps uptime systemctl reboot</code></p></div>
+  <div class="card"><div class="icon">🧩</div><h3 data-t="t_g_emkay_h"></h3><p><code>emkay status · skills · diff · reset · export · debug · git · pip</code></p></div>
+  <div class="card"><div class="icon">🔗</div><h3 data-t="t_g_share_h"></h3><p><code>clip paste download upload open issue discuss</code></p></div>
+  <div class="card"><div class="icon">✂️</div><h3 data-t="t_g_text_h"></h3><p><code>sort uniq cut tr sed jq wc diff column</code></p></div>
+  <div class="card"><div class="icon">📜</div><h3 data-t="t_g_script_h"></h3><p><code>sh source alias ~/.emkayrc autostart watch</code></p></div>
+</div>
+<p class="lead" data-t="t_cmds_more"></p>
+
+<h2 data-t="t_home_h"></h2>
+<p class="lead" data-t="t_home_lead"></p>
+<pre class="term"><span class="p">you@house:~$</span> emkay-home shell
+<span class="c"># the same terminal, inside the house's assistant</span></pre>
+
+<h2 data-t="t_safe_h"></h2>
+<p class="lead" data-t="t_safe_lead"></p>
+
+<h2 data-t="deeper_h"></h2>
+<div class="cards deeper">
+  <a class="card" href="https://github.com/emkay-voice/manual/blob/main/docs/15-terminal.md"><div class="icon">📖</div><h3 data-t="t_d_manual_h"></h3><p data-t="t_d_manual_p"></p></a>
+  <a class="card" href="https://github.com/emkay-voice/terminal"><div class="icon">🖥️</div><h3 data-t="t_d_repo_h"></h3><p data-t="t_d_repo_p"></p></a>
+  <a class="card" href="../code/"><div class="icon">💻</div><h3 data-t="deep_code_h"></h3><p data-t="t_d_code_p"></p></a>
+  <a class="card" href="../blocks/"><div class="icon">🧩</div><h3 data-t="deep_blocks_h"></h3><p data-t="t_d_blocks_p"></p></a>
+</div>
+
+<footer>
+  <p><a href="https://github.com/emkay-voice/terminal">Emkay Terminal</a> · <a href="https://pypi.org/project/emkay-terminal/">PyPI</a> ·
+     <a href="../code/">Emkay Code</a> · <a href="../blocks/">Emkay Blocks</a> ·
+     <a href="https://emkay.ai/">emkay.ai</a> ·
+     <a href="https://openvoiceos.github.io/ovos-technical-manual/">OVOS technical manual</a></p>
+  <p data-t="f_note"></p>
+</footer>
+</main>
+<script src="../texts.js"></script>
+<script src="../page.js"></script>
+<script>Page.start({ title: "t_title", description: "t_description" });</script>
+</body>
+</html>
