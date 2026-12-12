@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="480" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15">
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<text x="12" y="26" fill="#5fd787" xml:space="preserve">emkay@app</text>
+<text x="93" y="26" fill="#e6e6e6" xml:space="preserve">:</text>
+<text x="102" y="26" fill="#00afff" xml:space="preserve">~</text>
+<text x="111" y="26" fill="#e6e6e6" xml:space="preserve">$ xray</text>
+<text x="12" y="45" fill="#00afff" xml:space="preserve">💬 “what time is it”</text>
+<text x="210" y="45" fill="#8a8a8a" xml:space="preserve">en</text>
+<text x="39" y="64" fill="#8a8a8a" xml:space="preserve"> 0.00s</text>
+<text x="93" y="64" fill="#e6e6e6" xml:space="preserve">  🎯</text>
+<text x="138" y="64" fill="#5fd787" xml:space="preserve">ovos-skill-date-time.openvoiceos → handle_query_time.intent_handle</text>
+<text x="12" y="83" fill="#5fd787" xml:space="preserve">r.start</text>
+<text x="39" y="102" fill="#8a8a8a" xml:space="preserve"> 0.00s</text>
+<text x="93" y="102" fill="#e6e6e6" xml:space="preserve">  🗣 “It&#x27;s twenty past two.”</text>
+<text x="39" y="121" fill="#8a8a8a" xml:space="preserve"> 0.00s</text>
+<text x="93" y="121" fill="#e6e6e6" xml:space="preserve">  ✓</text>
+<text x="129" y="121" fill="#5fd787" xml:space="preserve">done</text>
+<text x="39" y="140" fill="#8a8a8a" xml:space="preserve">→</text>
+<text x="48" y="140" fill="#e6e6e6" xml:space="preserve"> taken by ovos-skill-date-time.openvoiceos</text>
+<text x="444" y="140" fill="#8a8a8a" xml:space="preserve">· 0.00s</text>
+<text x="12" y="178" fill="#5fd787" xml:space="preserve">emkay@app</text>
+<text x="93" y="178" fill="#e6e6e6" xml:space="preserve">:</text>
+<text x="102" y="178" fill="#00afff" xml:space="preserve">~</text>
+<text x="111" y="178" fill="#e6e6e6" xml:space="preserve">$</text>
+</svg>
