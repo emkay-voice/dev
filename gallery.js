@@ -37,6 +37,26 @@ window.Gallery = (() => {
     return [s.repo, s.owner, s.title, s.about, all(s.name), all(s.description), all(s.examples)].join(" ").toLowerCase();
   }
 
+  /** The address that tries a skill in an Emkay of its own (a profile, emkay-voice/emkay#344). */
+  function tryLink(s, lang) {
+    const want = encodeURIComponent(EMKAY_LANG(lang));
+    if (s.profile) return `https://app.emkay.ai/?setup=${encodeURIComponent(s.profile)}&lang=${want}`;
+    const id = `try-${s.repo.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`.slice(0, 41).replace(/-$/, "");
+    const profile = { id, name: pick(s.name, lang) || s.title || s.repo, skills: { add: [`github:${s.repo}`] } };
+    const bytes = new TextEncoder().encode(JSON.stringify(profile));
+    let bin = "";
+    for (const b of bytes) bin += String.fromCharCode(b);
+    const b64 = btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    return `https://app.emkay.ai/?lang=${want}#setup=${b64}`;
+  }
+  /** "da" -> "da-DK": the language Emkay speaks when tried from here */
+  function EMKAY_LANG(lang) {
+    const map = { en: "en-US", da: "da-DK", de: "de-DE", nl: "nl-NL", fr: "fr-FR", es: "es-ES", it: "it-IT", ca: "ca-ES",
+                  gl: "gl-ES", eu: "eu-ES", sv: "sv-SE", nb: "nb-NO", "pt-br": "pt-BR", "pt-pt": "pt-PT" };
+    const l = String(lang || "en").toLowerCase();
+    return map[l] || map[l.split("-")[0]] || "en-US";
+  }
+
   function card(s, t, lang) {
     const el = document.createElement("div");
     el.className = "card gal";
@@ -54,7 +74,10 @@ window.Gallery = (() => {
     el.querySelector(".meta").textContent = t("gal_meta").replace("{langs}", s.langs.length).replace("{when}", when)
       + (s.stars ? ` · ★ ${s.stars}` : "");
     const [tryIt, code] = el.querySelectorAll(".btns a");
-    tryIt.href = `https://app.emkay.ai/?install=github:${s.repo}`;
+    // tried in an Emkay of its own, never installed in the visitor's own
+    // (emkay-voice/emkay#344): the repository's own .emkay/profile.json, else
+    // a profile made here with the skill straight from GitHub
+    tryIt.href = tryLink(s, lang);
     tryIt.textContent = t("gal_try");
     // your own copy in Emkay Code, no account (code.emkay.ai, emkay-voice/code#5)
     code.href = `https://code.emkay.ai/?skill=github:${s.repo}&name=${encodeURIComponent(pick(s.name, lang) || s.title || "")}&lang=${encodeURIComponent(lang)}`;
@@ -97,5 +120,5 @@ window.Gallery = (() => {
     return el;
   }
 
-  return { load, loadBlocks, card, blockCard, pick, haystack };
+  return { load, loadBlocks, card, blockCard, pick, haystack, tryLink };
 })();

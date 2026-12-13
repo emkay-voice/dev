@@ -179,3 +179,6 @@
   .lessons a .title { color: #fff; }
   .lessons a:hover .title { text-decoration: underline; }
   .lessons a .goal { display: block; color: var(--muted); font-size: 14px; margin-left: 1.6em; }
+/* the profile and the badge on Share (Try it in Emkay, emkay-voice/emkay#344) */
+pre.code { background: #0c1118; border: 1px solid #232c38; border-radius: 10px; padding: 10px 14px; overflow-x: auto;
+  font: 13px/1.45 ui-monospace, Menlo, Consolas, monospace; color: #c7d0dc; white-space: pre-wrap; overflow-wrap: anywhere; }
