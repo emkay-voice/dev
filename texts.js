@@ -4,6 +4,7 @@
 const TEXTS = {};
 
 TEXTS.en = {
+  com_line: "Questions, ideas or something to show? Join in at <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> and <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> in Emkay's discussions on GitHub – reading needs no account.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Try it in Emkay – a link in your README",
   try_lead: "Let people see your skill working without installing anything: one link starts an Emkay of its own with your skill, in the language and at the age it is made for. Their own Emkay isn't touched.",
@@ -352,6 +353,7 @@ TEXTS.en = {
 };
 
 TEXTS.da = {
+  com_line: "Spørgsmål, idéer eller noget at vise frem? Vær med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> i Emkays diskussioner på GitHub – det kræver ingen konto at læse med.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Prøv den i Emkay – et link i din README",
   try_lead: "Lad folk se din skill virke uden at installere noget: ét link starter en Emkay for sig med din skill, på det sprog og til den alder, den er lavet til. Deres egen Emkay røres ikke.",
@@ -700,6 +702,7 @@ TEXTS.da = {
 };
 
 TEXTS.de = {
+  com_line: "Fragen, Ideen oder etwas zum Zeigen? Mach mit in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> und <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> in Emkays Diskussionen auf GitHub – zum Lesen braucht man kein Konto.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ In Emkay ausprobieren – ein Link in deiner README",
   try_lead: "Lass Leute deinen Skill in Aktion sehen, ohne etwas zu installieren: Ein Link startet ein eigenes Emkay mit deinem Skill, in der Sprache und für das Alter, für das er gemacht ist. Ihr eigenes Emkay bleibt unberührt.",
@@ -1039,6 +1042,7 @@ TEXTS.de = {
 };
 
 TEXTS.nl = {
+  com_line: "Vragen, ideeën of iets om te laten zien? Doe mee in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> in de discussies van Emkay op GitHub – meelezen kan zonder account.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Probeer hem in Emkay – een link in je README",
   try_lead: "Laat mensen je skill zien werken zonder iets te installeren: één link start een eigen Emkay met je skill, in de taal en voor de leeftijd waarvoor hij gemaakt is. Hun eigen Emkay blijft onaangeroerd.",
@@ -1378,6 +1382,7 @@ TEXTS.nl = {
 };
 
 TEXTS.fr = {
+  com_line: "Des questions, des idées ou quelque chose à montrer ? Rejoignez <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> et <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> dans les discussions d'Emkay sur GitHub – pas besoin de compte pour lire.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ L'essayer dans Emkay – un lien dans votre README",
   try_lead: "Montrez votre skill en marche sans rien installer : un lien démarre un Emkay à part avec votre skill, dans la langue et pour l'âge pour lesquels il est fait. Leur propre Emkay n'est pas touché.",
@@ -1717,6 +1722,7 @@ TEXTS.fr = {
 };
 
 TEXTS.es = {
+  com_line: "¿Preguntas, ideas o algo que enseñar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> y <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> en las discusiones de Emkay en GitHub; para leer no hace falta cuenta.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Pruébalo en Emkay: un enlace en tu README",
   try_lead: "Deja que la gente vea tu skill funcionando sin instalar nada: un enlace abre un Emkay aparte con tu skill, en el idioma y para la edad para los que está hecho. Su propio Emkay no se toca.",
@@ -2056,6 +2062,7 @@ TEXTS.es = {
 };
 
 TEXTS.it = {
+  com_line: "Domande, idee o qualcosa da mostrare? Partecipa in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nelle discussioni di Emkay su GitHub – per leggere non serve un account.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Provala in Emkay: un link nel tuo README",
   try_lead: "Fai vedere la tua skill in azione senza installare niente: un link avvia un Emkay a parte con la tua skill, nella lingua e per l'età per cui è fatta. Il loro Emkay non viene toccato.",
@@ -2395,6 +2402,7 @@ TEXTS.it = {
 };
 
 TEXTS["pt-BR"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Teste no Emkay: um link no seu README",
   try_lead: "Deixe as pessoas verem sua skill funcionando sem instalar nada: um link abre um Emkay separado com sua skill, no idioma e para a idade para os quais ela foi feita. O Emkay delas não é mexido.",
@@ -2734,6 +2742,7 @@ TEXTS["pt-BR"] = {
 };
 
 TEXTS["pt-PT"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Experimente no Emkay: uma ligação no seu README",
   try_lead: "Deixe as pessoas ver o seu skill a funcionar sem instalar nada: uma ligação abre um Emkay à parte com o seu skill, na língua e para a idade para que foi feito. O Emkay delas não é tocado.",
@@ -3073,6 +3082,7 @@ TEXTS["pt-PT"] = {
 };
 
 TEXTS.ca = {
+  com_line: "Preguntes, idees o alguna cosa per ensenyar? Participa a <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> a les discussions de l'Emkay a GitHub; per llegir no cal cap compte.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Prova'l a Emkay: un enllaç al teu README",
   try_lead: "Deixa que la gent vegi el teu skill funcionant sense instal·lar res: un enllaç obre un Emkay a part amb el teu skill, en l'idioma i per a l'edat per als quals està fet. El seu Emkay no es toca.",
@@ -3412,6 +3422,7 @@ TEXTS.ca = {
 };
 
 TEXTS.gl = {
+  com_line: "Preguntas, ideas ou algo que amosar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nas discusións de Emkay en GitHub; para ler non fai falla conta.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Próbao en Emkay: unha ligazón no teu README",
   try_lead: "Deixa que a xente vexa o teu skill funcionando sen instalar nada: unha ligazón abre un Emkay á parte co teu skill, no idioma e para a idade para os que está feito. O seu Emkay non se toca.",
@@ -3751,6 +3762,7 @@ TEXTS.gl = {
 };
 
 TEXTS.eu = {
+  com_line: "Galderak, ideiak edo erakusteko zerbait? Parte hartu <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> eta <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> atalean, Emkayren GitHubeko eztabaidetan – irakurtzeko ez da konturik behar.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Probatu Emkayn: esteka bat zure README-n",
   try_lead: "Utzi jendeari zure skilla martxan ikusten ezer instalatu gabe: esteka batek Emkay bereizi bat abiarazten du zure skillarekin, egin den hizkuntzan eta adinerako. Haien Emkay ez da ukitzen.",
@@ -4090,6 +4102,7 @@ TEXTS.eu = {
 };
 
 TEXTS.sv = {
+  com_line: "Frågor, idéer eller något att visa? Var med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> och <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> i Emkays diskussioner på GitHub – för att läsa behövs inget konto.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Prova den i Emkay – en länk i din README",
   try_lead: "Låt folk se din skill fungera utan att installera något: en länk startar en egen Emkay med din skill, på det språk och för den ålder den är gjord för. Deras egen Emkay rörs inte.",
@@ -4438,6 +4451,7 @@ TEXTS.sv = {
 };
 
 TEXTS.nb = {
+  com_line: "Spørsmål, ideer eller noe å vise frem? Bli med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev\">Emkay Dev</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> i Emkays diskusjoner på GitHub – det trengs ingen konto for å lese.",
   // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
   try_h: "▶ Prøv den i Emkay – en lenke i README-en din",
   try_lead: "La folk se skillen din virke uten å installere noe: én lenke starter en egen Emkay med skillen din, på språket og for alderen den er laget for. Deres egen Emkay blir ikke rørt.",
