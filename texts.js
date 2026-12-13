@@ -4,6 +4,12 @@
 const TEXTS = {};
 
 TEXTS.en = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Try it in Emkay – a link in your README",
+  try_lead: "Let people see your skill working without installing anything: one link starts an Emkay of its own with your skill, in the language and at the age it is made for. Their own Emkay isn't touched.",
+  try_1: "Put a <b>profile</b> beside your skill, <code>.emkay/profile.json</code> – the skill straight from GitHub (<code>github:you/repo@branch</code>), a language, an age for the teachers, even a pinned version of a skill or of Emkay. The <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">template</a> has one:",
+  try_2: "Then a link in the README starts it – this is the badge:",
+  try_note: "Emkay asks before it starts a profile from a link, and says in red that the skill comes from GitHub and isn't tested by the store. <b>See my skill</b> uses your profile for its <i>Try</i> button, and <b>Emkay Code</b> starts its Emkay with the same file (<i>Emkay: Start with a profile…</i>). Everything a profile can say is in the <a href=\"https://emkay.ai/manual/16-profiles.html\">manual, chapter 16</a>.",
   free_line: "No installing, no account, no cloud, no subscription – it all runs right in your own browser.",
   b_title: "Emkay Blocks – snap a voice skill together",
   b_description: "Make an OpenVoiceOS skill from blocks in your browser, in your own language, and hear Emkay answer. Nothing to install.",
@@ -206,7 +212,7 @@ TEXTS.en = {
   phone_1: "Put the skill on GitHub. Easiest: in Emkay Code, click <b>Only in this browser</b> in the status bar → <b>Put it on GitHub</b>. It signs you in to GitHub (or helps you make a free account) and makes the repository for you. Or start from <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">the template</a>: <b>Use this template</b>. In Codespaces or on a PC: <b>Publish to GitHub</b> in Source Control.",
   phone_2: "When you have changed something: <b>Source Control</b> (the branch icon on the left) → write what you changed → <b>Commit</b>, and <b>Sync</b>. Only what is on GitHub goes to your Emkay.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> → <b>Emkay: Send to my Emkay</b>. Scan the QR code with the camera on the device Emkay runs on, or open the link there: Emkay shows your skill, with a note that the store has not tested it – tap <b>Install</b>.",
-  phone_4: "A new version: commit and sync again, then in Emkay open the menu → <b>From GitHub</b> → <b>Update</b>. That is also where you remove it.",
+  phone_4: "A new version: commit and sync again, then in Emkay open ⚙ → <b>Emkay Dev</b> → <b>From GitHub</b> → <b>Update</b>. That is also where you remove it.",
   phone_note: "Anyone with the link can install your skill the same way. Share it – others can read your code on GitHub and make their own version.",
 
   next_h: "When it works: share it, and into the store",
@@ -221,7 +227,7 @@ TEXTS.en = {
   f_note: "Emkay is built on OpenVoiceOS. Free and open source (Apache 2.0).",
 
   gal_h: "See my skill – what others made",
-  gal_lead: "Skills people have made and want to show – ready or not. Try one in your Emkay, or open its code and make your own version.",
+  gal_lead: "Skills people have made and want to show – ready or not. Try one in an Emkay of its own – your own Emkay isn't touched – or open its code and make your own version.",
   gal_how: "<b>Show yours:</b> put it on GitHub (public) and add the topic <code>emkay-skill</code> to the repository (the ⚙ next to <i>About</i> on its page). It shows up here within a few hours.",
   gal_away: "<b>Take it away:</b> remove the topic, or make the repository private, archive it or delete it – it is gone from here at the next build, within a few hours. Copies people installed keep working on their device until they remove them. Something here that should not be? Tell us on <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Nobody has shown a skill yet – be the first: add the topic <code>emkay-skill</code> to your skill's repository.",
@@ -346,6 +352,12 @@ TEXTS.en = {
 };
 
 TEXTS.da = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Prøv den i Emkay – et link i din README",
+  try_lead: "Lad folk se din skill virke uden at installere noget: ét link starter en Emkay for sig med din skill, på det sprog og til den alder, den er lavet til. Deres egen Emkay røres ikke.",
+  try_1: "Læg en <b>profil</b> ved siden af din skill, <code>.emkay/profile.json</code> – skillen direkte fra GitHub (<code>github:dig/repo@gren</code>), et sprog, en alder til lærerne, ja endda en låst version af en skill eller af Emkay. <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">Skabelonen</a> har en:",
+  try_2: "Så starter et link i README'en den – her er badget:",
+  try_note: "Emkay spørger, før den starter en profil fra et link, og siger med rødt, at skillen kommer fra GitHub og ikke er testet af butikken. <b>Se min skill</b> bruger din profil til sin <i>Prøv</i>-knap, og <b>Emkay Code</b> starter sin Emkay med den samme fil (<i>Emkay: Start med en profil…</i>). Alt, hvad en profil kan, står i <a href=\"https://emkay.ai/manual/16-profiles.html\">manualen, kapitel 16</a>.",
   free_line: "Ingen installation, ingen konto, ingen sky, intet abonnement – det hele kører lige i din egen browser.",
   b_title: "Emkay Blocks – sæt en stemme-skill sammen",
   b_description: "Lav en OpenVoiceOS-skill af blokke i din browser, på dit eget sprog, og hør Emkay svare. Intet at installere.",
@@ -548,7 +560,7 @@ TEXTS.da = {
   phone_1: "Læg skillen på GitHub. Nemmest: i Emkay Code klikker du på <b>Kun i denne browser</b> i statuslinjen → <b>Læg den på GitHub</b>. Den logger dig ind på GitHub (eller hjælper dig med at lave en gratis konto) og laver repositoriet for dig. Eller start fra <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">skabelonen</a>: <b>Use this template</b>. I Codespaces eller på en pc: <b>Publish to GitHub</b> under Source Control.",
   phone_2: "Når du har ændret noget: <b>Source Control</b> (gren-ikonet til venstre) → skriv hvad du ændrede → <b>Commit</b>, og <b>Sync</b>. Kun det, der er på GitHub, kommer over på din Emkay.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> → <b>Emkay: Send til min Emkay</b>. Scan QR-koden med kameraet på den enhed, Emkay kører på, eller åbn linket der: Emkay viser din skill med en besked om, at storen ikke har testet den – tryk <b>Installér</b>.",
-  phone_4: "En ny version: commit og sync igen, og åbn så menuen i Emkay → <b>Fra GitHub</b> → <b>Opdatér</b>. Det er også der, du fjerner den.",
+  phone_4: "En ny version: commit og sync igen, og åbn så ⚙ → <b>Emkay Dev</b> → <b>Fra GitHub</b> → <b>Opdatér</b> i Emkay. Det er også der, du fjerner den.",
   phone_note: "Alle med linket kan installere din skill på samme måde. Del det – andre kan læse din kode på GitHub og lave deres egen version.",
 
   next_h: "Når den virker: del den, og ind i storen",
@@ -563,7 +575,7 @@ TEXTS.da = {
   f_note: "Emkay er bygget på OpenVoiceOS. Gratis og open source (Apache 2.0).",
 
   gal_h: "Se min skill – hvad andre har lavet",
-  gal_lead: "Skills som folk har lavet og vil vise frem – færdige eller ej. Prøv en i din Emkay, eller åbn koden og lav din egen version.",
+  gal_lead: "Skills som folk har lavet og vil vise frem – færdige eller ej. Prøv en i en Emkay for sig – din egen Emkay røres ikke – eller åbn koden og lav din egen version.",
   gal_how: "<b>Vis din egen:</b> læg den på GitHub (offentligt) og giv repositoriet emnet (topic) <code>emkay-skill</code> (⚙ ved <i>About</i> på dets side). Den dukker op her inden for nogle timer.",
   gal_away: "<b>Fjern den igen:</b> fjern emnet, eller gør repositoriet privat, arkivér eller slet det – så er den væk herfra ved næste opdatering, inden for nogle timer. Kopier som folk har installeret, virker videre på deres enhed, til de fjerner dem. Er der noget her, som ikke burde være her? Sig det på <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Ingen har vist en skill endnu – vær den første: giv din skills repositorium emnet <code>emkay-skill</code>.",
@@ -688,6 +700,12 @@ TEXTS.da = {
 };
 
 TEXTS.de = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ In Emkay ausprobieren – ein Link in deiner README",
+  try_lead: "Lass Leute deinen Skill in Aktion sehen, ohne etwas zu installieren: Ein Link startet ein eigenes Emkay mit deinem Skill, in der Sprache und für das Alter, für das er gemacht ist. Ihr eigenes Emkay bleibt unberührt.",
+  try_1: "Leg ein <b>Profil</b> neben deinen Skill, <code>.emkay/profile.json</code> – der Skill direkt von GitHub (<code>github:du/repo@branch</code>), eine Sprache, ein Alter für die Lehrer, sogar eine festgelegte Version eines Skills oder von Emkay. Die <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">Vorlage</a> hat eins:",
+  try_2: "Dann startet es ein Link in der README – das ist das Badge:",
+  try_note: "Emkay fragt, bevor es ein Profil aus einem Link startet, und sagt in Rot, dass der Skill von GitHub kommt und nicht vom Store getestet ist. <b>Zeig meinen Skill</b> nutzt dein Profil für den <i>Ausprobieren</i>-Knopf, und <b>Emkay Code</b> startet sein Emkay mit derselben Datei (<i>Emkay: Mit einem Profil starten…</i>). Alles, was ein Profil kann, steht im <a href=\"https://emkay.ai/manual/16-profiles.html\">Handbuch, Kapitel 16</a>.",
   free_line: "Nichts zu installieren, kein Konto, keine Cloud, kein Abo – alles läuft direkt in deinem eigenen Browser.",
   b_title: "Emkay Blocks – einen Sprach-Skill zusammenstecken",
   b_description: "Bau einen OpenVoiceOS-Skill aus Blöcken im Browser, in deiner Sprache, und hör Emkay antworten. Nichts zu installieren.",
@@ -883,7 +901,7 @@ TEXTS.de = {
   phone_1: "Leg den Skill auf GitHub. Am einfachsten: In Emkay Code in der Statusleiste auf <b>Nur in diesem Browser</b> klicken → <b>Auf GitHub legen</b>. Es meldet dich bei GitHub an (oder hilft dir, ein kostenloses Konto anzulegen) und legt das Repository für dich an. Oder starte mit <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">der Vorlage</a>: <b>Use this template</b>. In Codespaces oder auf einem PC: <b>Publish to GitHub</b> unter Quellcodeverwaltung.",
   phone_2: "Wenn du etwas geändert hast: <b>Quellcodeverwaltung</b> (das Zweig-Symbol links) → schreib, was du geändert hast → <b>Commit</b>, dann <b>Synchronisieren</b>. Nur was auf GitHub ist, kommt auf dein Emkay.",
   phone_3: "<kbd>Strg</kbd>+<kbd>Umschalt</kbd>+<kbd>P</kbd> → <b>Emkay: An mein Emkay senden</b>. Scanne den QR-Code mit der Kamera des Geräts, auf dem Emkay läuft, oder öffne den Link dort: Emkay zeigt deinen Skill mit dem Hinweis, dass der Store ihn nicht getestet hat – tippe auf <b>Installieren</b>.",
-  phone_4: "Eine neue Version: wieder committen und synchronisieren, dann in Emkay Menü → <b>Von GitHub</b> → <b>Aktualisieren</b>. Dort entfernst du ihn auch.",
+  phone_4: "Eine neue Version: wieder committen und synchronisieren, dann in Emkay ⚙ → <b>Emkay Dev</b> → <b>Von GitHub</b> → <b>Aktualisieren</b>. Dort entfernst du ihn auch.",
   phone_note: "Jeder mit dem Link kann deinen Skill genauso installieren. Teile ihn – andere können deinen Code auf GitHub lesen und ihre eigene Version machen.",
   next_h: "Wenn er funktioniert: teilen, und in den Store",
   next_p: "Dein Skill ist schon auf GitHub, wenn du den Schritten oben gefolgt bist. Niemand gibt ihn von Hand frei: er kommt von selbst in den <a href=\"https://store.emkay.ai/\">Emkay-Store</a>, in drei Schritten – meist innerhalb von ein, zwei Tagen.",
@@ -896,7 +914,7 @@ TEXTS.de = {
   f_note: "Emkay baut auf OpenVoiceOS auf. Kostenlos und Open Source (Apache 2.0).",
 
   gal_h: "Sieh dir meinen Skill an – was andere gemacht haben",
-  gal_lead: "Skills, die Leute gemacht haben und zeigen wollen – fertig oder nicht. Probier einen in deinem Emkay aus, oder öffne den Code und mach deine eigene Version.",
+  gal_lead: "Skills, die Leute gemacht haben und zeigen möchten – fertig oder nicht. Probier einen in einem eigenen Emkay aus – dein Emkay bleibt unberührt – oder öffne den Code und mach deine eigene Version.",
   gal_how: "<b>Zeig deinen:</b> leg ihn öffentlich auf GitHub und gib dem Repository das Thema (Topic) <code>emkay-skill</code> (das ⚙ neben <i>About</i> auf seiner Seite). In ein paar Stunden erscheint er hier.",
   gal_away: "<b>Wieder wegnehmen:</b> entferne das Thema, oder mach das Repository privat, archiviere oder lösche es – beim nächsten Aufbau, in ein paar Stunden, ist er hier weg. Installierte Kopien laufen auf den Geräten weiter, bis man sie entfernt. Etwas, das nicht hierher gehört? Sag es uns auf <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Noch hat niemand einen Skill gezeigt – sei der Erste: gib dem Repository deines Skills das Thema <code>emkay-skill</code>.",
@@ -1021,6 +1039,12 @@ TEXTS.de = {
 };
 
 TEXTS.nl = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Probeer hem in Emkay – een link in je README",
+  try_lead: "Laat mensen je skill zien werken zonder iets te installeren: één link start een eigen Emkay met je skill, in de taal en voor de leeftijd waarvoor hij gemaakt is. Hun eigen Emkay blijft onaangeroerd.",
+  try_1: "Zet een <b>profiel</b> naast je skill, <code>.emkay/profile.json</code> – de skill rechtstreeks van GitHub (<code>github:jij/repo@branch</code>), een taal, een leeftijd voor de leraren, zelfs een vaste versie van een skill of van Emkay. Het <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">sjabloon</a> heeft er een:",
+  try_2: "Dan start een link in de README het – dit is de badge:",
+  try_note: "Emkay vraagt het eerst voordat hij een profiel uit een link start, en zegt in rood dat de skill van GitHub komt en niet door de winkel is getest. <b>Bekijk mijn skill</b> gebruikt je profiel voor de knop <i>Proberen</i>, en <b>Emkay Code</b> start zijn Emkay met hetzelfde bestand (<i>Emkay: Starten met een profiel…</i>). Alles wat een profiel kan, staat in de <a href=\"https://emkay.ai/manual/16-profiles.html\">handleiding, hoofdstuk 16</a>.",
   free_line: "Niets installeren, geen account, geen cloud, geen abonnement – alles draait gewoon in je eigen browser.",
   b_title: "Emkay Blocks – zet een spraakskill in elkaar",
   b_description: "Maak een OpenVoiceOS-skill van blokken in je browser, in je eigen taal, en hoor Emkay antwoorden. Niets te installeren.",
@@ -1216,7 +1240,7 @@ TEXTS.nl = {
   phone_1: "Zet de skill op GitHub. Het makkelijkst: klik in Emkay Code op <b>Alleen in deze browser</b> in de statusbalk → <b>Op GitHub zetten</b>. Hij logt je in bij GitHub (of helpt je een gratis account te maken) en maakt de repository voor je. Of begin met <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">de sjabloon</a>: <b>Use this template</b>. In Codespaces of op een pc: <b>Publish to GitHub</b> bij Broncodebeheer.",
   phone_2: "Als je iets hebt veranderd: <b>Broncodebeheer</b> (het takpictogram links) → schrijf wat je veranderde → <b>Commit</b>, en <b>Synchroniseren</b>. Alleen wat op GitHub staat gaat naar je Emkay.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> → <b>Emkay: Naar mijn Emkay sturen</b>. Scan de QR-code met de camera van het apparaat waarop Emkay draait, of open de link daar: Emkay toont je skill, met de melding dat de store hem niet heeft getest – tik op <b>Installeren</b>.",
-  phone_4: "Een nieuwe versie: opnieuw committen en synchroniseren, en dan in Emkay menu → <b>Van GitHub</b> → <b>Bijwerken</b>. Daar verwijder je hem ook.",
+  phone_4: "Een nieuwe versie: opnieuw committen en synchroniseren, en dan in Emkay ⚙ → <b>Emkay Dev</b> → <b>Van GitHub</b> → <b>Bijwerken</b>. Daar verwijder je hem ook.",
   phone_note: "Iedereen met de link kan je skill op dezelfde manier installeren. Deel hem – anderen kunnen je code op GitHub lezen en hun eigen versie maken.",
   next_h: "Wanneer hij werkt: delen, en de store in",
   next_p: "Je skill staat al op GitHub als je de stappen hierboven hebt gevolgd. Niemand keurt hem met de hand goed: hij komt vanzelf in de <a href=\"https://store.emkay.ai/\">Emkay-store</a>, in drie stappen – meestal binnen een dag of twee.",
@@ -1229,7 +1253,7 @@ TEXTS.nl = {
   f_note: "Emkay is gebouwd op OpenVoiceOS. Gratis en open source (Apache 2.0).",
 
   gal_h: "Bekijk mijn skill – wat anderen maakten",
-  gal_lead: "Skills die mensen hebben gemaakt en willen laten zien – klaar of niet. Probeer er een in je Emkay, of open de code en maak je eigen versie.",
+  gal_lead: "Skills die mensen hebben gemaakt en willen laten zien – af of niet. Probeer er een in een eigen Emkay – je eigen Emkay blijft onaangeroerd – of open de code en maak je eigen versie.",
   gal_how: "<b>Laat de jouwe zien:</b> zet hem openbaar op GitHub en geef de repository het onderwerp (topic) <code>emkay-skill</code> (het ⚙ naast <i>About</i> op de pagina). Binnen een paar uur staat hij hier.",
   gal_away: "<b>Weer weghalen:</b> haal het onderwerp weg, of maak de repository privé, archiveer of verwijder hem – bij de volgende bouw, binnen een paar uur, is hij hier weg. Geïnstalleerde kopieën blijven werken op het apparaat tot ze worden verwijderd. Staat hier iets dat er niet hoort? Zeg het op <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Nog niemand heeft een skill laten zien – wees de eerste: geef de repository van je skill het onderwerp <code>emkay-skill</code>.",
@@ -1354,6 +1378,12 @@ TEXTS.nl = {
 };
 
 TEXTS.fr = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ L'essayer dans Emkay – un lien dans votre README",
+  try_lead: "Montrez votre skill en marche sans rien installer : un lien démarre un Emkay à part avec votre skill, dans la langue et pour l'âge pour lesquels il est fait. Leur propre Emkay n'est pas touché.",
+  try_1: "Mettez un <b>profil</b> à côté de votre skill, <code>.emkay/profile.json</code> – le skill directement depuis GitHub (<code>github:vous/depot@branche</code>), une langue, un âge pour les enseignants, et même une version figée d'un skill ou d'Emkay. Le <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">modèle</a> en a un :",
+  try_2: "Ensuite un lien dans le README le démarre – voici le badge :",
+  try_note: "Emkay demande avant de démarrer un profil venu d'un lien, et dit en rouge que le skill vient de GitHub et n'est pas testé par la boutique. <b>Voir mon skill</b> utilise votre profil pour son bouton <i>Essayer</i>, et <b>Emkay Code</b> démarre son Emkay avec le même fichier (<i>Emkay : Démarrer avec un profil…</i>). Tout ce qu'un profil peut dire est dans le <a href=\"https://emkay.ai/manual/16-profiles.html\">manuel, chapitre 16</a>.",
   free_line: "Rien à installer, pas de compte, pas de cloud, pas d'abonnement – tout tourne directement dans votre propre navigateur.",
   b_title: "Emkay Blocks – assemblez une skill vocale",
   b_description: "Créez une skill OpenVoiceOS avec des blocs dans votre navigateur, dans votre langue, et entendez Emkay répondre. Rien à installer.",
@@ -1549,7 +1579,7 @@ TEXTS.fr = {
   phone_1: "Mettez la skill sur GitHub. Le plus simple : dans Emkay Code, cliquez sur <b>Seulement dans ce navigateur</b> dans la barre d'état → <b>La mettre sur GitHub</b>. Il vous connecte à GitHub (ou vous aide à créer un compte gratuit) et crée le dépôt pour vous. Ou partez du <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">modèle</a> : <b>Use this template</b>. Dans Codespaces ou sur un PC : <b>Publish to GitHub</b> dans Contrôle de code source.",
   phone_2: "Quand vous avez changé quelque chose : <b>Contrôle de code source</b> (l'icône de branche à gauche) → écrivez ce que vous avez changé → <b>Commit</b>, puis <b>Synchroniser</b>. Seul ce qui est sur GitHub va sur votre Emkay.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>P</kbd> → <b>Emkay : Envoyer à mon Emkay</b>. Scannez le code QR avec l'appareil photo de l'appareil où tourne Emkay, ou ouvrez-y le lien : Emkay montre votre skill, avec une note disant que la boutique ne l'a pas testée – touchez <b>Installer</b>.",
-  phone_4: "Une nouvelle version : refaites commit et synchroniser, puis dans Emkay menu → <b>Depuis GitHub</b> → <b>Mettre à jour</b>. C'est aussi là que vous la supprimez.",
+  phone_4: "Une nouvelle version : commit et sync à nouveau, puis dans Emkay ⚙ → <b>Emkay Dev</b> → <b>Depuis GitHub</b> → <b>Mettre à jour</b>. C'est aussi là que vous le retirez.",
   phone_note: "Quiconque a le lien peut installer votre skill de la même façon. Partagez-le – d'autres peuvent lire votre code sur GitHub et faire leur propre version.",
   next_h: "Quand elle marche : la partager, et dans la boutique",
   next_p: "Votre skill est déjà sur GitHub si vous avez suivi les étapes ci-dessus. Personne ne la valide à la main : elle entre d'elle-même dans la <a href=\"https://store.emkay.ai/\">boutique Emkay</a>, en trois étapes – en général en un jour ou deux.",
@@ -1562,7 +1592,7 @@ TEXTS.fr = {
   f_note: "Emkay est construit sur OpenVoiceOS. Gratuit et open source (Apache 2.0).",
 
   gal_h: "Regarde ma skill – ce que d'autres ont fait",
-  gal_lead: "Des skills que des gens ont faites et veulent montrer – finies ou pas. Essaie-en une dans ton Emkay, ou ouvre son code et fais ta propre version.",
+  gal_lead: "Des skills que des gens ont faits et veulent montrer – finis ou non. Essayez-en un dans un Emkay à part – votre propre Emkay n'est pas touché – ou ouvrez son code et faites votre version.",
   gal_how: "<b>Montre la tienne :</b> mets-la sur GitHub (en public) et ajoute le sujet (topic) <code>emkay-skill</code> au dépôt (le ⚙ à côté de <i>About</i> sur sa page). Elle apparaît ici en quelques heures.",
   gal_away: "<b>La retirer :</b> enlève le sujet, ou rends le dépôt privé, archive-le ou supprime-le – elle disparaît d'ici à la prochaine mise à jour, en quelques heures. Les copies installées continuent de marcher sur les appareils jusqu'à ce qu'on les retire. Quelque chose ici qui ne devrait pas y être ? Dis-le-nous sur <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Personne n'a encore montré de skill – sois le premier : ajoute le sujet <code>emkay-skill</code> au dépôt de ta skill.",
@@ -1687,6 +1717,12 @@ TEXTS.fr = {
 };
 
 TEXTS.es = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Pruébalo en Emkay: un enlace en tu README",
+  try_lead: "Deja que la gente vea tu skill funcionando sin instalar nada: un enlace abre un Emkay aparte con tu skill, en el idioma y para la edad para los que está hecho. Su propio Emkay no se toca.",
+  try_1: "Pon un <b>perfil</b> junto a tu skill, <code>.emkay/profile.json</code>: el skill directamente desde GitHub (<code>github:tu/repo@rama</code>), un idioma, una edad para los profesores, incluso una versión fija de un skill o de Emkay. La <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">plantilla</a> tiene uno:",
+  try_2: "Luego un enlace en el README lo inicia; este es el badge:",
+  try_note: "Emkay pregunta antes de iniciar un perfil desde un enlace y dice en rojo que el skill viene de GitHub y no lo ha probado la tienda. <b>Ver mi skill</b> usa tu perfil para su botón <i>Probar</i>, y <b>Emkay Code</b> inicia su Emkay con el mismo archivo (<i>Emkay: Iniciar con un perfil…</i>). Todo lo que puede decir un perfil está en el <a href=\"https://emkay.ai/manual/16-profiles.html\">manual, capítulo 16</a>.",
   free_line: "Nada que instalar, sin cuenta, sin nube, sin suscripción: todo funciona directamente en tu propio navegador.",
   b_title: "Emkay Blocks – monta una skill de voz",
   b_description: "Crea una skill de OpenVoiceOS con bloques en tu navegador, en tu idioma, y oye responder a Emkay. Nada que instalar.",
@@ -1882,7 +1918,7 @@ TEXTS.es = {
   phone_1: "Pon la skill en GitHub. Lo más fácil: en Emkay Code, pulsa <b>Solo en este navegador</b> en la barra de estado → <b>Subirla a GitHub</b>. Te conecta a GitHub (o te ayuda a crear una cuenta gratuita) y crea el repositorio por ti. O empieza con <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">la plantilla</a>: <b>Use this template</b>. En Codespaces o en un PC: <b>Publish to GitHub</b> en Control de código fuente.",
   phone_2: "Cuando hayas cambiado algo: <b>Control de código fuente</b> (el icono de rama a la izquierda) → escribe qué cambiaste → <b>Commit</b>, y <b>Sincronizar</b>. Solo lo que está en GitHub llega a tu Emkay.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>P</kbd> → <b>Emkay: Enviar a mi Emkay</b>. Escanea el código QR con la cámara del dispositivo donde funciona Emkay, o abre allí el enlace: Emkay muestra tu skill, con un aviso de que la tienda no la ha probado; toca <b>Instalar</b>.",
-  phone_4: "Una versión nueva: vuelve a hacer commit y sincronizar, y luego en Emkay menú → <b>Desde GitHub</b> → <b>Actualizar</b>. Ahí también la quitas.",
+  phone_4: "Una versión nueva: haz commit y sync otra vez y luego en Emkay ⚙ → <b>Emkay Dev</b> → <b>Desde GitHub</b> → <b>Actualizar</b>. Ahí también lo quitas.",
   phone_note: "Cualquiera con el enlace puede instalar tu skill igual. Compártelo: otros pueden leer tu código en GitHub y hacer su propia versión.",
   next_h: "Cuando funciona: compártela, y a la tienda",
   next_p: "Tu skill ya está en GitHub si seguiste los pasos de arriba. Nadie la aprueba a mano: entra sola en la <a href=\"https://store.emkay.ai/\">tienda de Emkay</a>, en tres pasos; normalmente en uno o dos días.",
@@ -1895,7 +1931,7 @@ TEXTS.es = {
   f_note: "Emkay está hecho sobre OpenVoiceOS. Gratis y de código abierto (Apache 2.0).",
 
   gal_h: "Mira mi skill – lo que han hecho otros",
-  gal_lead: "Skills que la gente ha hecho y quiere enseñar – terminadas o no. Prueba una en tu Emkay, o abre su código y haz tu propia versión.",
+  gal_lead: "Skills que la gente ha hecho y quiere mostrar, terminados o no. Prueba uno en un Emkay aparte (tu propio Emkay no se toca) o abre su código y haz tu versión.",
   gal_how: "<b>Enseña la tuya:</b> súbela a GitHub (pública) y añade el tema (topic) <code>emkay-skill</code> al repositorio (el ⚙ junto a <i>About</i> en su página). Aparece aquí en unas horas.",
   gal_away: "<b>Quitarla:</b> quita el tema, o haz el repositorio privado, archívalo o bórralo – desaparece de aquí en la siguiente actualización, en unas horas. Las copias instaladas siguen funcionando en cada dispositivo hasta que se quiten. ¿Hay algo aquí que no debería estar? Dínoslo en <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Nadie ha enseñado una skill todavía – sé el primero: añade el tema <code>emkay-skill</code> al repositorio de tu skill.",
@@ -2020,6 +2056,12 @@ TEXTS.es = {
 };
 
 TEXTS.it = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Provala in Emkay: un link nel tuo README",
+  try_lead: "Fai vedere la tua skill in azione senza installare niente: un link avvia un Emkay a parte con la tua skill, nella lingua e per l'età per cui è fatta. Il loro Emkay non viene toccato.",
+  try_1: "Metti un <b>profilo</b> accanto alla tua skill, <code>.emkay/profile.json</code>: la skill direttamente da GitHub (<code>github:tu/repo@ramo</code>), una lingua, un'età per gli insegnanti, perfino una versione fissata di una skill o di Emkay. Il <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">modello</a> ne ha uno:",
+  try_2: "Poi un link nel README lo avvia; questo è il badge:",
+  try_note: "Emkay chiede prima di avviare un profilo da un link, e dice in rosso che la skill viene da GitHub e non è testata dallo store. <b>Guarda la mia skill</b> usa il tuo profilo per il pulsante <i>Prova</i>, ed <b>Emkay Code</b> avvia il suo Emkay con lo stesso file (<i>Emkay: Avvia con un profilo…</i>). Tutto ciò che un profilo può dire è nel <a href=\"https://emkay.ai/manual/16-profiles.html\">manuale, capitolo 16</a>.",
   free_line: "Niente da installare, nessun account, nessun cloud, nessun abbonamento – tutto gira direttamente nel tuo browser.",
   b_title: "Emkay Blocks – monta una skill vocale",
   b_description: "Crea una skill OpenVoiceOS con i blocchi nel browser, nella tua lingua, e senti Emkay rispondere. Niente da installare.",
@@ -2215,7 +2257,7 @@ TEXTS.it = {
   phone_1: "Metti la skill su GitHub. Il modo più semplice: in Emkay Code clicca <b>Solo in questo browser</b> nella barra di stato → <b>Mettila su GitHub</b>. Ti fa accedere a GitHub (o ti aiuta a creare un account gratuito) e crea il repository per te. Oppure parti dal <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">modello</a>: <b>Use this template</b>. In Codespaces o su un PC: <b>Publish to GitHub</b> in Controllo del codice sorgente.",
   phone_2: "Quando hai cambiato qualcosa: <b>Controllo del codice sorgente</b> (l'icona del ramo a sinistra) → scrivi cosa hai cambiato → <b>Commit</b>, e <b>Sincronizza</b>. Sul tuo Emkay arriva solo ciò che è su GitHub.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Maiusc</kbd>+<kbd>P</kbd> → <b>Emkay: Invia al mio Emkay</b>. Inquadra il codice QR con la fotocamera del dispositivo su cui gira Emkay, oppure apri lì il link: Emkay mostra la tua skill, con un avviso che lo store non l'ha provata; tocca <b>Installa</b>.",
-  phone_4: "Una nuova versione: di nuovo commit e sincronizza, poi in Emkay menu → <b>Da GitHub</b> → <b>Aggiorna</b>. Lì puoi anche rimuoverla.",
+  phone_4: "Una nuova versione: fai di nuovo commit e sync, poi in Emkay ⚙ → <b>Emkay Dev</b> → <b>Da GitHub</b> → <b>Aggiorna</b>. Lì la rimuovi anche.",
   phone_note: "Chiunque abbia il link può installare la tua skill allo stesso modo. Condividilo: altri possono leggere il tuo codice su GitHub e fare la loro versione.",
   next_h: "Quando funziona: condividila e portala nello store",
   next_p: "La tua skill è già su GitHub se hai seguito i passi qui sopra. Nessuno la approva a mano: entra da sola nello <a href=\"https://store.emkay.ai/\">store di Emkay</a>, in tre passi, di solito in un giorno o due.",
@@ -2228,7 +2270,7 @@ TEXTS.it = {
   f_note: "Emkay è basato su OpenVoiceOS. Gratuito e open source (Apache 2.0).",
 
   gal_h: "Guarda la mia skill – cosa hanno fatto gli altri",
-  gal_lead: "Skill che le persone hanno fatto e vogliono mostrare – finite o no. Provane una nel tuo Emkay, o apri il codice e fai la tua versione.",
+  gal_lead: "Skill che le persone hanno fatto e vogliono mostrare, finite o no. Provane una in un Emkay a parte (il tuo Emkay non viene toccato) o apri il codice e fai la tua versione.",
   gal_how: "<b>Mostra la tua:</b> mettila su GitHub (pubblica) e aggiungi il topic <code>emkay-skill</code> al repository (il ⚙ accanto ad <i>About</i> nella sua pagina). Compare qui entro qualche ora.",
   gal_away: "<b>Toglierla:</b> togli il topic, oppure rendi il repository privato, archivialo o cancellalo – sparisce da qui al prossimo aggiornamento, entro qualche ora. Le copie installate continuano a funzionare sui dispositivi finché non vengono rimosse. C'è qualcosa che non dovrebbe esserci? Diccelo su <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Nessuno ha ancora mostrato una skill: inizia tu! Aggiungi il topic <code>emkay-skill</code> al repository della tua skill.",
@@ -2353,6 +2395,12 @@ TEXTS.it = {
 };
 
 TEXTS["pt-BR"] = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Teste no Emkay: um link no seu README",
+  try_lead: "Deixe as pessoas verem sua skill funcionando sem instalar nada: um link abre um Emkay separado com sua skill, no idioma e para a idade para os quais ela foi feita. O Emkay delas não é mexido.",
+  try_1: "Coloque um <b>perfil</b> ao lado da sua skill, <code>.emkay/profile.json</code>: a skill direto do GitHub (<code>github:voce/repo@branch</code>), um idioma, uma idade para os professores, até uma versão fixa de uma skill ou do Emkay. O <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">modelo</a> tem um:",
+  try_2: "Aí um link no README o inicia; este é o badge:",
+  try_note: "O Emkay pergunta antes de iniciar um perfil de um link e diz em vermelho que a skill vem do GitHub e não foi testada pela loja. <b>Veja minha skill</b> usa seu perfil no botão <i>Testar</i>, e o <b>Emkay Code</b> inicia seu Emkay com o mesmo arquivo (<i>Emkay: Iniciar com um perfil…</i>). Tudo o que um perfil pode dizer está no <a href=\"https://emkay.ai/manual/16-profiles.html\">manual, capítulo 16</a>.",
   free_line: "Nada para instalar, sem conta, sem nuvem, sem assinatura – tudo roda direto no seu próprio navegador.",
   b_title: "Emkay Blocks – monte uma skill de voz",
   b_description: "Faça uma skill do OpenVoiceOS com blocos no navegador, no seu idioma, e ouça o Emkay responder. Nada para instalar.",
@@ -2548,7 +2596,7 @@ TEXTS["pt-BR"] = {
   phone_1: "Coloque a skill no GitHub. O mais fácil: no Emkay Code, clique em <b>Só neste navegador</b> na barra de status → <b>Colocar no GitHub</b>. Ele faz seu login no GitHub (ou ajuda você a criar uma conta gratuita) e cria o repositório para você. Ou comece pelo <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">modelo</a>: <b>Use this template</b>. No Codespaces ou num PC: <b>Publish to GitHub</b> no Controle do Código-Fonte.",
   phone_2: "Quando mudar algo: <b>Controle do Código-Fonte</b> (o ícone de ramo à esquerda) → escreva o que mudou → <b>Commit</b>, e <b>Sincronizar</b>. Só o que está no GitHub vai para o seu Emkay.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> → <b>Emkay: Enviar para meu Emkay</b>. Escaneie o QR code com a câmera do aparelho onde o Emkay roda, ou abra o link lá: o Emkay mostra sua skill, com um aviso de que a loja não a testou – toque em <b>Instalar</b>.",
-  phone_4: "Uma versão nova: faça commit e sincronize de novo, e no Emkay menu → <b>Do GitHub</b> → <b>Atualizar</b>. É lá também que você a remove.",
+  phone_4: "Uma nova versão: faça commit e sync de novo e depois, no Emkay, ⚙ → <b>Emkay Dev</b> → <b>Do GitHub</b> → <b>Atualizar</b>. É também ali que você a remove.",
   phone_note: "Qualquer pessoa com o link pode instalar sua skill do mesmo jeito. Compartilhe – outros podem ler seu código no GitHub e fazer a própria versão.",
   next_h: "Quando funciona: compartilhe, e para a loja",
   next_p: "Sua skill já está no GitHub se você seguiu os passos acima. Ninguém a aprova à mão: ela entra sozinha na <a href=\"https://store.emkay.ai/\">loja do Emkay</a>, em três passos – geralmente em um ou dois dias.",
@@ -2561,7 +2609,7 @@ TEXTS["pt-BR"] = {
   f_note: "O Emkay é feito sobre o OpenVoiceOS. Grátis e de código aberto (Apache 2.0).",
 
   gal_h: "Veja minha skill – o que outros fizeram",
-  gal_lead: "Skills que as pessoas fizeram e querem mostrar – prontas ou não. Experimente uma no seu Emkay, ou abra o código e faça a sua versão.",
+  gal_lead: "Skills que as pessoas fizeram e querem mostrar, prontas ou não. Teste uma num Emkay separado (seu próprio Emkay não é mexido) ou abra o código e faça sua versão.",
   gal_how: "<b>Mostre a sua:</b> coloque no GitHub (público) e adicione o tópico <code>emkay-skill</code> ao repositório (o ⚙ ao lado de <i>About</i> na página dele). Ela aparece aqui em algumas horas.",
   gal_away: "<b>Tirar daqui:</b> remova o tópico, ou deixe o repositório privado, arquive ou apague – ela some daqui na próxima atualização, em algumas horas. Cópias instaladas continuam funcionando nos dispositivos até serem removidas. Tem algo aqui que não deveria estar? Diga no <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Ninguém mostrou uma skill ainda – seja o primeiro: adicione o tópico <code>emkay-skill</code> ao repositório da sua skill.",
@@ -2686,6 +2734,12 @@ TEXTS["pt-BR"] = {
 };
 
 TEXTS["pt-PT"] = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Experimente no Emkay: uma ligação no seu README",
+  try_lead: "Deixe as pessoas ver o seu skill a funcionar sem instalar nada: uma ligação abre um Emkay à parte com o seu skill, na língua e para a idade para que foi feito. O Emkay delas não é tocado.",
+  try_1: "Ponha um <b>perfil</b> ao lado do seu skill, <code>.emkay/profile.json</code>: o skill diretamente do GitHub (<code>github:voce/repo@ramo</code>), uma língua, uma idade para os professores, até uma versão fixa de um skill ou do Emkay. O <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">modelo</a> tem um:",
+  try_2: "Depois uma ligação no README inicia-o; este é o badge:",
+  try_note: "O Emkay pergunta antes de iniciar um perfil de uma ligação e diz a vermelho que o skill vem do GitHub e não foi testado pela loja. <b>Ver o meu skill</b> usa o seu perfil no botão <i>Experimentar</i>, e o <b>Emkay Code</b> inicia o seu Emkay com o mesmo ficheiro (<i>Emkay: Iniciar com um perfil…</i>). Tudo o que um perfil pode dizer está no <a href=\"https://emkay.ai/manual/16-profiles.html\">manual, capítulo 16</a>.",
   free_line: "Nada para instalar, sem conta, sem nuvem, sem subscrição – tudo corre diretamente no seu próprio navegador.",
   b_title: "Emkay Blocks – monte uma skill de voz",
   b_description: "Faça uma skill do OpenVoiceOS com blocos no navegador, na sua língua, e ouça o Emkay responder. Nada para instalar.",
@@ -2881,7 +2935,7 @@ TEXTS["pt-PT"] = {
   phone_1: "Ponha a skill no GitHub. O mais fácil: no Emkay Code, clique em <b>Só neste navegador</b> na barra de estado → <b>Colocá-la no GitHub</b>. Faz o seu início de sessão no GitHub (ou ajuda-o a criar uma conta gratuita) e cria o repositório por si. Ou comece pelo <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">modelo</a>: <b>Use this template</b>. No Codespaces ou num PC: <b>Publish to GitHub</b> no Controlo de Código-Fonte.",
   phone_2: "Quando mudar alguma coisa: <b>Controlo de Código-Fonte</b> (o ícone de ramo à esquerda) → escreva o que mudou → <b>Commit</b>, e <b>Sincronizar</b>. Só o que está no GitHub vai para o seu Emkay.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> → <b>Emkay: Enviar para o meu Emkay</b>. Leia o código QR com a câmara do dispositivo onde o Emkay corre, ou abra lá a ligação: o Emkay mostra a sua skill, com um aviso de que a loja não a testou – toque em <b>Instalar</b>.",
-  phone_4: "Uma versão nova: faça commit e sincronize outra vez, e depois no Emkay menu → <b>Do GitHub</b> → <b>Atualizar</b>. É também aí que a remove.",
+  phone_4: "Uma nova versão: faça commit e sync outra vez e depois, no Emkay, ⚙ → <b>Emkay Dev</b> → <b>Do GitHub</b> → <b>Atualizar</b>. É também aí que o remove.",
   phone_note: "Qualquer pessoa com a ligação pode instalar a sua skill da mesma maneira. Partilhe-a – outros podem ler o seu código no GitHub e fazer a sua própria versão.",
   next_h: "Quando funciona: partilhe-a, e para a loja",
   next_p: "A sua skill já está no GitHub se seguiu os passos acima. Ninguém a aprova à mão: entra sozinha na <a href=\"https://store.emkay.ai/\">loja do Emkay</a>, em três passos – normalmente em um ou dois dias.",
@@ -2894,7 +2948,7 @@ TEXTS["pt-PT"] = {
   f_note: "O Emkay é construído sobre o OpenVoiceOS. Gratuito e de código aberto (Apache 2.0).",
 
   gal_h: "Vê a minha skill – o que outros fizeram",
-  gal_lead: "Skills que as pessoas fizeram e querem mostrar – prontas ou não. Experimenta uma no teu Emkay, ou abre o código e faz a tua versão.",
+  gal_lead: "Skills que as pessoas fizeram e querem mostrar, prontos ou não. Experimente um num Emkay à parte (o seu Emkay não é tocado) ou abra o código e faça a sua versão.",
   gal_how: "<b>Mostra a tua:</b> põe-na no GitHub (pública) e adiciona o tópico <code>emkay-skill</code> ao repositório (o ⚙ ao lado de <i>About</i> na página). Aparece aqui dentro de algumas horas.",
   gal_away: "<b>Tirá-la daqui:</b> remove o tópico, ou torna o repositório privado, arquiva-o ou apaga-o – desaparece daqui na próxima atualização, dentro de algumas horas. As cópias instaladas continuam a funcionar nos dispositivos até serem removidas. Há aqui algo que não devia estar? Diz-nos no <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Ninguém mostrou ainda uma skill – sê o primeiro: adiciona o tópico <code>emkay-skill</code> ao repositório da tua skill.",
@@ -3019,6 +3073,12 @@ TEXTS["pt-PT"] = {
 };
 
 TEXTS.ca = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Prova'l a Emkay: un enllaç al teu README",
+  try_lead: "Deixa que la gent vegi el teu skill funcionant sense instal·lar res: un enllaç obre un Emkay a part amb el teu skill, en l'idioma i per a l'edat per als quals està fet. El seu Emkay no es toca.",
+  try_1: "Posa un <b>perfil</b> al costat del teu skill, <code>.emkay/profile.json</code>: el skill directament de GitHub (<code>github:tu/repo@branca</code>), un idioma, una edat per als mestres, fins i tot una versió fixa d'un skill o d'Emkay. La <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">plantilla</a> en té un:",
+  try_2: "Llavors un enllaç al README l'inicia; aquest és el badge:",
+  try_note: "Emkay pregunta abans d'iniciar un perfil d'un enllaç i diu en vermell que el skill ve de GitHub i que la botiga no l'ha provat. <b>Mira el meu skill</b> fa servir el teu perfil per al botó <i>Prova</i>, i <b>Emkay Code</b> inicia el seu Emkay amb el mateix fitxer (<i>Emkay: Inicia amb un perfil…</i>). Tot el que pot dir un perfil és al <a href=\"https://emkay.ai/manual/16-profiles.html\">manual, capítol 16</a>.",
   free_line: "Res a instal·lar, cap compte, cap núvol, cap subscripció: tot funciona directament al teu propi navegador.",
   b_title: "Emkay Blocks – munta una skill de veu",
   b_description: "Fes una skill d'OpenVoiceOS amb blocs al navegador, en la teva llengua, i escolta com respon l'Emkay. Res a instal·lar.",
@@ -3214,7 +3274,7 @@ TEXTS.ca = {
   phone_1: "Posa la skill a GitHub. El més fàcil: a Emkay Code, fes clic a <b>Només en aquest navegador</b> a la barra d'estat → <b>Posa-la a GitHub</b>. T'inicia la sessió a GitHub (o t'ajuda a crear un compte gratuït) i crea el repositori per tu. O comença amb <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">la plantilla</a>: <b>Use this template</b>. A Codespaces o en un PC: <b>Publish to GitHub</b> al Control de codi font.",
   phone_2: "Quan hagis canviat alguna cosa: <b>Control de codi font</b> (la icona de branca a l'esquerra) → escriu què has canviat → <b>Commit</b>, i <b>Sincronitza</b>. Només el que és a GitHub arriba al teu Emkay.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>P</kbd> → <b>Emkay: Envia al meu Emkay</b>. Escaneja el codi QR amb la càmera del dispositiu on funciona l'Emkay, o obre-hi l'enllaç: l'Emkay mostra la teva skill, amb un avís que la botiga no l'ha provada; toca <b>Instal·la</b>.",
-  phone_4: "Una versió nova: torna a fer commit i sincronitza, i després a l'Emkay menú → <b>Des de GitHub</b> → <b>Actualitza</b>. També és allà on la treus.",
+  phone_4: "Una versió nova: torna a fer commit i sync i després, a Emkay, ⚙ → <b>Emkay Dev</b> → <b>Des de GitHub</b> → <b>Actualitza</b>. També és allà on el treus.",
   phone_note: "Qualsevol amb l'enllaç pot instal·lar la teva skill igual. Comparteix-lo: altres poden llegir el teu codi a GitHub i fer-ne la seva versió.",
   next_h: "Quan funciona: comparteix-la, i a la botiga",
   next_p: "La teva skill ja és a GitHub si has seguit els passos de dalt. Ningú l'aprova a mà: entra sola a la <a href=\"https://store.emkay.ai/\">botiga de l'Emkay</a>, en tres passos; normalment en un o dos dies.",
@@ -3227,7 +3287,7 @@ TEXTS.ca = {
   f_note: "L'Emkay està fet sobre OpenVoiceOS. Gratuït i de codi obert (Apache 2.0).",
 
   gal_h: "Mira la meva skill – el que han fet altres",
-  gal_lead: "Skills que la gent ha fet i vol ensenyar – acabades o no. Prova'n una al teu Emkay, o obre'n el codi i fes-ne la teva versió.",
+  gal_lead: "Skills que la gent ha fet i vol mostrar, acabats o no. Prova'n un en un Emkay a part (el teu Emkay no es toca) o obre'n el codi i fes-ne la teva versió.",
   gal_how: "<b>Ensenya la teva:</b> posa-la a GitHub (pública) i afegeix el tema (topic) <code>emkay-skill</code> al repositori (el ⚙ al costat d'<i>About</i> a la seva pàgina). Apareix aquí en unes hores.",
   gal_away: "<b>Treure-la:</b> treu el tema, o fes el repositori privat, arxiva'l o esborra'l – desapareix d'aquí a la propera actualització, en unes hores. Les còpies instal·lades continuen funcionant als dispositius fins que es treguin. Hi ha alguna cosa que no hi hauria de ser? Digues-nos-ho a <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Encara ningú no ha ensenyat cap skill – sigues el primer: afegeix el tema <code>emkay-skill</code> al repositori de la teva skill.",
@@ -3352,6 +3412,12 @@ TEXTS.ca = {
 };
 
 TEXTS.gl = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Próbao en Emkay: unha ligazón no teu README",
+  try_lead: "Deixa que a xente vexa o teu skill funcionando sen instalar nada: unha ligazón abre un Emkay á parte co teu skill, no idioma e para a idade para os que está feito. O seu Emkay non se toca.",
+  try_1: "Pon un <b>perfil</b> xunto ao teu skill, <code>.emkay/profile.json</code>: o skill directamente desde GitHub (<code>github:ti/repo@rama</code>), un idioma, unha idade para os mestres, mesmo unha versión fixa dun skill ou de Emkay. O <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">modelo</a> ten un:",
+  try_2: "Entón unha ligazón no README iníciao; este é o badge:",
+  try_note: "Emkay pregunta antes de iniciar un perfil dunha ligazón e di en vermello que o skill vén de GitHub e que a tenda non o probou. <b>Mira o meu skill</b> usa o teu perfil para o botón <i>Probar</i>, e <b>Emkay Code</b> inicia o seu Emkay co mesmo ficheiro (<i>Emkay: Iniciar cun perfil…</i>). Todo o que pode dicir un perfil está no <a href=\"https://emkay.ai/manual/16-profiles.html\">manual, capítulo 16</a>.",
   free_line: "Nada que instalar, sen conta, sen nube, sen subscrición: todo funciona directamente no teu propio navegador.",
   b_title: "Emkay Blocks – monta unha skill de voz",
   b_description: "Fai unha skill de OpenVoiceOS con bloques no navegador, na túa lingua, e escoita como responde o Emkay. Nada que instalar.",
@@ -3547,7 +3613,7 @@ TEXTS.gl = {
   phone_1: "Pon a skill en GitHub. O máis doado: en Emkay Code, preme <b>Só neste navegador</b> na barra de estado → <b>Poñela en GitHub</b>. Iníciache sesión en GitHub (ou axúdache a crear unha conta gratuíta) e crea o repositorio por ti. Ou comeza co <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">modelo</a>: <b>Use this template</b>. En Codespaces ou nun PC: <b>Publish to GitHub</b> no Control de código fonte.",
   phone_2: "Cando cambiases algo: <b>Control de código fonte</b> (a icona de rama á esquerda) → escribe que cambiaches → <b>Commit</b>, e <b>Sincronizar</b>. Só o que está en GitHub chega ao teu Emkay.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Maiús</kbd>+<kbd>P</kbd> → <b>Emkay: Enviar ao meu Emkay</b>. Escanea o código QR coa cámara do dispositivo onde funciona o Emkay, ou abre alí a ligazón: o Emkay amosa a túa skill, cun aviso de que a tenda non a probou; toca <b>Instalar</b>.",
-  phone_4: "Unha versión nova: volve facer commit e sincronizar, e despois no Emkay menú → <b>Desde GitHub</b> → <b>Actualizar</b>. Aí tamén a quitas.",
+  phone_4: "Unha versión nova: fai commit e sync outra vez e despois, en Emkay, ⚙ → <b>Emkay Dev</b> → <b>Desde GitHub</b> → <b>Actualizar</b>. Tamén é aí onde o quitas.",
   phone_note: "Calquera persoa coa ligazón pode instalar a túa skill igual. Compártea: outras persoas poden ler o teu código en GitHub e facer a súa propia versión.",
   next_h: "Cando funciona: compártea, e á tenda",
   next_p: "A túa skill xa está en GitHub se seguiches os pasos de enriba. Ninguén a aproba á man: entra soa na <a href=\"https://store.emkay.ai/\">tenda do Emkay</a>, en tres pasos; normalmente nun ou dous días.",
@@ -3560,7 +3626,7 @@ TEXTS.gl = {
   f_note: "O Emkay está feito sobre OpenVoiceOS. De balde e de código aberto (Apache 2.0).",
 
   gal_h: "Mira a miña skill – o que fixeron outros",
-  gal_lead: "Skills que a xente fixo e quere amosar – rematadas ou non. Proba unha no teu Emkay, ou abre o seu código e fai a túa versión.",
+  gal_lead: "Skills que a xente fixo e quere amosar, rematados ou non. Proba un nun Emkay á parte (o teu Emkay non se toca) ou abre o código e fai a túa versión.",
   gal_how: "<b>Amosa a túa:</b> ponla en GitHub (pública) e engade o tema (topic) <code>emkay-skill</code> ao repositorio (o ⚙ xunto a <i>About</i> na súa páxina). Aparece aquí nunhas horas.",
   gal_away: "<b>Quitala:</b> quita o tema, ou fai o repositorio privado, arquívao ou bórrao – desaparece de aquí na seguinte actualización, nunhas horas. As copias instaladas seguen funcionando nos dispositivos ata que se quiten. Hai algo aquí que non debería estar? Dinolo en <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Aínda ninguén amosou unha skill – sé o primeiro: engade o tema <code>emkay-skill</code> ao repositorio da túa skill.",
@@ -3685,6 +3751,12 @@ TEXTS.gl = {
 };
 
 TEXTS.eu = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Probatu Emkayn: esteka bat zure README-n",
+  try_lead: "Utzi jendeari zure skilla martxan ikusten ezer instalatu gabe: esteka batek Emkay bereizi bat abiarazten du zure skillarekin, egin den hizkuntzan eta adinerako. Haien Emkay ez da ukitzen.",
+  try_1: "Jarri <b>profil</b> bat zure skillaren ondoan, <code>.emkay/profile.json</code>: skilla zuzenean GitHubetik (<code>github:zu/repo@adarra</code>), hizkuntza bat, irakasleentzako adin bat, baita skill baten edo Emkayren bertsio finko bat ere. <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">Txantiloiak</a> badu bat:",
+  try_2: "Gero README-ko esteka batek abiarazten du; hau da badgea:",
+  try_note: "Emkayk galdetu egiten du esteka bateko profila abiarazi aurretik, eta gorriz esaten du skilla GitHubetik datorrela eta dendak ez duela probatu. <b>Ikusi nire skilla</b>k zure profila erabiltzen du <i>Probatu</i> botoirako, eta <b>Emkay Code</b>k fitxategi berarekin abiarazten du bere Emkay (<i>Emkay: Abiarazi profil batekin…</i>). Profil batek esan dezakeen guztia <a href=\"https://emkay.ai/manual/16-profiles.html\">eskuliburuaren 16. kapituluan</a> dago.",
   free_line: "Ezer instalatu gabe, konturik gabe, hodeirik gabe, harpidetzarik gabe: dena zure nabigatzailean bertan dabil.",
   b_title: "Emkay Blocks – muntatu ahots-skill bat",
   b_description: "Egin OpenVoiceOS skill bat blokeekin nabigatzailean, zure hizkuntzan, eta entzun Emkay erantzuten. Ezer instalatu gabe.",
@@ -3880,7 +3952,7 @@ TEXTS.eu = {
   phone_1: "Jarri skilla GitHub-en. Errazena: Emkay Code-n, sakatu <b>Nabigatzaile honetan bakarrik</b> egoera-barran → <b>Jarri GitHub-en</b>. GitHub-en saioa hasten dizu (edo doako kontu bat sortzen laguntzen dizu) eta biltegia sortzen dizu. Edo hasi <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">txantiloitik</a>: <b>Use this template</b>. Codespaces-en edo PC batean: <b>Publish to GitHub</b> Iturburu-kodearen kontrolean.",
   phone_2: "Zerbait aldatu duzunean: <b>Iturburu-kodearen kontrola</b> (ezkerreko adar-ikonoa) → idatzi zer aldatu duzun → <b>Commit</b>, eta <b>Sinkronizatu</b>. GitHub-en dagoena bakarrik iristen da zure Emkayra.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> → <b>Emkay: Bidali nire Emkayra</b>. Eskaneatu QR kodea Emkay dabilen gailuaren kamerarekin, edo ireki esteka bertan: Emkayk zure skilla erakusten du, dendak probatu ez duela dioen ohar batekin; ukitu <b>Instalatu</b>.",
-  phone_4: "Bertsio berri bat: egin berriro commit eta sinkronizatu, eta gero Emkayn menua → <b>GitHub-etik</b> → <b>Eguneratu</b>. Han kentzen duzu ere.",
+  phone_4: "Bertsio berri bat: egin berriro commit eta sync, eta gero Emkayn ⚙ → <b>Emkay Dev</b> → <b>GitHubetik</b> → <b>Eguneratu</b>. Han kentzen duzu ere.",
   phone_note: "Esteka duen edonork instala dezake zure skilla modu berean. Partekatu: besteek zure kodea irakur dezakete GitHub-en eta beren bertsioa egin.",
   next_h: "Dabilenean: partekatu, eta dendara",
   next_p: "Zure skilla GitHub-en dago jada goiko urratsak jarraitu badituzu. Inork ez du eskuz onartzen: bere kabuz sartzen da <a href=\"https://store.emkay.ai/\">Emkay dendan</a>, hiru urratsetan; normalean egun bat edo bitan.",
@@ -3893,7 +3965,7 @@ TEXTS.eu = {
   f_note: "Emkay OpenVoiceOS-en gainean eraikita dago. Doakoa eta kode irekikoa (Apache 2.0).",
 
   gal_h: "Ikusi nire skill-a – besteek egin dutena",
-  gal_lead: "Jendeak egin eta erakutsi nahi dituen skill-ak – amaituta edo ez. Probatu bat zure Emkayn, edo ireki kodea eta egin zure bertsioa.",
+  gal_lead: "Jendeak egin eta erakutsi nahi dituen skillak, amaituta edo ez. Probatu bat Emkay bereizi batean (zure Emkay ez da ukitzen) edo ireki kodea eta egin zure bertsioa.",
   gal_how: "<b>Erakutsi zurea:</b> jarri GitHub-en (publikoa) eta gehitu <code>emkay-skill</code> gaia (topic) biltegiari (bere orriko <i>About</i> ondoko ⚙). Ordu gutxi barru agertzen da hemen.",
   gal_away: "<b>Kendu:</b> kendu gaia, edo egin biltegia pribatu, artxibatu edo ezabatu – hurrengo eguneraketan desagertzen da hemendik, ordu gutxi barru. Instalatutako kopiek gailuetan funtzionatzen jarraitzen dute kendu arte. Hemen egon behar ez duen zerbait? Esan iezaguzu <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>-en.",
   gal_empty: "Oraindik inork ez du skill-ik erakutsi – izan lehena: gehitu <code>emkay-skill</code> gaia zure skill-aren biltegiari.",
@@ -4018,6 +4090,12 @@ TEXTS.eu = {
 };
 
 TEXTS.sv = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Prova den i Emkay – en länk i din README",
+  try_lead: "Låt folk se din skill fungera utan att installera något: en länk startar en egen Emkay med din skill, på det språk och för den ålder den är gjord för. Deras egen Emkay rörs inte.",
+  try_1: "Lägg en <b>profil</b> bredvid din skill, <code>.emkay/profile.json</code> – skillen direkt från GitHub (<code>github:du/repo@gren</code>), ett språk, en ålder för lärarna, till och med en låst version av en skill eller av Emkay. <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">Mallen</a> har en:",
+  try_2: "Sedan startar en länk i README:n den – här är badgen:",
+  try_note: "Emkay frågar innan den startar en profil från en länk, och säger i rött att skillen kommer från GitHub och inte är testad av butiken. <b>Se min skill</b> använder din profil för sin <i>Prova</i>-knapp, och <b>Emkay Code</b> startar sin Emkay med samma fil (<i>Emkay: Starta med en profil…</i>). Allt en profil kan säga står i <a href=\"https://emkay.ai/manual/16-profiles.html\">manualen, kapitel 16</a>.",
   free_line: "Ingen installation, inget konto, inget moln, inget abonnemang – allt körs direkt i din egen webbläsare.",
   b_title: "Emkay Blocks – sätt ihop en röst-skill",
   b_description: "Gör en OpenVoiceOS-skill av block i din webbläsare, på ditt eget språk, och hör Emkay svara. Inget att installera.",
@@ -4220,7 +4298,7 @@ TEXTS.sv = {
   phone_1: "Lägg skillen på GitHub. Enklast: i Emkay Code, klicka på <b>Only in this browser</b> i statusfältet → <b>Put it on GitHub</b>. Den loggar in dig på GitHub (eller hjälper dig att skapa ett gratis konto) och skapar repositoryt åt dig. Eller börja från <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">mallen</a>: <b>Use this template</b>. I Codespaces eller på en dator: <b>Publish to GitHub</b> i Source Control.",
   phone_2: "När du har ändrat något: <b>Source Control</b> (grenikonen till vänster) → skriv vad du ändrade → <b>Commit</b>, och <b>Sync</b>. Bara det som finns på GitHub går till din Emkay.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> → <b>Emkay: Send to my Emkay</b>. Skanna QR-koden med kameran på enheten där Emkay körs, eller öppna länken där: Emkay visar din skill, med en notis om att butiken inte har testat den – tryck på <b>Installera</b>.",
-  phone_4: "En ny version: committa och synka igen, öppna sedan menyn i Emkay → <b>Från GitHub</b> → <b>Uppdatera</b>. Det är också där du tar bort den.",
+  phone_4: "En ny version: commit och sync igen, och öppna sedan ⚙ → <b>Emkay Dev</b> → <b>Från GitHub</b> → <b>Uppdatera</b> i Emkay. Där tar du också bort den.",
   phone_note: "Vem som helst med länken kan installera din skill på samma sätt. Dela den – andra kan läsa din kod på GitHub och göra sin egen version.",
 
   next_h: "När den fungerar: dela den, och in i butiken",
@@ -4235,7 +4313,7 @@ TEXTS.sv = {
   f_note: "Emkay är byggt på OpenVoiceOS. Gratis och öppen källkod (Apache 2.0).",
 
   gal_h: "Se min skill – det andra har gjort",
-  gal_lead: "Skills som folk har gjort och vill visa – färdiga eller inte. Prova en i din Emkay, eller öppna dess kod och gör din egen version.",
+  gal_lead: "Skills som folk har gjort och vill visa – färdiga eller inte. Prova en i en egen Emkay – din egen Emkay rörs inte – eller öppna koden och gör din egen version.",
   gal_how: "<b>Visa din:</b> lägg den på GitHub (publik) och lägg till ämnet <code>emkay-skill</code> på repositoryt (⚙ bredvid <i>About</i> på dess sida). Den dyker upp här inom några timmar.",
   gal_away: "<b>Ta bort den:</b> ta bort ämnet, eller gör repositoryt privat, arkivera det eller radera det – den försvinner härifrån vid nästa bygge, inom några timmar. Kopior som folk har installerat fortsätter att fungera på deras enhet tills de tar bort dem. Något här som inte borde vara här? Säg till på <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Ingen har visat en skill än – bli den första: lägg till ämnet <code>emkay-skill</code> på din skills repository.",
@@ -4360,6 +4438,12 @@ TEXTS.sv = {
 };
 
 TEXTS.nb = {
+  // Try it in Emkay: a profile and a link in the README (emkay-voice/emkay#344)
+  try_h: "▶ Prøv den i Emkay – en lenke i README-en din",
+  try_lead: "La folk se skillen din virke uten å installere noe: én lenke starter en egen Emkay med skillen din, på språket og for alderen den er laget for. Deres egen Emkay blir ikke rørt.",
+  try_1: "Legg en <b>profil</b> ved siden av skillen din, <code>.emkay/profile.json</code> – skillen rett fra GitHub (<code>github:deg/repo@gren</code>), et språk, en alder for lærerne, til og med en låst versjon av en skill eller av Emkay. <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">Malen</a> har en:",
+  try_2: "Så starter en lenke i README-en den – her er badgen:",
+  try_note: "Emkay spør før den starter en profil fra en lenke, og sier i rødt at skillen kommer fra GitHub og ikke er testet av butikken. <b>Se min skill</b> bruker profilen din for <i>Prøv</i>-knappen, og <b>Emkay Code</b> starter sin Emkay med den samme fila (<i>Emkay: Start med en profil…</i>). Alt en profil kan si, står i <a href=\"https://emkay.ai/manual/16-profiles.html\">manualen, kapittel 16</a>.",
   free_line: "Ingen installasjon, ingen konto, ingen sky, intet abonnement – alt kjører rett i din egen nettleser.",
   b_title: "Emkay Blocks – sett sammen en stemme-skill",
   b_description: "Lag en OpenVoiceOS-skill av blokker i nettleseren, på ditt eget språk, og hør Emkay svare. Ingenting å installere.",
@@ -4562,7 +4646,7 @@ TEXTS.nb = {
   phone_1: "Legg skillen på GitHub. Enklest: i Emkay Code, klikk <b>Only in this browser</b> i statuslinjen → <b>Put it on GitHub</b>. Den logger deg inn på GitHub (eller hjelper deg å lage en gratis konto) og lager repositoryet for deg. Eller begynn fra <a href=\"https://github.com/emkay-voice/ovos-skill-hello-example\">malen</a>: <b>Use this template</b>. I Codespaces eller på en PC: <b>Publish to GitHub</b> i Source Control.",
   phone_2: "Når du har endret noe: <b>Source Control</b> (grenikonet til venstre) → skriv hva du endret → <b>Commit</b>, og <b>Sync</b>. Bare det som er på GitHub, går til Emkay-en din.",
   phone_3: "<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> → <b>Emkay: Send to my Emkay</b>. Skann QR-koden med kameraet på enheten Emkay kjører på, eller åpne lenken der: Emkay viser skillen din, med en merknad om at butikken ikke har testet den – trykk <b>Installer</b>.",
-  phone_4: "En ny versjon: commit og synkroniser igjen, åpne så menyen i Emkay → <b>Fra GitHub</b> → <b>Oppdater</b>. Det er også der du fjerner den.",
+  phone_4: "En ny versjon: commit og sync igjen, og åpne så ⚙ → <b>Emkay Dev</b> → <b>Fra GitHub</b> → <b>Oppdater</b> i Emkay. Det er også der du fjerner den.",
   phone_note: "Hvem som helst med lenken kan installere skillen din på samme måte. Del den – andre kan lese koden din på GitHub og lage sin egen versjon.",
 
   next_h: "Når den virker: del den, og inn i butikken",
@@ -4577,7 +4661,7 @@ TEXTS.nb = {
   f_note: "Emkay er bygget på OpenVoiceOS. Gratis og åpen kildekode (Apache 2.0).",
 
   gal_h: "Se skillen min – det andre har laget",
-  gal_lead: "Skills folk har laget og vil vise – ferdige eller ikke. Prøv en i Emkay-en din, eller åpne koden og lag din egen versjon.",
+  gal_lead: "Skills som folk har laget og vil vise fram – ferdige eller ikke. Prøv en i en egen Emkay – din egen Emkay blir ikke rørt – eller åpne koden og lag din egen versjon.",
   gal_how: "<b>Vis din:</b> legg den på GitHub (offentlig) og legg til emnet <code>emkay-skill</code> på repositoryet (⚙ ved siden av <i>About</i> på siden). Den dukker opp her innen noen timer.",
   gal_away: "<b>Ta den bort:</b> fjern emnet, eller gjør repositoryet privat, arkiver det eller slett det – den forsvinner herfra ved neste bygg, innen noen timer. Kopier folk har installert, fortsetter å virke på enheten deres til de fjerner dem. Noe her som ikke burde være her? Si fra på <a href=\"https://matrix.to/#/#openvoiceos-general:matrix.org\">Matrix</a>.",
   gal_empty: "Ingen har vist en skill ennå – bli den første: legg til emnet <code>emkay-skill</code> på skillens repository.",

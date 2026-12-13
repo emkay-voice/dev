@@ -42,6 +42,24 @@
 <div class="card"><p data-t="gal_how"></p><p data-t="gal_how_dev"></p><p class="small" data-t="gal_away"></p></div>
 
 <!-- a fork, and back as a pull request: how a skill gets better -->
+<h2 id="try" data-t="try_h"></h2>
+<p class="lead" data-t="try_lead"></p>
+<div class="card">
+  <p data-t="try_1"></p>
+  <pre class="code" id="try-profile"></pre>
+  <p data-t="try_2"></p>
+  <pre class="code" id="try-badge"></pre>
+  <p class="small" data-t="try_note"></p>
+</div>
+<script>
+  // the two examples, written out (the same in every language)
+  document.getElementById("try-profile").textContent = JSON.stringify({
+    id: "try-ovos-skill-coffee", name: "Try ovos-skill-coffee", lang: "da-DK", age: 8,
+    skills: { add: ["github:you/ovos-skill-coffee@main"] } }, null, 1);
+  document.getElementById("try-badge").textContent =
+    "[▶ Try it in Emkay](https://app.emkay.ai/?setup=https://raw.githubusercontent.com/you/ovos-skill-coffee/main/.emkay/profile.json)";
+</script>
+
 <h2 id="fork" data-t="gal_fork_h"></h2>
 <div class="card" data-t="gal_fork"></div>
 

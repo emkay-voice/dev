@@ -109,6 +109,8 @@ for (const r of found.slice(0, MAX)) {
       name, description, examples, langs: [...langs].sort(),
       stars: r.stargazers_count, updated: r.pushed_at, created: r.created_at, license: r.license?.spdx_id || null,
       blocks: madeInBlocks,   // made in Emkay Blocks: it opens as blocks again
+      // its own .emkay/profile.json (emkay-voice/emkay#344): how its maker wants it tried
+      profile: files.includes(".emkay/profile.json") ? `https://raw.githubusercontent.com/${repo}/${ref}/.emkay/profile.json` : null,
     });
     console.log(`${repo}: ${langs.size} languages`);
   } catch (e) {
