@@ -95,19 +95,51 @@ window.Gallery = (() => {
     return el;
   }
 
+  const escaped = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  /** A little colour in the Python, as in Emkay Blocks. */
+  function coloured(py) {
+    const parts = /("""[\s\S]*?"""|"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*')|(#.*)|\b(from|import|class|def|if|else|elif|return|for|while|in|not|and|or|is|with|as|try|except|None|True|False|pass|lambda)\b/g;
+    let out = "", at = 0;
+    for (const m of py.matchAll(parts)) {
+      out += escaped(py.slice(at, m.index)) + `<span class="${m[1] ? "s" : m[2] ? "c" : "k"}">${escaped(m[0])}</span>`;
+      at = m.index + m[0].length;
+    }
+    return out + escaped(py.slice(at));
+  }
+
+  /**
+   * A block's Python in a window of its own, wide enough to read: its lines are never broken, a long one is
+   * scrolled to. Esc, ✕ or a click beside it closes it.
+   */
+  function showPython(b, t, use) {
+    const box = document.createElement("dialog");
+    box.className = "pybox";
+    box.innerHTML = `<header><h3></h3><button type="button" class="x">✕</button></header>
+      <p class="about"></p><pre class="py" tabindex="0"></pre><div class="btns"></div>`;
+    box.querySelector("h3").textContent = `${b.name}(${b.inputs.map((i) => i.name).join(", ")})${b.kind === "value" ? " →" : ""}`;
+    box.querySelector(".about").textContent = b.description;
+    box.querySelector(".py").innerHTML = coloured(b.code + (b.packages.length ? `\n\n# ${b.packages.join(", ")}` : ""));
+    box.querySelector(".x").setAttribute("aria-label", t("gal_close"));
+    box.querySelector(".x").onclick = () => box.close();
+    box.querySelector(".btns").append(use.cloneNode(true));
+    box.onclick = (e) => { if (e.target === box) box.close(); };
+    box.onclose = () => box.remove();
+    document.body.append(box);
+    box.showModal();
+  }
+
   /** A shared block: its name, what it does, where it is from, and all of its Python one click away. */
   function blockCard(b, t, lang) {
     const el = document.createElement("div");
     el.className = "card gal";
     el.innerHTML = `<div class="icon">🧩</div><h3></h3><p class="who"><img alt="" loading="lazy"><span></span></p>
-      <p class="sig"></p><p class="about"></p><p class="small from"></p><pre class="py"></pre><div class="btns"></div>`;
+      <p class="sig"></p><p class="about"></p><p class="small from"></p><div class="btns"></div>`;
     el.querySelector("h3").textContent = b.name;
     el.querySelector(".who img").src = b.avatar + (b.avatar.includes("?") ? "&" : "?") + "s=44";
     el.querySelector(".who span").textContent = b.owner;
     el.querySelector(".sig").textContent = `${b.name}(${b.inputs.map((i) => i.name).join(", ")})${b.kind === "value" ? " →" : ""}`;
     el.querySelector(".about").textContent = b.description;
     el.querySelector(".from").textContent = t(b.from.includes("#") ? "gal_bl_skill" : "gal_bl_file").replace("{repo}", b.repo);
-    el.querySelector(".py").textContent = b.code + (b.packages.length ? `\n\n# ${b.packages.join(", ")}` : "");
     const btns = el.querySelector(".btns");
     const use = document.createElement("a");
     use.className = "open small"; use.target = "emkay-blocks";
@@ -115,7 +147,7 @@ window.Gallery = (() => {
     use.textContent = t("gal_bl_use");
     const code = document.createElement("button");
     code.type = "button"; code.className = "open small ghost"; code.textContent = t("gal_bl_code");
-    code.onclick = () => el.classList.toggle("showpy");
+    code.onclick = () => showPython(b, t, use);
     btns.append(use, code);
     return el;
   }
