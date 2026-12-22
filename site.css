@@ -117,9 +117,17 @@
   .free::before { content: "✓ "; color: var(--good); }
 
   /* ---- shared by every page under code/ and blocks/ (page.js) ---- */
-  .gal pre.py { display: none; margin: 0 0 10px; padding: 10px; background: #0a0d11; border: 1px solid var(--line); border-radius: 10px;
-    font: 12px/1.5 ui-monospace, Menlo, monospace; color: #d4d4d4; white-space: pre-wrap; overflow-wrap: anywhere; }
-  .gal.showpy pre.py { display: block; }
+  .pybox { width: min(960px, calc(100vw - 24px)); max-width: none; max-height: calc(100dvh - 24px); padding: 18px 20px; box-sizing: border-box;
+    background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  .pybox[open] { display: flex; flex-direction: column; }
+  .pybox::backdrop { background: rgba(0, 0, 0, .65); }
+  .pybox header { display: flex; align-items: start; justify-content: space-between; gap: 12px; }
+  .pybox h3 { margin: 4px 0 6px; font: 16px/1.4 ui-monospace, Menlo, Consolas, monospace; color: #dcdcaa; overflow-wrap: anywhere; }
+  .pybox .x { background: none; border: 0; color: var(--soft); font-size: 20px; line-height: 1; padding: 8px; cursor: pointer; }
+  .pybox .about { margin: 0 0 12px; color: var(--soft); font-size: 15px; }
+  .pybox pre.py { flex: 0 1 auto; min-height: 0; margin: 0 0 14px; padding: 14px 16px; overflow: auto; white-space: pre; tab-size: 4;
+    background: #0a0d11; border: 1px solid var(--line); border-radius: 10px; font: 14px/1.6 ui-monospace, Menlo, Consolas, monospace; color: #d4d4d4; }
+  .pybox .k { color: #569cd6; } .pybox .s { color: #ce9178; } .pybox .c { color: #6a9955; }
   .gal .sig { font: 13px ui-monospace, Menlo, monospace; color: #dcdcaa; }
   h3.shared { margin: 18px 0 10px; font-size: 18px; }
   .ex .meta { color: var(--muted); font-size: 13px; margin: 0 0 10px; }
